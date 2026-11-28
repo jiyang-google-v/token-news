@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T05:25:51.524839Z",
+  "updatedAt": "2026-11-28T19:17:48.025938Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -94386,6 +94386,728 @@
       "tokens": [],
       "firstSeen": "2026-11-28T05:25:51.524839Z",
       "updatedAt": "2026-11-28T05:25:51.524839Z"
+    },
+    {
+      "id": "rss-c9b1a173bd49967199e6b953",
+      "title": "哥斯达黎加禁止联合国关于巴勒斯坦领土的报告员进入该国",
+      "originalTitle": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "summary": "Francesca Albanese是以色列在加沙和西岸侵犯人权的主要批评者,哥斯达黎加以 \" 国家安全理由 \" 禁止他进入联合国被以色列占领的巴勒斯坦领土问题特别报告员Francesca Albanese, 获得联合国人权主任的荣誉学位。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T18:44:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-7642d2da0cab337b31a980c3",
+      "title": "阿根廷阻止福克兰群岛石油钻探的投标被驳回",
+      "originalTitle": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "联合王国-以色列公司之间的合资企业准备开始勘探石油和天然气,但阿根廷试图阻止该公司,作为其主权主张的一部分。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T18:01:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-c4b167f7f806b55c9bd1c606",
+      "title": "OpenAI的新反诉指控苹果公司“非法向供应商施压”。",
+      "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "今年夏天苹果公司起诉OpenAI公司后,OpenAI公司以自己的反诉还击。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-28T17:46:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-7bcb43d2c51ea9d49277b3d0",
+      "title": "“民主的胜利”:台湾执政党在十年内取得最佳结果",
+      "originalTitle": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "summary": "民主进步党(DPP)在台湾22次市长和县长选举中赢得了10次,而在其政坛上则只有5次。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T17:39:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-f4acbbbda738b3bd5f84c166",
+      "title": "在缅甸被杀害的几十人对婚礼地点和学校进行军事打击",
+      "originalTitle": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "summary": "近日来,缅甸军政府的空袭已造成东南亚国家数十名平民死亡。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T16:53:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-cbbf6c49de6b56b5efeba8fc",
+      "title": "这个新的运动应用软件是专门为妇女运动设计的",
+      "originalTitle": "This new sports app is designed specifically for women’s sports",
+      "summary": "新的体育应用软件正试图改变球迷参与妇女运动的方式,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T16:43:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-6811ba22810e73a48586a319",
+      "title": "在“电脑事故”之后,养恤金和福利服务仍然下降。",
+      "originalTitle": "Pensions and benefits services still down after 'cyber incident'",
+      "summary": "英国前首席技术官说 工作与养老金部可能 被黑客袭击, 但政府还没有证实这一点。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T16:01:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-035c1668d39a8ece5f25928a",
+      "title": "特朗普的镇压打碎了美国对因气候危机而流离失所的危地马拉人的希望",
+      "originalTitle": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "summary": "随着干旱的恶化,更多的气候移民正向北走去 — — 但随着美国的驱逐行动升级,危地马拉农村人已经没有选择了。 危地马拉东部土著玛雅Chorti村Caparrosa的小块农田是干枯的。 6月中旬,雨季本应在一个月半前开始,但几乎没有下雨。 玉米只有几英寸高。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-28T16:00:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-7479e0f80cfc2f0eb8fd8b5f",
+      "title": "官方说,阿富汗爆炸造成10名学生死亡,100多人受伤。",
+      "originalTitle": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "summary": "阿富汗内政部发言人说,爆炸是由附近一个爆炸物库的粗心造成的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T14:10:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-86dc88a31c8f86eeefb956f0",
+      "title": "Sakana AI的首席执行官说,它的本土模型比日本的国家安全还重要。",
+      "originalTitle": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI的目标是用本土的人工智能模型加强日本的工业竞争力。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-28T14:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-ca4aa2a087e8dca05876855b",
+      "title": "Jess Wilson的迅速崛起令人难以相信,",
+      "originalTitle": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+      "summary": "维多尼亚联盟赢得多数政府, 因为工党在政府维多利亚选举12年后, 如何瓦解: 选票追踪器、地图和座位数数。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T13:31:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-4a5a0790d467e2db341d0fd7",
+      "title": "阿根廷未能阻止福克兰群岛的石油钻探",
+      "originalTitle": "Argentina fails to block oil drilling off Falkland Islands",
+      "summary": "英国政府呼吁布宜诺斯艾利斯在国际法庭作出裁决后停止对群岛的 \" 经济压力 \" 。 联合王国呼吁阿根廷停止在福克兰群岛的经济战争,因为布宜诺斯艾利斯在终止对英国海外领土未来至关重要的近海石油项目的法律企图失败之后。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T13:22:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-3da97a0727a3bad39be0ea8f",
+      "title": "2026年维多利亚选举:随着劳动党历史上的失败,联盟赢得多数政府",
+      "originalTitle": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+      "summary": "Jess Wilson成为州首任民选女总理, 因为本·卡罗尔在2026年的州选举中失去席位,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-28T13:06:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-3953d8b93f75f4995324d01f",
+      "title": "OpenAI 反证苹果公司涉嫌盗窃商业秘密",
+      "originalTitle": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "summary": "ChatGPT的制作人声称,技术巨头苹果公司通过一名前雇员窃取了商业秘密。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-28T11:35:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-b40213c8f5805349fed54173",
+      "title": "西班牙在选举中投票 自佛朗哥执政以来",
+      "originalTitle": "Spain to vote in election that could put far right in power for first time since Franco",
+      "summary": "社会主义总理佩德罗·桑切斯的赌博可能以失败告终,包括极右派西班牙人星期天前往投票站投票,这次投票会让自1975年弗朗西斯科·佛朗哥将军去世后该国恢复民主以来首次出现极右党派执政。 尽管下一次选举要等总决后才能举行。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-28T11:00:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-f3d70f2740f257b6e4805bbf",
+      "title": "无国界医生指出,两名工作人员在以色列袭击加沙诊所时丧生。",
+      "originalTitle": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "summary": "以色列军方说,在世界卫生组织谴责的这次袭击中,它以“哈马斯恐怖分子”为攻击目标。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T10:34:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-43587a9eefb341081d3751ab",
+      "title": "澳大利亚摔跤手Bronson Reed于38岁去世,WWW说",
+      "originalTitle": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "summary": "向38岁的澳大利亚人致敬,她在他的怀孕妻子Paige,即他们的女儿中幸存下来。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T07:31:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-b88e4c954a8a97b0e4ac9432",
+      "title": "巴勒斯坦人说,",
+      "originalTitle": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+      "summary": "默罕默德·巴拉卡(Mohammad Baraka)近20年来一直无法获得裁员工资,因为家庭状况变得“越来越绝望 ” 。 一个在加沙为欧盟工作的巴勒斯坦男子告诉人们,他在布鲁塞尔被老板解雇后为求生存进行了一场“沮丧”的斗争。 去年,他被撤到埃及后被放走,但他的裁员费被汇到了一个他拥有的账户上。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T06:00:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-8a5b657587cfb28145708f19",
+      "title": "两架美国航空公司飞机在里根机场起飞前 弹出翅膀",
+      "originalTitle": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "summary": "没有报告有人受伤,安哥拉武装部队计划调查在出租车期间发生的事件。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T01:31:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-28T19:17:48.025938Z",
+      "updatedAt": "2026-11-28T19:17:48.025938Z"
     }
   ],
   "history": [
@@ -198717,9 +199439,814 @@
         "firstSeen": "2026-11-28T05:25:51.524839Z",
         "updatedAt": "2026-11-28T05:25:51.524839Z"
       }
+    },
+    {
+      "eventId": "rss-c9b1a173bd49967199e6b953",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-c9b1a173bd49967199e6b953",
+        "title": "哥斯达黎加禁止联合国关于巴勒斯坦领土的报告员进入该国",
+        "originalTitle": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+        "summary": "Francesca Albanese是以色列在加沙和西岸侵犯人权的主要批评者,哥斯达黎加以 \" 国家安全理由 \" 禁止他进入联合国被以色列占领的巴勒斯坦领土问题特别报告员Francesca Albanese, 获得联合国人权主任的荣誉学位。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T18:44:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-7642d2da0cab337b31a980c3",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-7642d2da0cab337b31a980c3",
+        "title": "阿根廷阻止福克兰群岛石油钻探的投标被驳回",
+        "originalTitle": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "联合王国-以色列公司之间的合资企业准备开始勘探石油和天然气,但阿根廷试图阻止该公司,作为其主权主张的一部分。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T18:01:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-c4b167f7f806b55c9bd1c606",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-c4b167f7f806b55c9bd1c606",
+        "title": "OpenAI的新反诉指控苹果公司“非法向供应商施压”。",
+        "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "summary": "今年夏天苹果公司起诉OpenAI公司后,OpenAI公司以自己的反诉还击。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-28T17:46:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-7bcb43d2c51ea9d49277b3d0",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-7bcb43d2c51ea9d49277b3d0",
+        "title": "“民主的胜利”:台湾执政党在十年内取得最佳结果",
+        "originalTitle": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+        "summary": "民主进步党(DPP)在台湾22次市长和县长选举中赢得了10次,而在其政坛上则只有5次。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T17:39:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-f4acbbbda738b3bd5f84c166",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-f4acbbbda738b3bd5f84c166",
+        "title": "在缅甸被杀害的几十人对婚礼地点和学校进行军事打击",
+        "originalTitle": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "summary": "近日来,缅甸军政府的空袭已造成东南亚国家数十名平民死亡。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T16:53:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-cbbf6c49de6b56b5efeba8fc",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-cbbf6c49de6b56b5efeba8fc",
+        "title": "这个新的运动应用软件是专门为妇女运动设计的",
+        "originalTitle": "This new sports app is designed specifically for women’s sports",
+        "summary": "新的体育应用软件正试图改变球迷参与妇女运动的方式,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T16:43:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-6811ba22810e73a48586a319",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-6811ba22810e73a48586a319",
+        "title": "在“电脑事故”之后,养恤金和福利服务仍然下降。",
+        "originalTitle": "Pensions and benefits services still down after 'cyber incident'",
+        "summary": "英国前首席技术官说 工作与养老金部可能 被黑客袭击, 但政府还没有证实这一点。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T16:01:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-035c1668d39a8ece5f25928a",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-035c1668d39a8ece5f25928a",
+        "title": "特朗普的镇压打碎了美国对因气候危机而流离失所的危地马拉人的希望",
+        "originalTitle": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+        "summary": "随着干旱的恶化,更多的气候移民正向北走去 — — 但随着美国的驱逐行动升级,危地马拉农村人已经没有选择了。 危地马拉东部土著玛雅Chorti村Caparrosa的小块农田是干枯的。 6月中旬,雨季本应在一个月半前开始,但几乎没有下雨。 玉米只有几英寸高。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-28T16:00:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-7479e0f80cfc2f0eb8fd8b5f",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-7479e0f80cfc2f0eb8fd8b5f",
+        "title": "官方说,阿富汗爆炸造成10名学生死亡,100多人受伤。",
+        "originalTitle": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "summary": "阿富汗内政部发言人说,爆炸是由附近一个爆炸物库的粗心造成的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T14:10:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-86dc88a31c8f86eeefb956f0",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-86dc88a31c8f86eeefb956f0",
+        "title": "Sakana AI的首席执行官说,它的本土模型比日本的国家安全还重要。",
+        "originalTitle": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "summary": "Sakana AI的目标是用本土的人工智能模型加强日本的工业竞争力。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-28T14:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-ca4aa2a087e8dca05876855b",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-ca4aa2a087e8dca05876855b",
+        "title": "Jess Wilson的迅速崛起令人难以相信,",
+        "originalTitle": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+        "summary": "维多尼亚联盟赢得多数政府, 因为工党在政府维多利亚选举12年后, 如何瓦解: 选票追踪器、地图和座位数数。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T13:31:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-4a5a0790d467e2db341d0fd7",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-4a5a0790d467e2db341d0fd7",
+        "title": "阿根廷未能阻止福克兰群岛的石油钻探",
+        "originalTitle": "Argentina fails to block oil drilling off Falkland Islands",
+        "summary": "英国政府呼吁布宜诺斯艾利斯在国际法庭作出裁决后停止对群岛的 \" 经济压力 \" 。 联合王国呼吁阿根廷停止在福克兰群岛的经济战争,因为布宜诺斯艾利斯在终止对英国海外领土未来至关重要的近海石油项目的法律企图失败之后。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T13:22:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-3da97a0727a3bad39be0ea8f",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-3da97a0727a3bad39be0ea8f",
+        "title": "2026年维多利亚选举:随着劳动党历史上的失败,联盟赢得多数政府",
+        "originalTitle": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+        "summary": "Jess Wilson成为州首任民选女总理, 因为本·卡罗尔在2026年的州选举中失去席位,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-28T13:06:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-3953d8b93f75f4995324d01f",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-3953d8b93f75f4995324d01f",
+        "title": "OpenAI 反证苹果公司涉嫌盗窃商业秘密",
+        "originalTitle": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "summary": "ChatGPT的制作人声称,技术巨头苹果公司通过一名前雇员窃取了商业秘密。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-28T11:35:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-b40213c8f5805349fed54173",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-b40213c8f5805349fed54173",
+        "title": "西班牙在选举中投票 自佛朗哥执政以来",
+        "originalTitle": "Spain to vote in election that could put far right in power for first time since Franco",
+        "summary": "社会主义总理佩德罗·桑切斯的赌博可能以失败告终,包括极右派西班牙人星期天前往投票站投票,这次投票会让自1975年弗朗西斯科·佛朗哥将军去世后该国恢复民主以来首次出现极右党派执政。 尽管下一次选举要等总决后才能举行。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-28T11:00:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-f3d70f2740f257b6e4805bbf",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-f3d70f2740f257b6e4805bbf",
+        "title": "无国界医生指出,两名工作人员在以色列袭击加沙诊所时丧生。",
+        "originalTitle": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "summary": "以色列军方说,在世界卫生组织谴责的这次袭击中,它以“哈马斯恐怖分子”为攻击目标。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T10:34:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-43587a9eefb341081d3751ab",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-43587a9eefb341081d3751ab",
+        "title": "澳大利亚摔跤手Bronson Reed于38岁去世,WWW说",
+        "originalTitle": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+        "summary": "向38岁的澳大利亚人致敬,她在他的怀孕妻子Paige,即他们的女儿中幸存下来。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T07:31:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-b88e4c954a8a97b0e4ac9432",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-b88e4c954a8a97b0e4ac9432",
+        "title": "巴勒斯坦人说,",
+        "originalTitle": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+        "summary": "默罕默德·巴拉卡(Mohammad Baraka)近20年来一直无法获得裁员工资,因为家庭状况变得“越来越绝望 ” 。 一个在加沙为欧盟工作的巴勒斯坦男子告诉人们,他在布鲁塞尔被老板解雇后为求生存进行了一场“沮丧”的斗争。 去年,他被撤到埃及后被放走,但他的裁员费被汇到了一个他拥有的账户上。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T06:00:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
+    },
+    {
+      "eventId": "rss-8a5b657587cfb28145708f19",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "data": {
+        "id": "rss-8a5b657587cfb28145708f19",
+        "title": "两架美国航空公司飞机在里根机场起飞前 弹出翅膀",
+        "originalTitle": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+        "summary": "没有报告有人受伤,安哥拉武装部队计划调查在出租车期间发生的事件。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T01:31:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-28T19:17:48.025938Z",
+        "updatedAt": "2026-11-28T19:17:48.025938Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-11-28T19:17:48.025938Z",
+      "at": "2026-11-28T19:17:48.025938Z",
+      "kind": "GitHub Actions 采集",
+      "count": 19,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 8}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-11-28T05:25:51.524839Z",
       "at": "2026-11-28T05:25:51.524839Z",
