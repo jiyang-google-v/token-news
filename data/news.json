@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T19:17:48.025938Z",
+  "updatedAt": "2026-11-29T04:28:44.091683Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -95108,6 +95108,614 @@
       "tokens": [],
       "firstSeen": "2026-11-28T19:17:48.025938Z",
       "updatedAt": "2026-11-28T19:17:48.025938Z"
+    },
+    {
+      "id": "rss-b3db4424cbd388a4a0908aa6",
+      "title": "以色列领导人为打破选举僵局而举行重要会谈的对手",
+      "originalTitle": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "看守总理本雅明·内塔尼亚胡将会见Gadi Eisenkot,他有一周时间组成政府。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T04:12:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-aae93de8559c412ec0391537",
+      "title": "维多利亚州2026年选举的现场结果:一个民族将赢得两个下院席位;新南威尔士州劳动党对维多利亚州“觉醒”的反应",
+      "originalTitle": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian ‘wake up call’",
+      "summary": "完整的报告:维多利亚联盟赢得多数党政府, 因为工党在维多利亚大选中遭遇了历史性的失败:选票追踪者、地图和席位数是“比任何人都害怕的 ” : 维多利亚劳工党在政府12年后迅速崛起,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T04:06:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-fb7c0040b0a5dfcdc2c200fb",
+      "title": "劳工党内人士说维多利亚州的选举结果显示,",
+      "originalTitle": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
+      "summary": "派别制度、文化和候选人遴选受到抨击,因为目前工党的主要投票率最低,因为维多利亚州工党在选举结果灾难性之后面临一个清算,高级人物敦促同事面对关于傲慢的指控,彻底改革其文化和候选人遴选程序,并修复与工会时刻的破裂关系。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T04:01:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-c0da4664392e0f5dc579dc80",
+      "title": "罗德里戈·杜特(Rodrigo Duterte)的国际刑事法院审判从面临危害人类罪指控的前菲律宾总统开始",
+      "originalTitle": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "summary": "这名81岁的前领导人正在国际刑事法院面临与其`反毒战争 ' 有关的指控,该战争在星期一杀害了数千名罗德里戈·杜特(Rodrigo Duterte),成为第一个在国际刑事法院(ICC)受审的亚洲领导人,而菲律宾前总统则因其“反毒战争”而面临危害人类罪的指控,这导致数千人死亡。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T04:00:04Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-46045cffe02ce077313aac07",
+      "title": "与警察局长的咖啡、办公室和照片:Jess Wilson在维多利亚州大选获胜后“工作压力”",
+      "originalTitle": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
+      "summary": "即将到来的联盟政府旨在增加警察人数、引入更严厉的判刑法并修复坑洞 Get our cream news email, free app 或每日新闻播客Live 选票追踪器、地图和座位计数维多利亚州2026年选举的现场结果:自由党庆祝历史性的胜利（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T03:50:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-8707fbef11199b0b9e9ea60e",
+      "title": "Google停止“非法建设”比利时AI数据中心",
+      "originalTitle": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "随着全球对数据中心的反弹因环境关切而增加,法律条文也随之出现。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-29T02:28:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-a5c3a3099e3fcd64d0fac354",
+      "title": "Greens可能会成为维多利亚官方的反对者,",
+      "originalTitle": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+      "summary": "绿党和维多利亚社会主义党的全州联合投票目前略高于劳工党, 仅次于“一个民族”的投票追踪器、地图和席位计数2026年维多利亚选举的现场结果:自由党庆祝历史性的胜利。 维多利亚绿党的领导人说,她的政党可以成为官方的反对派,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T02:22:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-67d2b7ab9c5749dc330ef5e1",
+      "title": "台湾的反对派抵制北京的批评者 以压制台北的市长",
+      "originalTitle": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "summary": "但执政的民党(北京认为是分裂分子的党)在其他地区获胜,认为是反对派的据点。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T02:17:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-d65d3fd3e4555177d393d4bb",
+      "title": "观察:由于地震在洛杉矶机场坠机",
+      "originalTitle": "Watch: Flight aborts landing at LAX due to earthquake",
+      "summary": "视频捕捉到5.0级地震 迫使三角洲航空公司的航班 中止着陆（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T00:15:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-8ddac9ee9df47e8d4fa23341",
+      "title": "邦迪英雄艾哈迈德·艾哈迈德获得最高平民勇气荣誉",
+      "originalTitle": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+      "summary": "博里斯和索非亚·古尔曼和鲁文·莫里森也获得后遗奖,他们在袭击中丧生。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 解除邦迪海滩一名枪手武装的英雄只是澳大利亚最高平民勇气荣誉的第六位获得者。 艾哈迈德·艾哈迈德(Ahmed al-Ahmed)对付了两名据称应对袭击负责的枪手之一。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T23:36:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-3e3eb4501096b6223785547e",
+      "title": "前总统的谋杀审判 以重新唤起对暴力毒品战争的记忆",
+      "originalTitle": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "summary": "它为罗德里戈·杜特的禁毒运动的数千名受害者提供了自杀戮开始以来否认的责任。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-28T23:14:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-e9aeb9b51e2c5bb71aa146ac",
+      "title": "据报告,伊朗在针对美国的军事行动中使用了Starlink。",
+      "originalTitle": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "听起来SpaceX首席执行官Elon Musk发现后 并不高兴（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T22:28:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-4de8d8258c608ac9109f02e6",
+      "title": "秘鲁和厄瓜多尔的河流溢出成为强大的厄尔尼诺沙漠区",
+      "originalTitle": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "summary": "洪水是经过数周的暴雨之后发生的,这些暴雨在厄瓜多尔至少造成34人死亡,因为预报员警告说,周六秘鲁北部和厄瓜多尔沿海的雨河会溢出更多,这促使人们在无情的暴风雨向该地区倾盆大雨时进行水救援、疏散和道路封锁。 洪水增加,从厄瓜多尔与哥伦比亚交界的太平洋沿岸延伸至北部。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T21:47:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-4b58b1108ce0ef72b039351c",
+      "title": "哥斯达黎加禁止联合国特别报告员进入该国获得奖项",
+      "originalTitle": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "summary": "Francesca Albanese是一位对以色列在加沙的行为直言不讳的批评家,他被安排获得名誉大学博士学位,但被停在机场。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T20:57:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-61ee60a9181a882f7878c160",
+      "title": "人类否认克劳德「训练破坏工作」,",
+      "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "人类一直在试图解决关于该公司的闲聊爱好者Claude正在破坏某类工作的指控。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-28T20:45:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-9f74dc15fd75ee20919b79bf",
+      "title": "梅西的感恩节游行在历史性的推迟后 恢复了一百年",
+      "originalTitle": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "游行因天气而延后, 由巨型气球、行军乐队和名人表演者通过纽约市。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-28T19:54:16Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T04:28:44.091683Z",
+      "updatedAt": "2026-11-29T04:28:44.091683Z"
     }
   ],
   "history": [
@@ -200237,9 +200845,688 @@
         "firstSeen": "2026-11-28T19:17:48.025938Z",
         "updatedAt": "2026-11-28T19:17:48.025938Z"
       }
+    },
+    {
+      "eventId": "rss-b3db4424cbd388a4a0908aa6",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-b3db4424cbd388a4a0908aa6",
+        "title": "以色列领导人为打破选举僵局而举行重要会谈的对手",
+        "originalTitle": "Israeli leadership rivals to hold critical talks to break election deadlock",
+        "summary": "看守总理本雅明·内塔尼亚胡将会见Gadi Eisenkot,他有一周时间组成政府。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T04:12:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-aae93de8559c412ec0391537",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-aae93de8559c412ec0391537",
+        "title": "维多利亚州2026年选举的现场结果:一个民族将赢得两个下院席位;新南威尔士州劳动党对维多利亚州“觉醒”的反应",
+        "originalTitle": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian ‘wake up call’",
+        "summary": "完整的报告:维多利亚联盟赢得多数党政府, 因为工党在维多利亚大选中遭遇了历史性的失败:选票追踪者、地图和席位数是“比任何人都害怕的 ” : 维多利亚劳工党在政府12年后迅速崛起,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T04:06:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-fb7c0040b0a5dfcdc2c200fb",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-fb7c0040b0a5dfcdc2c200fb",
+        "title": "劳工党内人士说维多利亚州的选举结果显示,",
+        "originalTitle": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
+        "summary": "派别制度、文化和候选人遴选受到抨击,因为目前工党的主要投票率最低,因为维多利亚州工党在选举结果灾难性之后面临一个清算,高级人物敦促同事面对关于傲慢的指控,彻底改革其文化和候选人遴选程序,并修复与工会时刻的破裂关系。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T04:01:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-c0da4664392e0f5dc579dc80",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-c0da4664392e0f5dc579dc80",
+        "title": "罗德里戈·杜特(Rodrigo Duterte)的国际刑事法院审判从面临危害人类罪指控的前菲律宾总统开始",
+        "originalTitle": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+        "summary": "这名81岁的前领导人正在国际刑事法院面临与其`反毒战争 ' 有关的指控,该战争在星期一杀害了数千名罗德里戈·杜特(Rodrigo Duterte),成为第一个在国际刑事法院(ICC)受审的亚洲领导人,而菲律宾前总统则因其“反毒战争”而面临危害人类罪的指控,这导致数千人死亡。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T04:00:04Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-46045cffe02ce077313aac07",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-46045cffe02ce077313aac07",
+        "title": "与警察局长的咖啡、办公室和照片:Jess Wilson在维多利亚州大选获胜后“工作压力”",
+        "originalTitle": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
+        "summary": "即将到来的联盟政府旨在增加警察人数、引入更严厉的判刑法并修复坑洞 Get our cream news email, free app 或每日新闻播客Live 选票追踪器、地图和座位计数维多利亚州2026年选举的现场结果:自由党庆祝历史性的胜利（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T03:50:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-8707fbef11199b0b9e9ea60e",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-8707fbef11199b0b9e9ea60e",
+        "title": "Google停止“非法建设”比利时AI数据中心",
+        "originalTitle": "Google halts 'illegal construction' of Belgian AI data centre",
+        "summary": "随着全球对数据中心的反弹因环境关切而增加,法律条文也随之出现。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-29T02:28:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-a5c3a3099e3fcd64d0fac354",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-a5c3a3099e3fcd64d0fac354",
+        "title": "Greens可能会成为维多利亚官方的反对者,",
+        "originalTitle": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+        "summary": "绿党和维多利亚社会主义党的全州联合投票目前略高于劳工党, 仅次于“一个民族”的投票追踪器、地图和席位计数2026年维多利亚选举的现场结果:自由党庆祝历史性的胜利。 维多利亚绿党的领导人说,她的政党可以成为官方的反对派,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T02:22:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-67d2b7ab9c5749dc330ef5e1",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-67d2b7ab9c5749dc330ef5e1",
+        "title": "台湾的反对派抵制北京的批评者 以压制台北的市长",
+        "originalTitle": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "但执政的民党(北京认为是分裂分子的党)在其他地区获胜,认为是反对派的据点。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T02:17:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-d65d3fd3e4555177d393d4bb",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-d65d3fd3e4555177d393d4bb",
+        "title": "观察:由于地震在洛杉矶机场坠机",
+        "originalTitle": "Watch: Flight aborts landing at LAX due to earthquake",
+        "summary": "视频捕捉到5.0级地震 迫使三角洲航空公司的航班 中止着陆（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T00:15:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-8ddac9ee9df47e8d4fa23341",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-8ddac9ee9df47e8d4fa23341",
+        "title": "邦迪英雄艾哈迈德·艾哈迈德获得最高平民勇气荣誉",
+        "originalTitle": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+        "summary": "博里斯和索非亚·古尔曼和鲁文·莫里森也获得后遗奖,他们在袭击中丧生。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 解除邦迪海滩一名枪手武装的英雄只是澳大利亚最高平民勇气荣誉的第六位获得者。 艾哈迈德·艾哈迈德(Ahmed al-Ahmed)对付了两名据称应对袭击负责的枪手之一。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T23:36:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-3e3eb4501096b6223785547e",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-3e3eb4501096b6223785547e",
+        "title": "前总统的谋杀审判 以重新唤起对暴力毒品战争的记忆",
+        "originalTitle": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "summary": "它为罗德里戈·杜特的禁毒运动的数千名受害者提供了自杀戮开始以来否认的责任。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-28T23:14:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-e9aeb9b51e2c5bb71aa146ac",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-e9aeb9b51e2c5bb71aa146ac",
+        "title": "据报告,伊朗在针对美国的军事行动中使用了Starlink。",
+        "originalTitle": "Iran reportedly used Starlink in military operations against U.S.",
+        "summary": "听起来SpaceX首席执行官Elon Musk发现后 并不高兴（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T22:28:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-4de8d8258c608ac9109f02e6",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-4de8d8258c608ac9109f02e6",
+        "title": "秘鲁和厄瓜多尔的河流溢出成为强大的厄尔尼诺沙漠区",
+        "originalTitle": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+        "summary": "洪水是经过数周的暴雨之后发生的,这些暴雨在厄瓜多尔至少造成34人死亡,因为预报员警告说,周六秘鲁北部和厄瓜多尔沿海的雨河会溢出更多,这促使人们在无情的暴风雨向该地区倾盆大雨时进行水救援、疏散和道路封锁。 洪水增加,从厄瓜多尔与哥伦比亚交界的太平洋沿岸延伸至北部。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T21:47:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-4b58b1108ce0ef72b039351c",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-4b58b1108ce0ef72b039351c",
+        "title": "哥斯达黎加禁止联合国特别报告员进入该国获得奖项",
+        "originalTitle": "Costa Rica bars UN Special Rapporteur from entering country for award",
+        "summary": "Francesca Albanese是一位对以色列在加沙的行为直言不讳的批评家,他被安排获得名誉大学博士学位,但被停在机场。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T20:57:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-61ee60a9181a882f7878c160",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-61ee60a9181a882f7878c160",
+        "title": "人类否认克劳德「训练破坏工作」,",
+        "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "人类一直在试图解决关于该公司的闲聊爱好者Claude正在破坏某类工作的指控。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-28T20:45:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
+    },
+    {
+      "eventId": "rss-9f74dc15fd75ee20919b79bf",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "data": {
+        "id": "rss-9f74dc15fd75ee20919b79bf",
+        "title": "梅西的感恩节游行在历史性的推迟后 恢复了一百年",
+        "originalTitle": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+        "summary": "游行因天气而延后, 由巨型气球、行军乐队和名人表演者通过纽约市。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-28T19:54:16Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T04:28:44.091683Z",
+        "updatedAt": "2026-11-29T04:28:44.091683Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-11-29T04:28:44.091683Z",
+      "at": "2026-11-29T04:28:44.091683Z",
+      "kind": "GitHub Actions 采集",
+      "count": 16,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-11-28T19:17:48.025938Z",
       "at": "2026-11-28T19:17:48.025938Z",
