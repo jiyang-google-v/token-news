@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T04:28:44.091683Z",
+  "updatedAt": "2026-11-29T19:42:00.617571Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -95716,6 +95716,956 @@
       "tokens": [],
       "firstSeen": "2026-11-29T04:28:44.091683Z",
       "updatedAt": "2026-11-29T04:28:44.091683Z"
+    },
+    {
+      "id": "rss-ac8d7dafa060515843cad37c",
+      "title": "西班牙的投票即将结束,因为投票让右翼政党走上了潜在多数的轨道 — — 欧洲是活生生的。",
+      "originalTitle": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
+      "summary": "我们的西班牙记者山姆·琼斯(Sam Jones)和我花了一天的时间在今天的投票前与选民交谈。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T19:34:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-42341fcdd17a738dedd1a69d",
+      "title": "背着暗语的暗号要再下潜一次",
+      "originalTitle": "Trump-backed crypto token takes another dive",
+      "summary": "WLFI的标牌从历史最高点下降了90%以上。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T18:38:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-6657c348a1ef9c9f2b8b8d04",
+      "title": "2026年西班牙大选:实际结果",
+      "originalTitle": "Spanish general election 2026: live results",
+      "summary": "西班牙选民在星期天参加了由社会主义总理佩德罗·桑切斯召集的快速大选。 多数民意测验在马德里时间20:00结束,格林尼治平时19:00。 初步结果预计一小时后于星期天举行议会两院的选举:参议院和众议员大会。 国会,下院,两者中的力量都更大。 选举之后,一院是总理。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T18:30:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-702017211c1f3b43d513aad5",
+      "title": "瑞士投票放松对武器出口的严格限制",
+      "originalTitle": "Switzerland votes to ease strict restrictions on arms exports",
+      "summary": "提案将允许伯尔尼推翻严格的中立法,向36个西方国家出售武器,即使瑞士选民决定放松对武器出口的严格限制,以显示阿尔卑斯山国家传统中立的紧张状态。 在星期日的全民投票中,54.3%的选民接受了对出口规则的修改,这意味着武器可以出口更多武器。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T18:02:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-020f048817ceba2686e90de3",
+      "title": "静音4号取消噪音的花蕾在印度大吵大闹的周围运作良好,",
+      "originalTitle": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "300多美元,静音是贵重的购买。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-696191e017c329191ff7f9f3",
+      "title": "民主党要问黄詹森 他给了黄爱丽丝什么信息",
+      "originalTitle": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "summary": "Nvidia 首席执行官在众议院情报委员会出席讨论中国获得美国最佳筹码时,会要求Nvidia首席执行官Jensen Huang告诉他们他在指控的事件中对Alice Huang所说的话,同时担心中国获得美国最佳筹码。 民主之家情报委员会主席Jim Himes周日在CNN主持人Jake Tapper的演讲中说 : “ 哈。 ”（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T17:48:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-9298aca89c00db4fe45cb576",
+      "title": "希腊官员说,自星期五以来,约有2,000名移民乘船抵达克里特。",
+      "originalTitle": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "希腊移民部长说,周末大量移民涌入是今年最困难的一年。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T17:36:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-ba1716f5280790b8ed00d9fc",
+      "title": "卡迪拉克Vistiq是一个奢侈的好交易, 但也许不会太久",
+      "originalTitle": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "卡迪拉克·维斯提克是一个非常豪华的EVSV,价格非常合理。但这一优势可能不会持久。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T17:35:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-a24357b32c5f242a99742e35",
+      "title": "技术中心流动:Uber和Nuro进入Waymo的地盘",
+      "originalTitle": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-11-29T17:06:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-6b99468b971a3e02dec1ed0e",
+      "title": "火箭,一个印度对手 洛波和雷普利特, 正在关闭",
+      "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "在Accel和Selvice Investments公司的支持下,Rocket说,在投资者取消了一个计划的资金回合之后,它只剩下几个月的跑道。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-63ce6598060a8ba18afcf236",
+      "title": "最好的工具 给读者 在你的一生 在节日季节",
+      "originalTitle": "The best gadgets to gift the readers in your life this holiday season",
+      "summary": "在你生命中为读者买礼物时,他们的愿望列表上的一本书永远不会出错。 但如果你想在页面之外思考,还有很多其他礼物值得考虑。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T15:04:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-1d89d11d9499d8260df34e46",
+      "title": "玛格丽特·阿特伍德在加拿大岛上共同反对建造 \" 鸟寿司塔 \" 。",
+      "originalTitle": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "summary": "佩利岛的庞大结构 — — 迁徙鸟类的重要中途停留 — — 将传送第二快的股市数据分数。 著名的作家兼保护主义者玛格丽特·阿特伍德(Margaret Atwood)与数千人一起反对在加拿大一个小岛上建造183米(600英尺)通信塔的计划,该塔站是北美迁徙鸟类最重要的中途停留站之一。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T15:00:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-9fed1dea1be17427d1776259",
+      "title": "以色列领导人的对手讨论分歧,但据说没有计划再举行会谈。",
+      "originalTitle": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "内塔尼亚胡和反对派领袖Gadi Eisenkot试图弥合他们之间的“重大分歧”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T14:47:03Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-280d002e42020d82f3f77797",
+      "title": "瑞士投票赞成放宽严格的武器出口规则",
+      "originalTitle": "Switzerland votes to ease strict arms export rules",
+      "summary": "这一举动将允许向36个西方国家出售武器,即使这些国家处于战争状态,但反对者警告说,这威胁到该国的中立。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T14:09:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-aaeb953650c5541b1d3e6f5a",
+      "title": "随着Victoria进入“未知领地”, 绿党准备成为反对派吗?",
+      "originalTitle": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+      "summary": "虽然劳动党可能超过他们,因为他们在计算进步,但Greens目前在州下院获得了更多的席位 现场投票追踪器、地图和座位计数 。 获得我们每天的政治电子邮件、免费应用程序或每日新闻播客 。 有一瞬间,维多利亚的政治景象似乎已经翻了头。 一位即将离任的劳动党议员建议把自己锁在公共基础设施上。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T14:00:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-2118237ecd6edb5221610d68",
+      "title": "安格斯·泰勒要求复制维多利亚自由党的剧本 以击败联邦劳工局",
+      "originalTitle": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+      "summary": "自由派人士指出, 关注团结与经济恐惧, 劳工局担心通货膨胀是阿尔巴内斯政府陷入困境的联邦自由派人士认为Jess Wilson在维多利亚州获胜为安格斯·泰勒在下届选举中提供了一本剧本, 坚持不懈地关注选民的经济关切,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T14:00:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-cd3094e57d08da96d9197a1f",
+      "title": "农民和传统所有者不可能结成联盟,防止NT成为数据中心“倾销地”。",
+      "originalTitle": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+      "summary": "地区社区担心他们会为城市数据中心的反弹付出代价, 包括凯萨琳南部370公里的超规模校园 获取我们每天的政治邮件, 免费的应用程序或每日的新闻播客 新联盟正在形成（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T14:00:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-79709eca2daeebb8c8cae110",
+      "title": "海滩男孩们共同创建者 Mike Love 85岁就去世了",
+      "originalTitle": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "他因美国乐队的出击而闻名 包括加州女孩 良好的振动和我在附近（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T10:50:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-9d13cd2bcc2b3a1cec074a53",
+      "title": "克里姆林宫利用体育使侵略合法化,",
+      "originalTitle": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+      "summary": "爱沙尼亚领导人敦促欧盟禁止俄罗斯人参加他所说的克里姆林宫用来“使其侵略合法化”的体育赛事。 爱沙尼亚总理米哈尔(Kristen Michal)对卫报说,他感到乐观。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T10:00:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-38aea96b8706621ec14eb9be",
+      "title": "为什么西班牙的当选如此重要",
+      "originalTitle": "Why Spain's election is so important",
+      "summary": "数以百万计的西班牙人正前往投票站,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T08:41:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-16811b85117e66cee0ade815",
+      "title": "“一无所获,一无所获”:一个民族候选人质疑维多利亚竞选战略",
+      "originalTitle": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+      "summary": "候选人和竞选者问,鉴于全州初级选票激增,该党是否尽力争取到预期的下议院席位? 实况投票追踪器、地图和席位计数?（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-11-29T06:15:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-29537421cb1631c0b11457c8",
+      "title": "邦迪海滩射击英雄 在澳大利亚荣获最勇敢的荣誉",
+      "originalTitle": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "艾哈迈德·艾哈迈德去年12月在悉尼的邦迪海滩枪击中,处理并解除了一名枪手的武装。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T05:44:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-54ec637ea850fda0a024864f",
+      "title": "洛杉矶遭到5.0级地震和多次余震袭击",
+      "originalTitle": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "洛杉矶国际机场(LAX)的窗户被破碎,而一些商店和居民则报告受损。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T02:00:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-7e859990d8b817477729357a",
+      "title": "肯亚不断崛起的政治明星能把受人欢迎变成总统竞选吗?",
+      "originalTitle": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "summary": "这名44岁的政治家在严厉批评总统鲁托后变得年轻。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T00:58:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
+    },
+    {
+      "id": "rss-540ef57313c7e3b7683ee8e9",
+      "title": "改革还是破坏承诺?",
+      "originalTitle": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "summary": "改变三重锁的计划 已成为最近最有争议的政府提案之一（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-11-29T00:01:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-11-29T19:42:00.617571Z",
+      "updatedAt": "2026-11-29T19:42:00.617571Z"
     }
   ],
   "history": [
@@ -201517,9 +202467,1066 @@
         "firstSeen": "2026-11-29T04:28:44.091683Z",
         "updatedAt": "2026-11-29T04:28:44.091683Z"
       }
+    },
+    {
+      "eventId": "rss-ac8d7dafa060515843cad37c",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-ac8d7dafa060515843cad37c",
+        "title": "西班牙的投票即将结束,因为投票让右翼政党走上了潜在多数的轨道 — — 欧洲是活生生的。",
+        "originalTitle": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
+        "summary": "我们的西班牙记者山姆·琼斯(Sam Jones)和我花了一天的时间在今天的投票前与选民交谈。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T19:34:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-42341fcdd17a738dedd1a69d",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-42341fcdd17a738dedd1a69d",
+        "title": "背着暗语的暗号要再下潜一次",
+        "originalTitle": "Trump-backed crypto token takes another dive",
+        "summary": "WLFI的标牌从历史最高点下降了90%以上。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T18:38:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-6657c348a1ef9c9f2b8b8d04",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-6657c348a1ef9c9f2b8b8d04",
+        "title": "2026年西班牙大选:实际结果",
+        "originalTitle": "Spanish general election 2026: live results",
+        "summary": "西班牙选民在星期天参加了由社会主义总理佩德罗·桑切斯召集的快速大选。 多数民意测验在马德里时间20:00结束,格林尼治平时19:00。 初步结果预计一小时后于星期天举行议会两院的选举:参议院和众议员大会。 国会,下院,两者中的力量都更大。 选举之后,一院是总理。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T18:30:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-702017211c1f3b43d513aad5",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-702017211c1f3b43d513aad5",
+        "title": "瑞士投票放松对武器出口的严格限制",
+        "originalTitle": "Switzerland votes to ease strict restrictions on arms exports",
+        "summary": "提案将允许伯尔尼推翻严格的中立法,向36个西方国家出售武器,即使瑞士选民决定放松对武器出口的严格限制,以显示阿尔卑斯山国家传统中立的紧张状态。 在星期日的全民投票中,54.3%的选民接受了对出口规则的修改,这意味着武器可以出口更多武器。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T18:02:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-020f048817ceba2686e90de3",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-020f048817ceba2686e90de3",
+        "title": "静音4号取消噪音的花蕾在印度大吵大闹的周围运作良好,",
+        "originalTitle": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+        "summary": "300多美元,静音是贵重的购买。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T18:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-696191e017c329191ff7f9f3",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-696191e017c329191ff7f9f3",
+        "title": "民主党要问黄詹森 他给了黄爱丽丝什么信息",
+        "originalTitle": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+        "summary": "Nvidia 首席执行官在众议院情报委员会出席讨论中国获得美国最佳筹码时,会要求Nvidia首席执行官Jensen Huang告诉他们他在指控的事件中对Alice Huang所说的话,同时担心中国获得美国最佳筹码。 民主之家情报委员会主席Jim Himes周日在CNN主持人Jake Tapper的演讲中说 : “ 哈。 ”（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T17:48:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-9298aca89c00db4fe45cb576",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-9298aca89c00db4fe45cb576",
+        "title": "希腊官员说,自星期五以来,约有2,000名移民乘船抵达克里特。",
+        "originalTitle": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "希腊移民部长说,周末大量移民涌入是今年最困难的一年。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T17:36:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-ba1716f5280790b8ed00d9fc",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-ba1716f5280790b8ed00d9fc",
+        "title": "卡迪拉克Vistiq是一个奢侈的好交易, 但也许不会太久",
+        "originalTitle": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+        "summary": "卡迪拉克·维斯提克是一个非常豪华的EVSV,价格非常合理。但这一优势可能不会持久。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T17:35:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-a24357b32c5f242a99742e35",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-a24357b32c5f242a99742e35",
+        "title": "技术中心流动:Uber和Nuro进入Waymo的地盘",
+        "originalTitle": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+        "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-11-29T17:06:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-6b99468b971a3e02dec1ed0e",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-6b99468b971a3e02dec1ed0e",
+        "title": "火箭,一个印度对手 洛波和雷普利特, 正在关闭",
+        "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "summary": "在Accel和Selvice Investments公司的支持下,Rocket说,在投资者取消了一个计划的资金回合之后,它只剩下几个月的跑道。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T15:36:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-63ce6598060a8ba18afcf236",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-63ce6598060a8ba18afcf236",
+        "title": "最好的工具 给读者 在你的一生 在节日季节",
+        "originalTitle": "The best gadgets to gift the readers in your life this holiday season",
+        "summary": "在你生命中为读者买礼物时,他们的愿望列表上的一本书永远不会出错。 但如果你想在页面之外思考,还有很多其他礼物值得考虑。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T15:04:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-1d89d11d9499d8260df34e46",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-1d89d11d9499d8260df34e46",
+        "title": "玛格丽特·阿特伍德在加拿大岛上共同反对建造 \" 鸟寿司塔 \" 。",
+        "originalTitle": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+        "summary": "佩利岛的庞大结构 — — 迁徙鸟类的重要中途停留 — — 将传送第二快的股市数据分数。 著名的作家兼保护主义者玛格丽特·阿特伍德(Margaret Atwood)与数千人一起反对在加拿大一个小岛上建造183米(600英尺)通信塔的计划,该塔站是北美迁徙鸟类最重要的中途停留站之一。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T15:00:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-9fed1dea1be17427d1776259",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-9fed1dea1be17427d1776259",
+        "title": "以色列领导人的对手讨论分歧,但据说没有计划再举行会谈。",
+        "originalTitle": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "summary": "内塔尼亚胡和反对派领袖Gadi Eisenkot试图弥合他们之间的“重大分歧”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T14:47:03Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-280d002e42020d82f3f77797",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-280d002e42020d82f3f77797",
+        "title": "瑞士投票赞成放宽严格的武器出口规则",
+        "originalTitle": "Switzerland votes to ease strict arms export rules",
+        "summary": "这一举动将允许向36个西方国家出售武器,即使这些国家处于战争状态,但反对者警告说,这威胁到该国的中立。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T14:09:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-aaeb953650c5541b1d3e6f5a",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-aaeb953650c5541b1d3e6f5a",
+        "title": "随着Victoria进入“未知领地”, 绿党准备成为反对派吗?",
+        "originalTitle": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+        "summary": "虽然劳动党可能超过他们,因为他们在计算进步,但Greens目前在州下院获得了更多的席位 现场投票追踪器、地图和座位计数 。 获得我们每天的政治电子邮件、免费应用程序或每日新闻播客 。 有一瞬间,维多利亚的政治景象似乎已经翻了头。 一位即将离任的劳动党议员建议把自己锁在公共基础设施上。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T14:00:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-2118237ecd6edb5221610d68",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-2118237ecd6edb5221610d68",
+        "title": "安格斯·泰勒要求复制维多利亚自由党的剧本 以击败联邦劳工局",
+        "originalTitle": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+        "summary": "自由派人士指出, 关注团结与经济恐惧, 劳工局担心通货膨胀是阿尔巴内斯政府陷入困境的联邦自由派人士认为Jess Wilson在维多利亚州获胜为安格斯·泰勒在下届选举中提供了一本剧本, 坚持不懈地关注选民的经济关切,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T14:00:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-cd3094e57d08da96d9197a1f",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-cd3094e57d08da96d9197a1f",
+        "title": "农民和传统所有者不可能结成联盟,防止NT成为数据中心“倾销地”。",
+        "originalTitle": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+        "summary": "地区社区担心他们会为城市数据中心的反弹付出代价, 包括凯萨琳南部370公里的超规模校园 获取我们每天的政治邮件, 免费的应用程序或每日的新闻播客 新联盟正在形成（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T14:00:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-79709eca2daeebb8c8cae110",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-79709eca2daeebb8c8cae110",
+        "title": "海滩男孩们共同创建者 Mike Love 85岁就去世了",
+        "originalTitle": "The Beach Boys co-founder Mike Love dies aged 85",
+        "summary": "他因美国乐队的出击而闻名 包括加州女孩 良好的振动和我在附近（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T10:50:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-9d13cd2bcc2b3a1cec074a53",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-9d13cd2bcc2b3a1cec074a53",
+        "title": "克里姆林宫利用体育使侵略合法化,",
+        "originalTitle": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+        "summary": "爱沙尼亚领导人敦促欧盟禁止俄罗斯人参加他所说的克里姆林宫用来“使其侵略合法化”的体育赛事。 爱沙尼亚总理米哈尔(Kristen Michal)对卫报说,他感到乐观。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T10:00:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-38aea96b8706621ec14eb9be",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-38aea96b8706621ec14eb9be",
+        "title": "为什么西班牙的当选如此重要",
+        "originalTitle": "Why Spain's election is so important",
+        "summary": "数以百万计的西班牙人正前往投票站,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T08:41:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-16811b85117e66cee0ade815",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-16811b85117e66cee0ade815",
+        "title": "“一无所获,一无所获”:一个民族候选人质疑维多利亚竞选战略",
+        "originalTitle": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+        "summary": "候选人和竞选者问,鉴于全州初级选票激增,该党是否尽力争取到预期的下议院席位? 实况投票追踪器、地图和席位计数?（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-11-29T06:15:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-29537421cb1631c0b11457c8",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-29537421cb1631c0b11457c8",
+        "title": "邦迪海滩射击英雄 在澳大利亚荣获最勇敢的荣誉",
+        "originalTitle": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+        "summary": "艾哈迈德·艾哈迈德去年12月在悉尼的邦迪海滩枪击中,处理并解除了一名枪手的武装。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T05:44:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-54ec637ea850fda0a024864f",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-54ec637ea850fda0a024864f",
+        "title": "洛杉矶遭到5.0级地震和多次余震袭击",
+        "originalTitle": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "summary": "洛杉矶国际机场(LAX)的窗户被破碎,而一些商店和居民则报告受损。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T02:00:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-7e859990d8b817477729357a",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-7e859990d8b817477729357a",
+        "title": "肯亚不断崛起的政治明星能把受人欢迎变成总统竞选吗?",
+        "originalTitle": "Can Kenya's rising political star turn popularity into a presidential bid?",
+        "summary": "这名44岁的政治家在严厉批评总统鲁托后变得年轻。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T00:58:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
+    },
+    {
+      "eventId": "rss-540ef57313c7e3b7683ee8e9",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "data": {
+        "id": "rss-540ef57313c7e3b7683ee8e9",
+        "title": "改革还是破坏承诺?",
+        "originalTitle": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+        "summary": "改变三重锁的计划 已成为最近最有争议的政府提案之一（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-11-29T00:01:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-11-29T19:42:00.617571Z",
+        "updatedAt": "2026-11-29T19:42:00.617571Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-11-29T19:42:00.617571Z",
+      "at": "2026-11-29T19:42:00.617571Z",
+      "kind": "GitHub Actions 采集",
+      "count": 25,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 9}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-11-29T04:28:44.091683Z",
       "at": "2026-11-29T04:28:44.091683Z",
