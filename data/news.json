@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T20:14:48.217213Z",
+  "updatedAt": "2026-12-05T05:04:50.128227Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -107838,6 +107838,538 @@
       "tokens": [],
       "firstSeen": "2026-12-04T20:14:48.217213Z",
       "updatedAt": "2026-12-04T20:14:48.217213Z"
+    },
+    {
+      "id": "rss-764401de10fe440c9a2bdaf3",
+      "title": "在巴基斯坦被扣为人质的矿工中至少有两名澳大利亚人",
+      "originalTitle": "At least two Australians among miners taken hostage in Pakistan",
+      "summary": "民兵袭击了Barrick Mining的Reko Diq铜黄金项目的一个营地,并劫持了包括外国人在内的若干人作为人质。 据报告,至少有两名澳大利亚人被分离主义分子在袭击巴基斯坦西南部的一个采矿营地时劫持。 \" 澳大利亚政府正在紧急努力确定这一事件的情况 \" 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T04:28:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-7a2382654dd364fff28889cd",
+      "title": "安东尼・阿尔巴内斯 第一次参观马拉戈 唐纳德・特朗普将G20晚宴搬迁",
+      "originalTitle": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+      "summary": "美国总统说,在唐纳德·特朗普将即将到来的G20峰会晚宴搬到他的棕榈滩度假胜地之后,本月将首次邀请来自“非常重要的国家”的多达15位世界领导人访问Mar-a-Lago。 星期五上午当地时间,美国总统告诉记者们,12月14日,世界领导人将聚集在他的棕榈滩家中,而不是12月14日。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-05T04:23:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-5b3a24e402f9e7084149a87d",
+      "title": "儿童的智能手表加上热量计数器会引发饮食紊乱恐惧",
+      "originalTitle": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "summary": "健康专家说,儿童永远不应该跟踪卡路里,智能设备可以导致痴呆行为。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Lauren的六岁女儿在今年的圣诞节名单中有一个天赋:一个聪明的表,最好是一个带她最爱的玩具“芭比 ” ( Babie ) 。 Lauren Gogled “Barbie 聪明的孩子手表 ” ( Barbie smart watch for kids) , 并发现了一个亚马逊 Li 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T02:32:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-11e87ac1b360f3d479eb676e",
+      "title": "美国最高法院不会阻止袭击者的行刑",
+      "originalTitle": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "Nidal Hasan于2009年在得克萨斯州基地杀害了13名手无寸铁的士兵,定于星期六面对行刑队。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T02:00:24Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-39c310c23ba3fb012435f791",
+      "title": "Nvidia在新的证交会档案中 指责自己的老板",
+      "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "解释为什么季度报告迟到, 公司指出一个问题 与\"顶端的调子。\"（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T01:29:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-5a39c45f93fc7f4a254933bb",
+      "title": "现在技术",
+      "originalTitle": "Tech Now",
+      "summary": "高空气球被部署 来驱动更准确的天气预报。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-05T01:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-8070e13f8298167de8bf94c6",
+      "title": "据报道,OpenAI的年化收入徘徊在50B美元。",
+      "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "据报告,该季度的收入停滞不前,但该公司说,其两种新的前沿模式也存在开账单问题,广告收入可能正在改善。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-05T00:14:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-f1f109abb3c506e7d17646cb",
+      "title": "哟又回来了,让我们想起了 互联网好玩的时代",
+      "originalTitle": "Yo is back to remind us of a time when the internet was fun",
+      "summary": "Yo, 2014 年的纯一字信使获得了现代的重啟, 带有端对端加密、 部件等等 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-04T22:22:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-805c523ed4bf278e45997c6b",
+      "title": "TSMC给亚利桑那州工厂加了100B 因为大家都渴得要薯片",
+      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "TSMC会再向亚利桑那州新的芯片工厂 投入1000亿美元（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-04T22:07:35Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-7782e83701b975f92305792a",
+      "title": "特朗普在死后赦免爵士传奇 比莉・假日",
+      "originalTitle": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary": "特朗普的赦免是在爵士歌手被判 拥有毒品罪近80年之后（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-04T21:55:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-01d91e532b58ddf318b4485a",
+      "title": "阿波罗研究部主任表示,",
+      "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI在其实验室接待独立评估员的试点已经遇到一些投诉。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-04T21:02:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-74e4fe924f25e935a1150225",
+      "title": "古巴谴责飞机因“侵犯”其领空而投掷传单。",
+      "originalTitle": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的事件是“明显的反革命挑衅”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-04T20:54:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-a087b95f20129626a561ac56",
+      "title": "印度给全球创业投资者一个更清晰的税务游戏,",
+      "originalTitle": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "数月的行业游说使得海外投资者清楚了解在印度如何要求税收条约福利。（机器翻译；尚未完成正文核查。）",
+      "category": "动物 / 自然",
+      "publishedAt": "2026-12-04T20:51:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
+    },
+    {
+      "id": "rss-ed455f8c40fcd36ac8868671",
+      "title": "她花了几百万在前夫和家人身上 然后他们残忍地杀了她",
+      "originalTitle": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "summary": "Abby Choi的谋杀案 是香港有史以来最臭名昭著的谋杀案之一（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-04T19:02:19Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-05T05:04:50.128227Z",
+      "updatedAt": "2026-12-05T05:04:50.128227Z"
     }
   ],
   "history": [
@@ -227037,9 +227569,604 @@
         "firstSeen": "2026-12-04T20:14:48.217213Z",
         "updatedAt": "2026-12-04T20:14:48.217213Z"
       }
+    },
+    {
+      "eventId": "rss-764401de10fe440c9a2bdaf3",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-764401de10fe440c9a2bdaf3",
+        "title": "在巴基斯坦被扣为人质的矿工中至少有两名澳大利亚人",
+        "originalTitle": "At least two Australians among miners taken hostage in Pakistan",
+        "summary": "民兵袭击了Barrick Mining的Reko Diq铜黄金项目的一个营地,并劫持了包括外国人在内的若干人作为人质。 据报告,至少有两名澳大利亚人被分离主义分子在袭击巴基斯坦西南部的一个采矿营地时劫持。 \" 澳大利亚政府正在紧急努力确定这一事件的情况 \" 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T04:28:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-7a2382654dd364fff28889cd",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-7a2382654dd364fff28889cd",
+        "title": "安东尼・阿尔巴内斯 第一次参观马拉戈 唐纳德・特朗普将G20晚宴搬迁",
+        "originalTitle": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+        "summary": "美国总统说,在唐纳德·特朗普将即将到来的G20峰会晚宴搬到他的棕榈滩度假胜地之后,本月将首次邀请来自“非常重要的国家”的多达15位世界领导人访问Mar-a-Lago。 星期五上午当地时间,美国总统告诉记者们,12月14日,世界领导人将聚集在他的棕榈滩家中,而不是12月14日。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-05T04:23:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-5b3a24e402f9e7084149a87d",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-5b3a24e402f9e7084149a87d",
+        "title": "儿童的智能手表加上热量计数器会引发饮食紊乱恐惧",
+        "originalTitle": "Children’s smartwatches with calorie counters spark eating disorder fears",
+        "summary": "健康专家说,儿童永远不应该跟踪卡路里,智能设备可以导致痴呆行为。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Lauren的六岁女儿在今年的圣诞节名单中有一个天赋:一个聪明的表,最好是一个带她最爱的玩具“芭比 ” ( Babie ) 。 Lauren Gogled “Barbie 聪明的孩子手表 ” ( Barbie smart watch for kids) , 并发现了一个亚马逊 Li 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T02:32:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-11e87ac1b360f3d479eb676e",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-11e87ac1b360f3d479eb676e",
+        "title": "美国最高法院不会阻止袭击者的行刑",
+        "originalTitle": "US Supreme Court will not stop Fort Hood attacker's execution",
+        "summary": "Nidal Hasan于2009年在得克萨斯州基地杀害了13名手无寸铁的士兵,定于星期六面对行刑队。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T02:00:24Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-39c310c23ba3fb012435f791",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-39c310c23ba3fb012435f791",
+        "title": "Nvidia在新的证交会档案中 指责自己的老板",
+        "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "summary": "解释为什么季度报告迟到, 公司指出一个问题 与\"顶端的调子。\"（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T01:29:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-5a39c45f93fc7f4a254933bb",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-5a39c45f93fc7f4a254933bb",
+        "title": "现在技术",
+        "originalTitle": "Tech Now",
+        "summary": "高空气球被部署 来驱动更准确的天气预报。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-05T01:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-8070e13f8298167de8bf94c6",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-8070e13f8298167de8bf94c6",
+        "title": "据报道,OpenAI的年化收入徘徊在50B美元。",
+        "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "summary": "据报告,该季度的收入停滞不前,但该公司说,其两种新的前沿模式也存在开账单问题,广告收入可能正在改善。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-05T00:14:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-f1f109abb3c506e7d17646cb",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-f1f109abb3c506e7d17646cb",
+        "title": "哟又回来了,让我们想起了 互联网好玩的时代",
+        "originalTitle": "Yo is back to remind us of a time when the internet was fun",
+        "summary": "Yo, 2014 年的纯一字信使获得了现代的重啟, 带有端对端加密、 部件等等 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-04T22:22:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-805c523ed4bf278e45997c6b",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-805c523ed4bf278e45997c6b",
+        "title": "TSMC给亚利桑那州工厂加了100B 因为大家都渴得要薯片",
+        "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "summary": "TSMC会再向亚利桑那州新的芯片工厂 投入1000亿美元（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-04T22:07:35Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-7782e83701b975f92305792a",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-7782e83701b975f92305792a",
+        "title": "特朗普在死后赦免爵士传奇 比莉・假日",
+        "originalTitle": "Trump posthumously pardons jazz legend Billie Holiday",
+        "summary": "特朗普的赦免是在爵士歌手被判 拥有毒品罪近80年之后（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-04T21:55:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-01d91e532b58ddf318b4485a",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-01d91e532b58ddf318b4485a",
+        "title": "阿波罗研究部主任表示,",
+        "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "summary": "OpenAI在其实验室接待独立评估员的试点已经遇到一些投诉。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-04T21:02:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-74e4fe924f25e935a1150225",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-74e4fe924f25e935a1150225",
+        "title": "古巴谴责飞机因“侵犯”其领空而投掷传单。",
+        "originalTitle": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+        "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的事件是“明显的反革命挑衅”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-04T20:54:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-a087b95f20129626a561ac56",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-a087b95f20129626a561ac56",
+        "title": "印度给全球创业投资者一个更清晰的税务游戏,",
+        "originalTitle": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "数月的行业游说使得海外投资者清楚了解在印度如何要求税收条约福利。（机器翻译；尚未完成正文核查。）",
+        "category": "动物 / 自然",
+        "publishedAt": "2026-12-04T20:51:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
+    },
+    {
+      "eventId": "rss-ed455f8c40fcd36ac8868671",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "data": {
+        "id": "rss-ed455f8c40fcd36ac8868671",
+        "title": "她花了几百万在前夫和家人身上 然后他们残忍地杀了她",
+        "originalTitle": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "summary": "Abby Choi的谋杀案 是香港有史以来最臭名昭著的谋杀案之一（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-04T19:02:19Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-05T05:04:50.128227Z",
+        "updatedAt": "2026-12-05T05:04:50.128227Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-05T05:04:50.128227Z",
+      "at": "2026-12-05T05:04:50.128227Z",
+      "kind": "GitHub Actions 采集",
+      "count": 14,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 4}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 3}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-04T20:14:48.217213Z",
       "at": "2026-12-04T20:14:48.217213Z",
