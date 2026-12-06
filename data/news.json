@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T04:45:14.794962Z",
+  "updatedAt": "2026-12-06T19:39:21.276449Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -110080,6 +110080,956 @@
       "tokens": [],
       "firstSeen": "2026-12-06T04:45:14.794962Z",
       "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-a4810f2e19057d3b9196496b",
+      "title": "冈比亚总统在紧凑的选举中赢得第三任",
+      "originalTitle": "Gambian president wins third term in tight election",
+      "summary": "阿达马·巴罗狭隘地击败了他的主要对手和前总统乌赛努·达尔博,结果显示。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-06T18:53:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-d9d7ff00c41bd3a34bb31d49",
+      "title": "民主党参议院领袖查克·舒默不会在2028年竞选连任",
+      "originalTitle": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "即将上任的参议院多数党领袖 1974年首次赢得了总统职位 说\"这是我通过接力棒的地方\"（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-06T18:02:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-e62fb43ae96eaa5437b966c1",
+      "title": "法国总统希望 Le Pen 加入意大利的Meloni 参加右翼节庆",
+      "originalTitle": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "法国右翼领导人Marine Le Pen是意大利总统的一次性盟友,他在年度政治活动上向她介绍了她。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T17:18:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-49da557deb91c6cbf541ba32",
+      "title": "当地团体指出,在尼日利亚高原的袭击中,数十人丧生。",
+      "originalTitle": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "summary": "暴力已经蔓延到至少11个村庄,使得房屋被毁,居民逃离家园。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T17:18:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-74b224db8787672bbc5ce17a",
+      "title": "TechCrunch 流动性:关于Zooox、AI和现代公司在缩放机器人轴的作用的首席执行官",
+      "originalTitle": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-06T17:05:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-8506ae9e444a904e1960c239",
+      "title": "伊朗说,妇女可以骑摩托车,但她们必须戴头巾。",
+      "originalTitle": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "德黑兰启动了一项方案,允许妇女领取摩托车执照,并有警察提供的条件。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T16:45:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-d9e7646d830c6a251fcd98f7",
+      "title": "纽约人游行庆祝移民厨师在地铁袭击中丧生",
+      "originalTitle": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "11月,一名42岁的厨师兼中国移民梁洁蔡在下班后乘火车回家,当时三名青少年袭击了他。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T16:45:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-91ae6dc2d53c57a88fdd551b",
+      "title": "Pangram CEO说,我们应该“不要假装它的AI探测器是“不可错的”",
+      "originalTitle": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "连Panggram CEO Max Spero也认为,将启动的AI检测工具视为“不可错”是错误的。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-06T16:32:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-030f294da7951ebf8ca1bda3",
+      "title": "迷恋《斑点包装》了吗?",
+      "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "一旦你沉迷于2026年的Spotify包装 和你那神秘的音频双胞胎 这里还有别的模仿者要检查（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-5ca97fd2359d7df06cf6bf4b",
+      "title": "警告世卫组织头儿",
+      "originalTitle": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "世界卫生组织总干事指出, 武装冲突正在“削弱”埃博拉疫情爆发中心的反应。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T14:08:35Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-b2ccc129ac3859b1b233b56c",
+      "title": "报告发现,澳大利亚在电气化方面落后于亚洲贸易伙伴。",
+      "originalTitle": "Australia lags behind Asian trading partners in electrification, report finds",
+      "summary": "世界自然基金会-澳大利亚说,整个亚洲向电力和国内能源的结构性转变,使澳大利亚经济暴露在气候和环境编辑Adam Morton的免费清洁空气通讯中,主要亚洲经济体依赖化石燃料进口的电力比澳大利亚快,使澳大利亚家庭和国民经济处于弱势地位。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T14:01:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-c2314ae85674ae98cddf590f",
+      "title": "悉尼拍卖额在储备银行会议之前保持在六年的最低水平",
+      "originalTitle": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "summary": "在周日结束的一周内拍卖的财产有一半以上没有出售,根据Cotality数据,全国许可率达44.4%。 买下我们的每日政治电子邮件、免费应用程序或每日新闻播客。 第二周,悉尼的拍卖记录了自Covid大流行崩溃以来最坏的结果,预期储备银行将把利率保持在Tuesd的18年高水平。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T14:00:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-71e415a1037ff2b0eb83d67c",
+      "title": "有毒排放:澳大利亚的污染监测系统 \" 不再适合目的 \"",
+      "originalTitle": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+      "summary": "独家:苯是已知的与白血病和其他血液癌有关的致癌物,对此世界卫生组织指出,“不能推荐安全水平的接触 ” 。 环境监管者“严重关切”来自A区气体设施的致癌性空气污染物的“系统漏报 ” 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T14:00:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-09d319bee7ebb24973ae3ac6",
+      "title": "维兰坎尼在学习期间面临一万元的留校费。 劳工局的签证是否改变过?",
+      "originalTitle": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+      "summary": "移民研究所主任说,“越来越严厉的”政策可能走得太远,使太多的移民望而却步。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客国际学生警告说,政府在遏制移民的运动中将失去“真正的人才和研究能力 ” , 专家说,新规则可能导致过度的纠正。 生物技术家Velankanni Jesika Nadar(Velankan Jesika Nadar)是一个生物技术家。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T14:00:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-9d250f0c64fef8b3e1147335",
+      "title": "在澳大利亚东部的鲨鱼袭击中,Surfer死亡",
+      "originalTitle": "Surfer dies in shark attack in eastern Australia",
+      "summary": "警方确认冲浪者是22岁的Phillip Davies, 当地媒体报道。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T13:24:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-05dfc9c5994350dfdc29acdf",
+      "title": "邦迪海滩枪击事件一年后 澳大利亚记得",
+      "originalTitle": "One year on from Bondi Beach shooting, Australia remembers",
+      "summary": "数千人聚集在悉尼的邦迪海滩 参加犹太节日Hanukkah。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T13:04:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-a3442e871461726fdd00d96a",
+      "title": "哈马斯军事首长在加沙夜间袭击中丧生",
+      "originalTitle": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "以色列国防军说,哈马斯军事部门负责人Nafez Sabih被杀死,“是为了消除他的威胁”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T12:17:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-a77bafeba14f6b47ce63a874",
+      "title": "芝加哥医学明星Marlyne Barrett在48岁时死亡",
+      "originalTitle": "Chicago Med star Marlyne Barrett dies aged 48",
+      "summary": "一名代表告诉《人民》杂志,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T12:09:52Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-266126b3a9b22852fdb8c3e4",
+      "title": "去年,澳大利亚发生了最严重的恐怖袭击。 今年,邦迪海滩看到泪水、欢笑和蔑视。",
+      "originalTitle": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "summary": "Anthony Albanese告诉众人, “你并不孤单 ” , 因为在12月14日的Hanukah庆典上,数千人想起了失去的生命。 12个月前,在悉尼邦迪海滩举行的Hanukah庆典成为了澳大利亚最恐怖袭击的场所。 星期天,同一个地方是该国历史学家中最大的犹太人集会的所在地。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T11:01:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-01e7f5ae70206ba27de96e3f",
+      "title": "人群聚集在邦迪海滩 纪念大规模枪击周年纪念日",
+      "originalTitle": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "数千人聚集在悉尼,纪念Hanukkah庆典发生致命的大规模枪击事件一年。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T10:51:18Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-bb4d5605ba5dc9904b1d73ea",
+      "title": "哥伦比亚坠毁后英国跑者“ 稳定 ”",
+      "originalTitle": "British runner 'stable' after Colombia crash",
+      "summary": "Humphreys的团队说 他被\"隔离和插管\" 并\"在医院受到很好的照顾\"（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T10:48:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-946189aeb8910b44afcc1153",
+      "title": "马德里的Palacio del Caplicho在从废墟中营救后首次向公众开放",
+      "originalTitle": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+      "summary": "长期被遗忘的18世纪宫殿是为奥苏纳公爵夫人建造的,他是戈亚和`他们中最大的女权主义者 ' 的守护者。 18世纪宫殿位于马德里,其墙壁曾与弗朗西斯科·德戈亚的作品交织在一起,其优雅的沙龙与西班牙启蒙运动的思想、辩论和激情交织在一起,在经过艰苦的重现之后,首次向公众开放。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T09:00:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-cc96f4e0924db41373b6af5b",
+      "title": "断绝与家人的联系是毁灭性的 但我找到了安宁",
+      "originalTitle": "'Cutting contact with my family was devastating, but I found peace'",
+      "summary": "非洲的一些青年人正在脱离传统的家庭生活观念,变得更加个人主义。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T08:58:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-e137c1567fe946a3c6ff1381",
+      "title": "\" 后面的Stab \" :在关键的圣诞节期间,Sellers关闭了Etsy的商店,执行新的AI政策。",
+      "originalTitle": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "summary": "在圣诞节之前移动意味着失去节日销售,但小企业很生气,它们的内容可以用来训练AI模型艺术家和制造商关闭其在Etsy的商店,尽管这意味着在网上市场说它们的内容可以用来训练AI模型之后,在关键的圣诞节销售中丢失了。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-06T08:00:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-22b7fc955d10b0c992049d1f",
+      "title": "中央情报局主任说,至少到冬天结束,普京不可能考虑乌克兰的和平协议。",
+      "originalTitle": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "summary": "“约翰·拉特克利夫”说,俄罗斯总统计划在今年冬天打破基辅,但克里姆林宫对战争的评估比美国情报机构弗拉基米尔·普京的评估“更加神圣 ” , 中央情报局主任说,明年春天前不可能考虑以外交手段结束乌克兰战争。 克里姆林宫准备在冬天战斗,而乌克兰则坚持其立场,约翰·拉特克利夫说,布。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-06T05:15:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T19:39:21.276449Z",
+      "updatedAt": "2026-12-06T19:39:21.276449Z"
     }
   ],
   "history": [
@@ -231757,9 +232707,1066 @@
         "firstSeen": "2026-12-06T04:45:14.794962Z",
         "updatedAt": "2026-12-06T04:45:14.794962Z"
       }
+    },
+    {
+      "eventId": "rss-a4810f2e19057d3b9196496b",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-a4810f2e19057d3b9196496b",
+        "title": "冈比亚总统在紧凑的选举中赢得第三任",
+        "originalTitle": "Gambian president wins third term in tight election",
+        "summary": "阿达马·巴罗狭隘地击败了他的主要对手和前总统乌赛努·达尔博,结果显示。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-06T18:53:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-d9d7ff00c41bd3a34bb31d49",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-d9d7ff00c41bd3a34bb31d49",
+        "title": "民主党参议院领袖查克·舒默不会在2028年竞选连任",
+        "originalTitle": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "summary": "即将上任的参议院多数党领袖 1974年首次赢得了总统职位 说\"这是我通过接力棒的地方\"（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-06T18:02:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-e62fb43ae96eaa5437b966c1",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-e62fb43ae96eaa5437b966c1",
+        "title": "法国总统希望 Le Pen 加入意大利的Meloni 参加右翼节庆",
+        "originalTitle": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+        "summary": "法国右翼领导人Marine Le Pen是意大利总统的一次性盟友,他在年度政治活动上向她介绍了她。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T17:18:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-49da557deb91c6cbf541ba32",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-49da557deb91c6cbf541ba32",
+        "title": "当地团体指出,在尼日利亚高原的袭击中,数十人丧生。",
+        "originalTitle": "Dozens killed in attacks in Nigerian plateau, local group says",
+        "summary": "暴力已经蔓延到至少11个村庄,使得房屋被毁,居民逃离家园。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T17:18:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-74b224db8787672bbc5ce17a",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-74b224db8787672bbc5ce17a",
+        "title": "TechCrunch 流动性:关于Zooox、AI和现代公司在缩放机器人轴的作用的首席执行官",
+        "originalTitle": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-06T17:05:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-8506ae9e444a904e1960c239",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-8506ae9e444a904e1960c239",
+        "title": "伊朗说,妇女可以骑摩托车,但她们必须戴头巾。",
+        "originalTitle": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "summary": "德黑兰启动了一项方案,允许妇女领取摩托车执照,并有警察提供的条件。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T16:45:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-d9e7646d830c6a251fcd98f7",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-d9e7646d830c6a251fcd98f7",
+        "title": "纽约人游行庆祝移民厨师在地铁袭击中丧生",
+        "originalTitle": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "summary": "11月,一名42岁的厨师兼中国移民梁洁蔡在下班后乘火车回家,当时三名青少年袭击了他。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T16:45:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-91ae6dc2d53c57a88fdd551b",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-91ae6dc2d53c57a88fdd551b",
+        "title": "Pangram CEO说,我们应该“不要假装它的AI探测器是“不可错的”",
+        "originalTitle": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "summary": "连Panggram CEO Max Spero也认为,将启动的AI检测工具视为“不可错”是错误的。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-06T16:32:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-030f294da7951ebf8ca1bda3",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-030f294da7951ebf8ca1bda3",
+        "title": "迷恋《斑点包装》了吗?",
+        "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "summary": "一旦你沉迷于2026年的Spotify包装 和你那神秘的音频双胞胎 这里还有别的模仿者要检查（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-5ca97fd2359d7df06cf6bf4b",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-5ca97fd2359d7df06cf6bf4b",
+        "title": "警告世卫组织头儿",
+        "originalTitle": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "summary": "世界卫生组织总干事指出, 武装冲突正在“削弱”埃博拉疫情爆发中心的反应。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T14:08:35Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-b2ccc129ac3859b1b233b56c",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-b2ccc129ac3859b1b233b56c",
+        "title": "报告发现,澳大利亚在电气化方面落后于亚洲贸易伙伴。",
+        "originalTitle": "Australia lags behind Asian trading partners in electrification, report finds",
+        "summary": "世界自然基金会-澳大利亚说,整个亚洲向电力和国内能源的结构性转变,使澳大利亚经济暴露在气候和环境编辑Adam Morton的免费清洁空气通讯中,主要亚洲经济体依赖化石燃料进口的电力比澳大利亚快,使澳大利亚家庭和国民经济处于弱势地位。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T14:01:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-c2314ae85674ae98cddf590f",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-c2314ae85674ae98cddf590f",
+        "title": "悉尼拍卖额在储备银行会议之前保持在六年的最低水平",
+        "originalTitle": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+        "summary": "在周日结束的一周内拍卖的财产有一半以上没有出售,根据Cotality数据,全国许可率达44.4%。 买下我们的每日政治电子邮件、免费应用程序或每日新闻播客。 第二周,悉尼的拍卖记录了自Covid大流行崩溃以来最坏的结果,预期储备银行将把利率保持在Tuesd的18年高水平。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T14:00:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-71e415a1037ff2b0eb83d67c",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-71e415a1037ff2b0eb83d67c",
+        "title": "有毒排放:澳大利亚的污染监测系统 \" 不再适合目的 \"",
+        "originalTitle": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+        "summary": "独家:苯是已知的与白血病和其他血液癌有关的致癌物,对此世界卫生组织指出,“不能推荐安全水平的接触 ” 。 环境监管者“严重关切”来自A区气体设施的致癌性空气污染物的“系统漏报 ” 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T14:00:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-09d319bee7ebb24973ae3ac6",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-09d319bee7ebb24973ae3ac6",
+        "title": "维兰坎尼在学习期间面临一万元的留校费。 劳工局的签证是否改变过?",
+        "originalTitle": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+        "summary": "移民研究所主任说,“越来越严厉的”政策可能走得太远,使太多的移民望而却步。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客国际学生警告说,政府在遏制移民的运动中将失去“真正的人才和研究能力 ” , 专家说,新规则可能导致过度的纠正。 生物技术家Velankanni Jesika Nadar(Velankan Jesika Nadar)是一个生物技术家。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T14:00:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-9d250f0c64fef8b3e1147335",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-9d250f0c64fef8b3e1147335",
+        "title": "在澳大利亚东部的鲨鱼袭击中,Surfer死亡",
+        "originalTitle": "Surfer dies in shark attack in eastern Australia",
+        "summary": "警方确认冲浪者是22岁的Phillip Davies, 当地媒体报道。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T13:24:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-05dfc9c5994350dfdc29acdf",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-05dfc9c5994350dfdc29acdf",
+        "title": "邦迪海滩枪击事件一年后 澳大利亚记得",
+        "originalTitle": "One year on from Bondi Beach shooting, Australia remembers",
+        "summary": "数千人聚集在悉尼的邦迪海滩 参加犹太节日Hanukkah。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T13:04:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-a3442e871461726fdd00d96a",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-a3442e871461726fdd00d96a",
+        "title": "哈马斯军事首长在加沙夜间袭击中丧生",
+        "originalTitle": "Hamas military chief killed in overnight Gaza strike",
+        "summary": "以色列国防军说,哈马斯军事部门负责人Nafez Sabih被杀死,“是为了消除他的威胁”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T12:17:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-a77bafeba14f6b47ce63a874",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-a77bafeba14f6b47ce63a874",
+        "title": "芝加哥医学明星Marlyne Barrett在48岁时死亡",
+        "originalTitle": "Chicago Med star Marlyne Barrett dies aged 48",
+        "summary": "一名代表告诉《人民》杂志,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T12:09:52Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-266126b3a9b22852fdb8c3e4",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-266126b3a9b22852fdb8c3e4",
+        "title": "去年,澳大利亚发生了最严重的恐怖袭击。 今年,邦迪海滩看到泪水、欢笑和蔑视。",
+        "originalTitle": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+        "summary": "Anthony Albanese告诉众人, “你并不孤单 ” , 因为在12月14日的Hanukah庆典上,数千人想起了失去的生命。 12个月前,在悉尼邦迪海滩举行的Hanukah庆典成为了澳大利亚最恐怖袭击的场所。 星期天,同一个地方是该国历史学家中最大的犹太人集会的所在地。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T11:01:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-01e7f5ae70206ba27de96e3f",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-01e7f5ae70206ba27de96e3f",
+        "title": "人群聚集在邦迪海滩 纪念大规模枪击周年纪念日",
+        "originalTitle": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "summary": "数千人聚集在悉尼,纪念Hanukkah庆典发生致命的大规模枪击事件一年。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T10:51:18Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-bb4d5605ba5dc9904b1d73ea",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-bb4d5605ba5dc9904b1d73ea",
+        "title": "哥伦比亚坠毁后英国跑者“ 稳定 ”",
+        "originalTitle": "British runner 'stable' after Colombia crash",
+        "summary": "Humphreys的团队说 他被\"隔离和插管\" 并\"在医院受到很好的照顾\"（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T10:48:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-946189aeb8910b44afcc1153",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-946189aeb8910b44afcc1153",
+        "title": "马德里的Palacio del Caplicho在从废墟中营救后首次向公众开放",
+        "originalTitle": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+        "summary": "长期被遗忘的18世纪宫殿是为奥苏纳公爵夫人建造的,他是戈亚和`他们中最大的女权主义者 ' 的守护者。 18世纪宫殿位于马德里,其墙壁曾与弗朗西斯科·德戈亚的作品交织在一起,其优雅的沙龙与西班牙启蒙运动的思想、辩论和激情交织在一起,在经过艰苦的重现之后,首次向公众开放。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T09:00:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-cc96f4e0924db41373b6af5b",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-cc96f4e0924db41373b6af5b",
+        "title": "断绝与家人的联系是毁灭性的 但我找到了安宁",
+        "originalTitle": "'Cutting contact with my family was devastating, but I found peace'",
+        "summary": "非洲的一些青年人正在脱离传统的家庭生活观念,变得更加个人主义。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T08:58:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-e137c1567fe946a3c6ff1381",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-e137c1567fe946a3c6ff1381",
+        "title": "\" 后面的Stab \" :在关键的圣诞节期间,Sellers关闭了Etsy的商店,执行新的AI政策。",
+        "originalTitle": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+        "summary": "在圣诞节之前移动意味着失去节日销售,但小企业很生气,它们的内容可以用来训练AI模型艺术家和制造商关闭其在Etsy的商店,尽管这意味着在网上市场说它们的内容可以用来训练AI模型之后,在关键的圣诞节销售中丢失了。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-06T08:00:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
+    },
+    {
+      "eventId": "rss-22b7fc955d10b0c992049d1f",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "data": {
+        "id": "rss-22b7fc955d10b0c992049d1f",
+        "title": "中央情报局主任说,至少到冬天结束,普京不可能考虑乌克兰的和平协议。",
+        "originalTitle": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+        "summary": "“约翰·拉特克利夫”说,俄罗斯总统计划在今年冬天打破基辅,但克里姆林宫对战争的评估比美国情报机构弗拉基米尔·普京的评估“更加神圣 ” , 中央情报局主任说,明年春天前不可能考虑以外交手段结束乌克兰战争。 克里姆林宫准备在冬天战斗,而乌克兰则坚持其立场,约翰·拉特克利夫说,布。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-06T05:15:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T19:39:21.276449Z",
+        "updatedAt": "2026-12-06T19:39:21.276449Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-06T19:39:21.276449Z",
+      "at": "2026-12-06T19:39:21.276449Z",
+      "kind": "GitHub Actions 采集",
+      "count": 25,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 8}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-06T04:45:14.794962Z",
       "at": "2026-12-06T04:45:14.794962Z",
