@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05T19:41:21.318055Z",
+  "updatedAt": "2026-12-06T04:45:14.794962Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -109700,6 +109700,386 @@
       "tokens": [],
       "firstSeen": "2026-12-05T19:41:21.318055Z",
       "updatedAt": "2026-12-05T19:41:21.318055Z"
+    },
+    {
+      "id": "rss-9d9dc2e363dc20bcf80a70e2",
+      "title": "威尔逊政府考虑取消墨尔本郊区铁路圈作为项目审查",
+      "originalTitle": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "summary": "罗德·埃德丁顿爵士在新总理杰西·威尔逊(Jess Wilson)询问SRL是否符合维多利亚州的最佳利益。 维多利亚联盟政府将在对已经建设的昂贵工程进行三个月的审查中,调查取消墨尔本有争议的郊区铁路圈的问题。 杰西·威尔(Jess Wil)（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T03:55:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-3649ba812c44ce6828164d69",
+      "title": "在新南威尔士州南海岸被怀疑遭到鲨鱼袭击后 寻找失踪的冲浪者时 发现了遗骸",
+      "originalTitle": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "summary": "警方说,在20多岁的男子在Naroma南部的Handkerchep海滩遭到鲨鱼袭击后,警方就停止搜索。 星期天,请接我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 警察说,他们找到了属于失踪男子的遗骸和冲浪板的一部分。 据报告,此人在新南威尔士南海岸Naroma附近的海滩上遭到鲨鱼袭击。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T02:05:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-4fd6eb900d84819f2138741d",
+      "title": "Albanese誓言在2028年的联邦大选中,",
+      "originalTitle": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+      "summary": "总理说,“最好忽视”领导人的评论,而吉姆·查尔默斯则在周五的年中经济最新消息中标出100个“不同储蓄 ” 。 我们的每日政治电子邮件、免费应用程序或每日新闻播客安东尼·阿尔巴内斯说,在劳工党在维多利亚州大选中败选后,他将“无限期地”参加下一次联邦选举。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-06T01:39:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-854ff28b59ce9c279318f17b",
+      "title": "撞击,丢失和隐藏的宝石 - 使2026年的游戏",
+      "originalTitle": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "这些是引起我们注意的游戏, 他们告诉我们关于更广泛的电子游戏行业。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T00:37:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-48e074b2ed4502f3b18094fb",
+      "title": "观察:我们所知道的巴基斯坦地雷遭到攻击的情况",
+      "originalTitle": "Watch: What we know about attack on Pakistan mine",
+      "summary": "当局说,三名外国国民和五名巴基斯坦人在巴基斯坦俾路支地区对一个采矿项目的激进攻击中丧生。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T22:59:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-88f34cbd7017dae08f598b86",
+      "title": "Albanese谴责在巴基斯坦地雷中被武装分子杀害的澳大利亚人质之后发生的恐怖袭击。",
+      "originalTitle": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+      "summary": "巴基斯坦外交部证实,在军事团体攻击巴里克采矿公司的雷科·迪克铜金项目后,八名被害的外国国民中有三名。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 一名澳大利亚人质是在武装民兵攻击巴基斯坦外交部的加拿大矿工巴里克·迪克铜金矿项目后被杀害的八人之一。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T21:27:32Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-96345447d4b1c3cf99410da7",
+      "title": "OpenAI和人类说他们的发现引发了美国的加密警告",
+      "originalTitle": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "两家公司说,它们查明了安全系统的弱点,并向国家安全局披露了这一点。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-05T20:56:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-2e96244ecf15393b53070dbc",
+      "title": "Luigi Mangione的律师要求最高监禁25年",
+      "originalTitle": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "summary": "28岁的Luigi Mangione 于8月认罪 罪名是谋杀2024年 联合医疗首席执行官Brian Thompson（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T20:46:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-30dcb36e482c6904992c35d6",
+      "title": "OpenAI和人类说新发现的加密弱点`不是直接的威胁'。",
+      "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI和人类组织发表了一项联合声明,讨论最近的研究,这些研究显然引发了联邦安全机构的警钟。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-05T20:22:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
+    },
+    {
+      "id": "rss-cf5f323ff80d2cc8c67eb9cc",
+      "title": "希腊税务站因网络攻击暂时关闭",
+      "originalTitle": "Greece tax site temporarily taken offline over cyber-attack",
+      "summary": "希腊当局正在调查以政府系统为目标的黑客的规模和来源。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-05T20:16:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-06T04:45:14.794962Z",
+      "updatedAt": "2026-12-06T04:45:14.794962Z"
     }
   ],
   "history": [
@@ -230957,9 +231337,436 @@
         "firstSeen": "2026-12-05T19:41:21.318055Z",
         "updatedAt": "2026-12-05T19:41:21.318055Z"
       }
+    },
+    {
+      "eventId": "rss-9d9dc2e363dc20bcf80a70e2",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-9d9dc2e363dc20bcf80a70e2",
+        "title": "威尔逊政府考虑取消墨尔本郊区铁路圈作为项目审查",
+        "originalTitle": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+        "summary": "罗德·埃德丁顿爵士在新总理杰西·威尔逊(Jess Wilson)询问SRL是否符合维多利亚州的最佳利益。 维多利亚联盟政府将在对已经建设的昂贵工程进行三个月的审查中,调查取消墨尔本有争议的郊区铁路圈的问题。 杰西·威尔(Jess Wil)（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T03:55:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-3649ba812c44ce6828164d69",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-3649ba812c44ce6828164d69",
+        "title": "在新南威尔士州南海岸被怀疑遭到鲨鱼袭击后 寻找失踪的冲浪者时 发现了遗骸",
+        "originalTitle": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+        "summary": "警方说,在20多岁的男子在Naroma南部的Handkerchep海滩遭到鲨鱼袭击后,警方就停止搜索。 星期天,请接我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 警察说,他们找到了属于失踪男子的遗骸和冲浪板的一部分。 据报告,此人在新南威尔士南海岸Naroma附近的海滩上遭到鲨鱼袭击。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T02:05:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-4fd6eb900d84819f2138741d",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-4fd6eb900d84819f2138741d",
+        "title": "Albanese誓言在2028年的联邦大选中,",
+        "originalTitle": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+        "summary": "总理说,“最好忽视”领导人的评论,而吉姆·查尔默斯则在周五的年中经济最新消息中标出100个“不同储蓄 ” 。 我们的每日政治电子邮件、免费应用程序或每日新闻播客安东尼·阿尔巴内斯说,在劳工党在维多利亚州大选中败选后,他将“无限期地”参加下一次联邦选举。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-06T01:39:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-854ff28b59ce9c279318f17b",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-854ff28b59ce9c279318f17b",
+        "title": "撞击,丢失和隐藏的宝石 - 使2026年的游戏",
+        "originalTitle": "Hits, misses and hidden gems - the games that made 2026",
+        "summary": "这些是引起我们注意的游戏, 他们告诉我们关于更广泛的电子游戏行业。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T00:37:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-48e074b2ed4502f3b18094fb",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-48e074b2ed4502f3b18094fb",
+        "title": "观察:我们所知道的巴基斯坦地雷遭到攻击的情况",
+        "originalTitle": "Watch: What we know about attack on Pakistan mine",
+        "summary": "当局说,三名外国国民和五名巴基斯坦人在巴基斯坦俾路支地区对一个采矿项目的激进攻击中丧生。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T22:59:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-88f34cbd7017dae08f598b86",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-88f34cbd7017dae08f598b86",
+        "title": "Albanese谴责在巴基斯坦地雷中被武装分子杀害的澳大利亚人质之后发生的恐怖袭击。",
+        "originalTitle": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+        "summary": "巴基斯坦外交部证实,在军事团体攻击巴里克采矿公司的雷科·迪克铜金项目后,八名被害的外国国民中有三名。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 一名澳大利亚人质是在武装民兵攻击巴基斯坦外交部的加拿大矿工巴里克·迪克铜金矿项目后被杀害的八人之一。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T21:27:32Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-96345447d4b1c3cf99410da7",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-96345447d4b1c3cf99410da7",
+        "title": "OpenAI和人类说他们的发现引发了美国的加密警告",
+        "originalTitle": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "summary": "两家公司说,它们查明了安全系统的弱点,并向国家安全局披露了这一点。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-05T20:56:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-2e96244ecf15393b53070dbc",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-2e96244ecf15393b53070dbc",
+        "title": "Luigi Mangione的律师要求最高监禁25年",
+        "originalTitle": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+        "summary": "28岁的Luigi Mangione 于8月认罪 罪名是谋杀2024年 联合医疗首席执行官Brian Thompson（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T20:46:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-30dcb36e482c6904992c35d6",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-30dcb36e482c6904992c35d6",
+        "title": "OpenAI和人类说新发现的加密弱点`不是直接的威胁'。",
+        "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI和人类组织发表了一项联合声明,讨论最近的研究,这些研究显然引发了联邦安全机构的警钟。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-05T20:22:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
+    },
+    {
+      "eventId": "rss-cf5f323ff80d2cc8c67eb9cc",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "data": {
+        "id": "rss-cf5f323ff80d2cc8c67eb9cc",
+        "title": "希腊税务站因网络攻击暂时关闭",
+        "originalTitle": "Greece tax site temporarily taken offline over cyber-attack",
+        "summary": "希腊当局正在调查以政府系统为目标的黑客的规模和来源。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-05T20:16:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-06T04:45:14.794962Z",
+        "updatedAt": "2026-12-06T04:45:14.794962Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-06T04:45:14.794962Z",
+      "at": "2026-12-06T04:45:14.794962Z",
+      "kind": "GitHub Actions 采集",
+      "count": 10,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 3}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 4}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-05T19:41:21.318055Z",
       "at": "2026-12-05T19:41:21.318055Z",
