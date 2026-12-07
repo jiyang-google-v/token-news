@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T19:39:21.276449Z",
+  "updatedAt": "2026-12-07T05:03:06.994607Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -111030,6 +111030,538 @@
       "tokens": [],
       "firstSeen": "2026-12-06T19:39:21.276449Z",
       "updatedAt": "2026-12-06T19:39:21.276449Z"
+    },
+    {
+      "id": "rss-231ded4f4eafcac2cffe74c3",
+      "title": "杀死新南威尔士海岸冲浪者的鲨鱼咬 相信是来自幼小的白人",
+      "originalTitle": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
+      "summary": "这是今年在澳大利亚发生的第六次致命鲨鱼攻击事件, 但是在Narooma地区发生的第一次严重咬伤。 利用我们的突发新闻电子邮件、免费应用程序或每日新闻播客从冲浪板上留下的Bite标记来识别致命攻击澳大利亚东南部22岁冲浪者的鲨鱼类型。 菲利普·戴维斯的遗体是在星期天下午在报道冲浪后发现的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T04:25:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-423c82f667c90a750c737811",
+      "title": "华尔街每天23小时的新交易开始在亚洲",
+      "originalTitle": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "现在亚洲主要金融中心的投资者在自己的工作日更容易进行美国股票交易。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T04:25:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-db3b63163e0d615ec78d2cc9",
+      "title": "Alan Jones的辩护在5名“诚实可信的”男子提供性侵犯证据后崩溃,",
+      "originalTitle": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
+      "summary": "法庭在审判前2GB东道主时听取终结辩论,该东道主对19项猥亵攻击罪和两项性接触罪不认罪。 听播客Alan Jones在审判中说的话。 Alan Jones的辩护小组在他四个月的审判开始时,在5名“诚实、可信的”男子提供证据证明他们遭到猥亵攻击或性接触后,全面的指控崩溃。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T04:16:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-ac39c5492ff61dfb4790fef8",
+      "title": "黑网上售出的10米Woolworth客户的黑客个人资料",
+      "originalTitle": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+      "summary": "超级市场巨人表示歉意 : “ 确定一些声称与客户相关的数据样本出现在网上 ” ( Get our break news email, free app 或每日新闻播客 ) 。 黑客在黑暗的网络上提出出售上星期在伍尔沃斯黑客中获得的多达1400万澳大利亚人的个人信息,超市巨人证实了这一点。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T03:41:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-bfca73366898d1f7f361b4b2",
+      "title": "寻找失踪的MH370飞机履历",
+      "originalTitle": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "summary": "马来西亚航空公司的喷气机于2014年消失,引发了航空史上最大的搜索行动之一。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T01:35:32Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-d7cb1ee21da2edb2b5711ca9",
+      "title": "Eisenkot说他准备成立以色列政府",
+      "originalTitle": "Eisenkot says he's ready to form Israeli government",
+      "summary": "他的宣言使他更接近于取代本雅明·内塔尼亚胡,走向少数政府。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T01:32:32Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-bd9eb6a627b768dedaac4994",
+      "title": "Jacinta Nampijinpa Price因诽谤土著领袖而被命令赔偿15万美元",
+      "originalTitle": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "自由参议员Jacinta Nampijinpa Price被命令向一个大型土著土地委员会主席支付150 000美元的损失赔偿。 中央土地委员会首席执行官Lesley Turner于7月起诉了Price。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T00:47:03Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-938430b8b3c05172ea3a46c2",
+      "title": "美军说,在霍尔木兹附近坠落的战斗机是“友好火力”事件",
+      "originalTitle": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "在F-16战斗机意外遭到另一架美国飞机袭击后,该飞行员被喷射出,被一艘无人驾驶飞机救出。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T00:45:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-a677ba5900d56ab68f90352b",
+      "title": "印度想成为芯片发电站,有什么阻碍呢?",
+      "originalTitle": "India wants to be a chip powerhouse. What's standing in its way?",
+      "summary": "尽管政府有推力, 追赶台湾或韩国需要时间, 专家说。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-07T00:28:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-a0c6843090948d23a1d6fbc7",
+      "title": "可能患埃博拉的新南威尔士州人被送往生物防护设施进行检测",
+      "originalTitle": "NSW man with possible Ebola transported to biocontainment facility for testing",
+      "summary": "旅行者在逃离刚果民主共和国回国时没有症状, 也不会有传染性, 当局说, 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客, 新南威尔士州一名可能感染埃博拉病毒的男子在从致命疾病爆发的中心返回后, 将在悉尼的生物防护设施接受测试。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T23:53:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-e809073b8bab3ac08ebf77fc",
+      "title": "工党指出,Tories有可能向英国-欧盟关系中投掷手榴弹,并计划离开欧洲人权法院。",
+      "originalTitle": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "summary": "排他性:欧盟部长说巴德诺奇的计划可能会破坏耶稣受难日协议,因为议员们对欧盟协议的投票可能破坏耶稣受难日协议 — — 她退出欧洲人权公约(ECHR)的计划,欧盟关系部长将在星期一说,因为劳工党和保守党在这个问题上划出了战线。 保守党领导人的建议“可能引发一场战争 ” 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T22:00:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-2a85c7e34ed3dd7f116b953c",
+      "title": "Anything 关闭了它的 AI 应用程序建设器 一年后达到 $100 M 的估值 。",
+      "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "任何事都暗示 其应用程序建设客户 迁移到对立的Replit。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-06T21:42:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-b6ed7718b1b909900c2b5089",
+      "title": "SNL 灯笼是Jensen Huang参议院听证会的“两党胡言乱语”",
+      "originalTitle": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "这可能是不可避免的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T21:03:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
+    },
+    {
+      "id": "rss-5a04c1dedaceb89b51d9b846",
+      "title": "检察总长Todd Blanche认为Nvidia没有犯下任何罪行",
+      "originalTitle": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "美国司法部长在多场周日新闻节目上 为Nvidia辩护（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-06T20:29:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-07T05:03:06.994607Z",
+      "updatedAt": "2026-12-07T05:03:06.994607Z"
     }
   ],
   "history": [
@@ -233757,9 +234289,604 @@
         "firstSeen": "2026-12-06T19:39:21.276449Z",
         "updatedAt": "2026-12-06T19:39:21.276449Z"
       }
+    },
+    {
+      "eventId": "rss-231ded4f4eafcac2cffe74c3",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-231ded4f4eafcac2cffe74c3",
+        "title": "杀死新南威尔士海岸冲浪者的鲨鱼咬 相信是来自幼小的白人",
+        "originalTitle": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
+        "summary": "这是今年在澳大利亚发生的第六次致命鲨鱼攻击事件, 但是在Narooma地区发生的第一次严重咬伤。 利用我们的突发新闻电子邮件、免费应用程序或每日新闻播客从冲浪板上留下的Bite标记来识别致命攻击澳大利亚东南部22岁冲浪者的鲨鱼类型。 菲利普·戴维斯的遗体是在星期天下午在报道冲浪后发现的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T04:25:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-423c82f667c90a750c737811",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-423c82f667c90a750c737811",
+        "title": "华尔街每天23小时的新交易开始在亚洲",
+        "originalTitle": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "summary": "现在亚洲主要金融中心的投资者在自己的工作日更容易进行美国股票交易。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T04:25:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-db3b63163e0d615ec78d2cc9",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-db3b63163e0d615ec78d2cc9",
+        "title": "Alan Jones的辩护在5名“诚实可信的”男子提供性侵犯证据后崩溃,",
+        "originalTitle": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
+        "summary": "法庭在审判前2GB东道主时听取终结辩论,该东道主对19项猥亵攻击罪和两项性接触罪不认罪。 听播客Alan Jones在审判中说的话。 Alan Jones的辩护小组在他四个月的审判开始时,在5名“诚实、可信的”男子提供证据证明他们遭到猥亵攻击或性接触后,全面的指控崩溃。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T04:16:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-ac39c5492ff61dfb4790fef8",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-ac39c5492ff61dfb4790fef8",
+        "title": "黑网上售出的10米Woolworth客户的黑客个人资料",
+        "originalTitle": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+        "summary": "超级市场巨人表示歉意 : “ 确定一些声称与客户相关的数据样本出现在网上 ” ( Get our break news email, free app 或每日新闻播客 ) 。 黑客在黑暗的网络上提出出售上星期在伍尔沃斯黑客中获得的多达1400万澳大利亚人的个人信息,超市巨人证实了这一点。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T03:41:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-bfca73366898d1f7f361b4b2",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-bfca73366898d1f7f361b4b2",
+        "title": "寻找失踪的MH370飞机履历",
+        "originalTitle": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+        "summary": "马来西亚航空公司的喷气机于2014年消失,引发了航空史上最大的搜索行动之一。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T01:35:32Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-d7cb1ee21da2edb2b5711ca9",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-d7cb1ee21da2edb2b5711ca9",
+        "title": "Eisenkot说他准备成立以色列政府",
+        "originalTitle": "Eisenkot says he's ready to form Israeli government",
+        "summary": "他的宣言使他更接近于取代本雅明·内塔尼亚胡,走向少数政府。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T01:32:32Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-bd9eb6a627b768dedaac4994",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-bd9eb6a627b768dedaac4994",
+        "title": "Jacinta Nampijinpa Price因诽谤土著领袖而被命令赔偿15万美元",
+        "originalTitle": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+        "summary": "自由参议员Jacinta Nampijinpa Price被命令向一个大型土著土地委员会主席支付150 000美元的损失赔偿。 中央土地委员会首席执行官Lesley Turner于7月起诉了Price。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T00:47:03Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-938430b8b3c05172ea3a46c2",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-938430b8b3c05172ea3a46c2",
+        "title": "美军说,在霍尔木兹附近坠落的战斗机是“友好火力”事件",
+        "originalTitle": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "summary": "在F-16战斗机意外遭到另一架美国飞机袭击后,该飞行员被喷射出,被一艘无人驾驶飞机救出。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T00:45:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-a677ba5900d56ab68f90352b",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-a677ba5900d56ab68f90352b",
+        "title": "印度想成为芯片发电站,有什么阻碍呢?",
+        "originalTitle": "India wants to be a chip powerhouse. What's standing in its way?",
+        "summary": "尽管政府有推力, 追赶台湾或韩国需要时间, 专家说。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-07T00:28:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-a0c6843090948d23a1d6fbc7",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-a0c6843090948d23a1d6fbc7",
+        "title": "可能患埃博拉的新南威尔士州人被送往生物防护设施进行检测",
+        "originalTitle": "NSW man with possible Ebola transported to biocontainment facility for testing",
+        "summary": "旅行者在逃离刚果民主共和国回国时没有症状, 也不会有传染性, 当局说, 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客, 新南威尔士州一名可能感染埃博拉病毒的男子在从致命疾病爆发的中心返回后, 将在悉尼的生物防护设施接受测试。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T23:53:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-e809073b8bab3ac08ebf77fc",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-e809073b8bab3ac08ebf77fc",
+        "title": "工党指出,Tories有可能向英国-欧盟关系中投掷手榴弹,并计划离开欧洲人权法院。",
+        "originalTitle": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+        "summary": "排他性:欧盟部长说巴德诺奇的计划可能会破坏耶稣受难日协议,因为议员们对欧盟协议的投票可能破坏耶稣受难日协议 — — 她退出欧洲人权公约(ECHR)的计划,欧盟关系部长将在星期一说,因为劳工党和保守党在这个问题上划出了战线。 保守党领导人的建议“可能引发一场战争 ” 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T22:00:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-2a85c7e34ed3dd7f116b953c",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-2a85c7e34ed3dd7f116b953c",
+        "title": "Anything 关闭了它的 AI 应用程序建设器 一年后达到 $100 M 的估值 。",
+        "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "任何事都暗示 其应用程序建设客户 迁移到对立的Replit。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-06T21:42:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-b6ed7718b1b909900c2b5089",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-b6ed7718b1b909900c2b5089",
+        "title": "SNL 灯笼是Jensen Huang参议院听证会的“两党胡言乱语”",
+        "originalTitle": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "summary": "这可能是不可避免的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T21:03:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
+    },
+    {
+      "eventId": "rss-5a04c1dedaceb89b51d9b846",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "data": {
+        "id": "rss-5a04c1dedaceb89b51d9b846",
+        "title": "检察总长Todd Blanche认为Nvidia没有犯下任何罪行",
+        "originalTitle": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "summary": "美国司法部长在多场周日新闻节目上 为Nvidia辩护（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-06T20:29:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-07T05:03:06.994607Z",
+        "updatedAt": "2026-12-07T05:03:06.994607Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-07T05:03:06.994607Z",
+      "at": "2026-12-07T05:03:06.994607Z",
+      "kind": "GitHub Actions 采集",
+      "count": 14,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 4}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-06T19:39:21.276449Z",
       "at": "2026-12-06T19:39:21.276449Z",
