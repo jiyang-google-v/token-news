@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T04:45:19.383922Z",
+  "updatedAt": "2026-12-13T03:30:21.249638Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -122848,6 +122848,1184 @@
       "tokens": [],
       "firstSeen": "2026-12-12T04:45:19.383922Z",
       "updatedAt": "2026-12-12T04:45:19.383922Z"
+    },
+    {
+      "id": "rss-df2ac9e656811b1040423eb6",
+      "title": "雪梨音乐节后,两人死亡三人受命 在那里可以进行避孕药测试",
+      "originalTitle": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+      "summary": "我们的突发新闻电子邮件、免费的应用程序或每日新闻播客, 两人死亡, 另有三名年轻人在悉尼音乐节后身处危急状态。（机器翻译；尚未完成正文核查。）",
+      "category": "网络文化",
+      "publishedAt": "2026-12-13T02:51:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-3e5905856a4b1c21e3fbc1ab",
+      "title": "在塞尔维亚爆炸工厂爆炸造成11人死亡,1 700多人受伤",
+      "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "该国地震调查显示,该地区在15分钟的时间内发生了10起以上的爆炸。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T02:09:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-1109c73c5d27f66e0cdbfbd3",
+      "title": "塞尔维亚炸药厂发生巨大爆炸,至少造成11人死亡",
+      "originalTitle": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "summary": "在贝尔格莱德附近的工业区发生爆炸,造成1 700多人受伤。 在Bari生产TNT和其他高爆炸剂的Prva Iskra国防工业厂,爆炸发生于当地大约3点,该厂在Bari生产TNT和其他高爆炸剂。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T01:18:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-d81f8ce178198846d2d40fa7",
+      "title": "澳洲各地的热浪即时警告「危险与生命危险」状况",
+      "originalTitle": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+      "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 仅两周到夏季的第二个多州热浪继续持续到星期天,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T01:13:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-54774f70e33ff5dadcce0a18",
+      "title": "Woolworths警告说,随着网络攻击的影响持续,圣诞节前会生产“差距”",
+      "originalTitle": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "Anthony Albanese说, “人类必须控制人工智能 ” , 当他在迈阿密为G20登陆时, 准备迎接AI公司,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T00:15:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-19bc1501153085516af1b5a2",
+      "title": "被害主厨梁杰蔡的家族呼吁团结一致 因为他在美国各地举行集会",
+      "originalTitle": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "上周六至少有84个城市举行了100多场集会, 抗议者要求为杀害“Jacky”事件负责,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T00:13:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-2c79a68c8c5de59c7c3b521d",
+      "title": "500份申请,没有运气:在中国找工作的学生人数最多。",
+      "originalTitle": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "对于中国毕业生来说,在经济放缓的情况下,认为学位将带来更美好生活的信念正在崩溃。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T22:59:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-98d7f9046c5e9d3773db3f5a",
+      "title": "Brooklyn的先锋作品说主办Palantir派对“非常抱歉”。",
+      "originalTitle": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "summary": "先锋工程公司继续处理 举办帕兰提尔节日晚会的后果（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T22:10:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-448c1ad557ea839cd7714c71",
+      "title": "谷歌可能暂停了它的工作 数据标签启动 Mercor",
+      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "这个新闻表面上与对Mercor在中国的生意的指控无关。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T20:50:56Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-65c2ed05b43f83f3ef371f42",
+      "title": "Trump在Zelenskyy发声,敦促在紧张的电话中前往莫斯科,FT报告",
+      "originalTitle": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "summary": "据报道,美国总统质疑乌克兰总统对结束俄罗斯正在其国家境内发动的战争的承诺。 特朗普与沃洛季米尔·日伦斯基的动荡关系再次引发了麻烦。 据报道,美国总统在乌克兰总统面前大声疾呼,并质疑他是否致力于结束俄罗斯在其国家发动的战争。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-12T20:15:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-1e4261bd29f86343b773d2af",
+      "title": "迷恋《斑点包装》了吗?",
+      "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "一旦你沉迷于2026年的Spotify包装 和你那神秘的音频双胞胎 这里还有别的模仿者要检查（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T20:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-b3368552e6ac8c4678e8b659",
+      "title": "塞尔维亚爆炸幸存者描述,",
+      "originalTitle": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "在贝尔格莱德附近Barič的夜间爆炸之后,已宣布三天为全国哀悼日。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T19:36:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-8d645032e189785d87c655cd",
+      "title": "比利时首相在预算谈判失败后辞职",
+      "originalTitle": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever在数月关于国家预算的谈判失败后退出。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-12T19:03:04Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-d4d916737561a51e75fed8cc",
+      "title": "Adelaide大学指控Joanna Howe对穆斯林和变性人发表“有害”的评论,",
+      "originalTitle": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+      "summary": "雇主回应反堕胎运动者的法律行动, 指控她羞辱她并损害她的名誉。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 反堕胎运动者和学者Joanna Howe 被阿德莱德大学指控对穆斯林和变性人发表“有害”的评论,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T19:00:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-efb2c34d35acadf9e765dcea",
+      "title": "比利时总理在未能商定削减成本预算后辞职",
+      "originalTitle": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "summary": "比利时总理巴特·德韦弗(Bart De Wever)的五党联盟无法达成紧缩储蓄协议。 比利时总理巴特·德韦弗(Bart De Wever)辞职并表示“深为失望 ” , 因为他的五党联合政府未能在几个月的谈判之后商定削减成本的预算。 尽管早些时候为一项协议设定了年终期限,但佛兰德保守派还是将协议交给了他的政府。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-12T18:38:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-d8100d9f3731ef5c3c17914c",
+      "title": "里维昂的冒险精神能活过机器人时代吗?",
+      "originalTitle": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "summary": "Rivian的户外品牌是它新的自主Uber的对立面,D2。 这是它如何演化的。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-12T18:06:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-fc7346e1d133e05a00a138df",
+      "title": "前开放会计师事务所和人类安全内部人员向立法者求助,以控制前雇主",
+      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "前OpenAI和人类安全雇员正在推动立法来减缓前沿的AI开发,他们担心实验室内部的竞争压力破坏了确保AI安全的努力。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-12T18:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-04f61fcd5cc8ff60201902bd",
+      "title": "塞尔维亚爆炸工厂发生巨大爆炸,11人死亡,1 770人受伤",
+      "originalTitle": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+      "summary": "塞尔维亚卫生部表示, 超过一千人因爆炸爆炸而受伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T17:59:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-d20510b778b486d61567c452",
+      "title": "塞尔维亚爆炸现场的BBC记者",
+      "originalTitle": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "summary": "塞尔维亚总理表示, 塞尔维亚一家爆炸工厂发生大规模爆炸, 造成11人死亡,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T17:59:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-2137846223283e0704ba0f76",
+      "title": "据报道,OpenAI看到收入大幅放缓",
+      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "据报道,开放国际公司11月未能达到大部分收入目标。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-12T17:27:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-bc7ca37d7f7b34136edc6583",
+      "title": "跟踪阅读和发现新书的最佳应用程序",
+      "originalTitle": "The best apps for tracking your reading and discovering new books",
+      "summary": "市场上有许多应用程序, 都承诺这样做, 所以我们编订了一份最佳软件的清单, 帮助您选择合适的软件。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T16:35:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-d08685de1b0d5cd1ee9d5b1a",
+      "title": "天窗巴迪是一个爱孩子的玩具 把杂务和例行公事变成游戏",
+      "originalTitle": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "summary": "\"天窗巴迪\"是一个新装置, 它像一个常规教练 为孩子们, 提醒他们刷牙和做床。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T16:12:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-ada92da28acc4f9f7006f946",
+      "title": "加泰罗尼亚分离主义领导人在流亡九年后返回西班牙",
+      "originalTitle": "Catalan separatist leader returns to Spain after nine years in exile",
+      "summary": "Carles Puigdemont再次呼吁建立独立的加泰罗尼亚州,因为卡泰罗尼亚2017年独立尝试失败的领袖Carles Puigdemont在流亡九年后回到西班牙,并再次呼吁建立独立的加泰罗尼亚州。 Puigdemont已经获得大赦,并在星期六受到数以千计的支持者的欢迎。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T14:52:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-94db1386bdf38c4064e4f58c",
+      "title": "因为梅塔拒绝与澳大利亚出版商进行交易,",
+      "originalTitle": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+      "summary": "独家新闻:Meta、Google、TikTok和微软的LinkedIn都被初步预测为澳大利亚新闻业每年筹集高达250万美元的计划覆盖。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T14:00:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-cdd37e6f9873bb221b5ea220",
+      "title": "前卡塔兰总统从流亡国外返回西班牙后再次发出独立呼吁",
+      "originalTitle": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont于2017年组织独立公投,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-12T13:56:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-324c403773b102aaabeacc26",
+      "title": "加沙的医生拯救了在以色列空袭中被杀死的母亲所生的婴儿",
+      "originalTitle": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "最近的袭击打破了对以色列新总理加迪·艾森科特的到来所持的谨慎乐观态度。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T12:44:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-896a178419f20f3c97ca4905",
+      "title": "\"这是一场灾难\": 塞尔维亚爆炸工厂的爆炸爆炸",
+      "originalTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "当地官员说,许多人死亡,数百人受伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T11:33:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-3dc512f6ed40f90206f521d0",
+      "title": "Gotye 控告Doechii 从一个我曾经认识的人那里得到的样本",
+      "originalTitle": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "歌手说他的歌从未被正式批准 用于说唱歌手的《焦虑》（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-12T07:42:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-4170dbe39dfe476ed3568ebd",
+      "title": "孩子们说,他们觉得自己很老 在九年后在K -pop - 尽管所有都不到30岁",
+      "originalTitle": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "summary": "英国广播公司坐在八人小组的座位上,谈论从图表到即将到来的强制兵役等所有问题。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-11T23:09:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-494d059b2ae15664f35f2c93",
+      "title": "厄立特里亚以“对等措施”威胁联合王国,",
+      "originalTitle": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "厄立特里亚政府指责内政大臣歪曲其对移民返回的立场。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-11T19:32:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-a710a1e8b6ad0c57f471a9f3",
+      "title": "拿破仑剑卖316万欧元,但必须永远留在法国",
+      "originalTitle": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "据说这把剑是拿破仑·波拿巴在马林戈战役中携带的,这是他向皇帝挺身的关键。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-11T17:48:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-13T03:30:21.249638Z",
+      "updatedAt": "2026-12-13T03:30:21.249638Z"
     }
   ],
   "history": [
@@ -258637,9 +259815,1318 @@
         "firstSeen": "2026-12-12T04:45:19.383922Z",
         "updatedAt": "2026-12-12T04:45:19.383922Z"
       }
+    },
+    {
+      "eventId": "rss-df2ac9e656811b1040423eb6",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-df2ac9e656811b1040423eb6",
+        "title": "雪梨音乐节后,两人死亡三人受命 在那里可以进行避孕药测试",
+        "originalTitle": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+        "summary": "我们的突发新闻电子邮件、免费的应用程序或每日新闻播客, 两人死亡, 另有三名年轻人在悉尼音乐节后身处危急状态。（机器翻译；尚未完成正文核查。）",
+        "category": "网络文化",
+        "publishedAt": "2026-12-13T02:51:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-3e5905856a4b1c21e3fbc1ab",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-3e5905856a4b1c21e3fbc1ab",
+        "title": "在塞尔维亚爆炸工厂爆炸造成11人死亡,1 700多人受伤",
+        "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+        "summary": "该国地震调查显示,该地区在15分钟的时间内发生了10起以上的爆炸。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T02:09:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-1109c73c5d27f66e0cdbfbd3",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-1109c73c5d27f66e0cdbfbd3",
+        "title": "塞尔维亚炸药厂发生巨大爆炸,至少造成11人死亡",
+        "originalTitle": "Huge blast at Serbian explosives factory kills at least 11 people",
+        "summary": "在贝尔格莱德附近的工业区发生爆炸,造成1 700多人受伤。 在Bari生产TNT和其他高爆炸剂的Prva Iskra国防工业厂,爆炸发生于当地大约3点,该厂在Bari生产TNT和其他高爆炸剂。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T01:18:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-d81f8ce178198846d2d40fa7",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-d81f8ce178198846d2d40fa7",
+        "title": "澳洲各地的热浪即时警告「危险与生命危险」状况",
+        "originalTitle": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+        "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 仅两周到夏季的第二个多州热浪继续持续到星期天,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T01:13:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-54774f70e33ff5dadcce0a18",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-54774f70e33ff5dadcce0a18",
+        "title": "Woolworths警告说,随着网络攻击的影响持续,圣诞节前会生产“差距”",
+        "originalTitle": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+        "summary": "Anthony Albanese说, “人类必须控制人工智能 ” , 当他在迈阿密为G20登陆时, 准备迎接AI公司,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T00:15:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-19bc1501153085516af1b5a2",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-19bc1501153085516af1b5a2",
+        "title": "被害主厨梁杰蔡的家族呼吁团结一致 因为他在美国各地举行集会",
+        "originalTitle": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "summary": "上周六至少有84个城市举行了100多场集会, 抗议者要求为杀害“Jacky”事件负责,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T00:13:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-2c79a68c8c5de59c7c3b521d",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-2c79a68c8c5de59c7c3b521d",
+        "title": "500份申请,没有运气:在中国找工作的学生人数最多。",
+        "originalTitle": "500 applications and no luck: A top student's battle to find a job in China",
+        "summary": "对于中国毕业生来说,在经济放缓的情况下,认为学位将带来更美好生活的信念正在崩溃。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T22:59:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-98d7f9046c5e9d3773db3f5a",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-98d7f9046c5e9d3773db3f5a",
+        "title": "Brooklyn的先锋作品说主办Palantir派对“非常抱歉”。",
+        "originalTitle": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+        "summary": "先锋工程公司继续处理 举办帕兰提尔节日晚会的后果（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T22:10:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-448c1ad557ea839cd7714c71",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-448c1ad557ea839cd7714c71",
+        "title": "谷歌可能暂停了它的工作 数据标签启动 Mercor",
+        "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+        "summary": "这个新闻表面上与对Mercor在中国的生意的指控无关。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T20:50:56Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-65c2ed05b43f83f3ef371f42",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-65c2ed05b43f83f3ef371f42",
+        "title": "Trump在Zelenskyy发声,敦促在紧张的电话中前往莫斯科,FT报告",
+        "originalTitle": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+        "summary": "据报道,美国总统质疑乌克兰总统对结束俄罗斯正在其国家境内发动的战争的承诺。 特朗普与沃洛季米尔·日伦斯基的动荡关系再次引发了麻烦。 据报道,美国总统在乌克兰总统面前大声疾呼,并质疑他是否致力于结束俄罗斯在其国家发动的战争。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-12T20:15:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-1e4261bd29f86343b773d2af",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-1e4261bd29f86343b773d2af",
+        "title": "迷恋《斑点包装》了吗?",
+        "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "summary": "一旦你沉迷于2026年的Spotify包装 和你那神秘的音频双胞胎 这里还有别的模仿者要检查（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T20:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-b3368552e6ac8c4678e8b659",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-b3368552e6ac8c4678e8b659",
+        "title": "塞尔维亚爆炸幸存者描述,",
+        "originalTitle": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "summary": "在贝尔格莱德附近Barič的夜间爆炸之后,已宣布三天为全国哀悼日。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T19:36:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-8d645032e189785d87c655cd",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-8d645032e189785d87c655cd",
+        "title": "比利时首相在预算谈判失败后辞职",
+        "originalTitle": "Belgium's prime minister resigns after failed budget negotiations",
+        "summary": "Bart De Wever在数月关于国家预算的谈判失败后退出。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-12T19:03:04Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-d4d916737561a51e75fed8cc",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-d4d916737561a51e75fed8cc",
+        "title": "Adelaide大学指控Joanna Howe对穆斯林和变性人发表“有害”的评论,",
+        "originalTitle": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+        "summary": "雇主回应反堕胎运动者的法律行动, 指控她羞辱她并损害她的名誉。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 反堕胎运动者和学者Joanna Howe 被阿德莱德大学指控对穆斯林和变性人发表“有害”的评论,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T19:00:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-efb2c34d35acadf9e765dcea",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-efb2c34d35acadf9e765dcea",
+        "title": "比利时总理在未能商定削减成本预算后辞职",
+        "originalTitle": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+        "summary": "比利时总理巴特·德韦弗(Bart De Wever)的五党联盟无法达成紧缩储蓄协议。 比利时总理巴特·德韦弗(Bart De Wever)辞职并表示“深为失望 ” , 因为他的五党联合政府未能在几个月的谈判之后商定削减成本的预算。 尽管早些时候为一项协议设定了年终期限,但佛兰德保守派还是将协议交给了他的政府。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-12T18:38:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-d8100d9f3731ef5c3c17914c",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-d8100d9f3731ef5c3c17914c",
+        "title": "里维昂的冒险精神能活过机器人时代吗?",
+        "originalTitle": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "summary": "Rivian的户外品牌是它新的自主Uber的对立面,D2。 这是它如何演化的。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-12T18:06:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-fc7346e1d133e05a00a138df",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-fc7346e1d133e05a00a138df",
+        "title": "前开放会计师事务所和人类安全内部人员向立法者求助,以控制前雇主",
+        "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "summary": "前OpenAI和人类安全雇员正在推动立法来减缓前沿的AI开发,他们担心实验室内部的竞争压力破坏了确保AI安全的努力。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-12T18:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-04f61fcd5cc8ff60201902bd",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-04f61fcd5cc8ff60201902bd",
+        "title": "塞尔维亚爆炸工厂发生巨大爆炸,11人死亡,1 770人受伤",
+        "originalTitle": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+        "summary": "塞尔维亚卫生部表示, 超过一千人因爆炸爆炸而受伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T17:59:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-d20510b778b486d61567c452",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-d20510b778b486d61567c452",
+        "title": "塞尔维亚爆炸现场的BBC记者",
+        "originalTitle": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+        "summary": "塞尔维亚总理表示, 塞尔维亚一家爆炸工厂发生大规模爆炸, 造成11人死亡,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T17:59:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-2137846223283e0704ba0f76",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-2137846223283e0704ba0f76",
+        "title": "据报道,OpenAI看到收入大幅放缓",
+        "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+        "summary": "据报道,开放国际公司11月未能达到大部分收入目标。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-12T17:27:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-bc7ca37d7f7b34136edc6583",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-bc7ca37d7f7b34136edc6583",
+        "title": "跟踪阅读和发现新书的最佳应用程序",
+        "originalTitle": "The best apps for tracking your reading and discovering new books",
+        "summary": "市场上有许多应用程序, 都承诺这样做, 所以我们编订了一份最佳软件的清单, 帮助您选择合适的软件。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T16:35:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-d08685de1b0d5cd1ee9d5b1a",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-d08685de1b0d5cd1ee9d5b1a",
+        "title": "天窗巴迪是一个爱孩子的玩具 把杂务和例行公事变成游戏",
+        "originalTitle": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+        "summary": "\"天窗巴迪\"是一个新装置, 它像一个常规教练 为孩子们, 提醒他们刷牙和做床。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T16:12:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-ada92da28acc4f9f7006f946",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-ada92da28acc4f9f7006f946",
+        "title": "加泰罗尼亚分离主义领导人在流亡九年后返回西班牙",
+        "originalTitle": "Catalan separatist leader returns to Spain after nine years in exile",
+        "summary": "Carles Puigdemont再次呼吁建立独立的加泰罗尼亚州,因为卡泰罗尼亚2017年独立尝试失败的领袖Carles Puigdemont在流亡九年后回到西班牙,并再次呼吁建立独立的加泰罗尼亚州。 Puigdemont已经获得大赦,并在星期六受到数以千计的支持者的欢迎。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T14:52:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-94db1386bdf38c4064e4f58c",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-94db1386bdf38c4064e4f58c",
+        "title": "因为梅塔拒绝与澳大利亚出版商进行交易,",
+        "originalTitle": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+        "summary": "独家新闻:Meta、Google、TikTok和微软的LinkedIn都被初步预测为澳大利亚新闻业每年筹集高达250万美元的计划覆盖。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T14:00:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-cdd37e6f9873bb221b5ea220",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-cdd37e6f9873bb221b5ea220",
+        "title": "前卡塔兰总统从流亡国外返回西班牙后再次发出独立呼吁",
+        "originalTitle": "Ex-Catalan president renews independence call after returning to Spain from exile",
+        "summary": "Carles Puigdemont于2017年组织独立公投,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-12T13:56:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-324c403773b102aaabeacc26",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-324c403773b102aaabeacc26",
+        "title": "加沙的医生拯救了在以色列空袭中被杀死的母亲所生的婴儿",
+        "originalTitle": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "summary": "最近的袭击打破了对以色列新总理加迪·艾森科特的到来所持的谨慎乐观态度。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T12:44:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-896a178419f20f3c97ca4905",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-896a178419f20f3c97ca4905",
+        "title": "\"这是一场灾难\": 塞尔维亚爆炸工厂的爆炸爆炸",
+        "originalTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "summary": "当地官员说,许多人死亡,数百人受伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T11:33:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-3dc512f6ed40f90206f521d0",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-3dc512f6ed40f90206f521d0",
+        "title": "Gotye 控告Doechii 从一个我曾经认识的人那里得到的样本",
+        "originalTitle": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+        "summary": "歌手说他的歌从未被正式批准 用于说唱歌手的《焦虑》（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-12T07:42:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-4170dbe39dfe476ed3568ebd",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-4170dbe39dfe476ed3568ebd",
+        "title": "孩子们说,他们觉得自己很老 在九年后在K -pop - 尽管所有都不到30岁",
+        "originalTitle": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+        "summary": "英国广播公司坐在八人小组的座位上,谈论从图表到即将到来的强制兵役等所有问题。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-11T23:09:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-494d059b2ae15664f35f2c93",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-494d059b2ae15664f35f2c93",
+        "title": "厄立特里亚以“对等措施”威胁联合王国,",
+        "originalTitle": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+        "summary": "厄立特里亚政府指责内政大臣歪曲其对移民返回的立场。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-11T19:32:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
+    },
+    {
+      "eventId": "rss-a710a1e8b6ad0c57f471a9f3",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "data": {
+        "id": "rss-a710a1e8b6ad0c57f471a9f3",
+        "title": "拿破仑剑卖316万欧元,但必须永远留在法国",
+        "originalTitle": "Napoleon sword sells for €3.16m but must remain permanently in France",
+        "summary": "据说这把剑是拿破仑·波拿巴在马林戈战役中携带的,这是他向皇帝挺身的关键。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-11T17:48:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-13T03:30:21.249638Z",
+        "updatedAt": "2026-12-13T03:30:21.249638Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-13T03:30:21.249638Z",
+      "at": "2026-12-13T03:30:21.249638Z",
+      "kind": "GitHub Actions 采集",
+      "count": 31,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 13}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 8}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-12T04:45:19.383922Z",
       "at": "2026-12-12T04:45:19.383922Z",
@@ -259332,13 +261819,6 @@
       "kind": "GitHub Actions 采集",
       "count": 22,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-19T07:40:15.171777Z",
-      "at": "2026-10-19T07:40:15.171777Z",
-      "kind": "GitHub Actions 采集",
-      "count": 15,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 6}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
