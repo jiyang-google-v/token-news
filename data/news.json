@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T03:30:21.249638Z",
+  "updatedAt": "2026-12-14T02:52:41.971796Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -124026,6 +124026,1222 @@
       "tokens": [],
       "firstSeen": "2026-12-13T03:30:21.249638Z",
       "updatedAt": "2026-12-13T03:30:21.249638Z"
+    },
+    {
+      "id": "rss-361eab2883d63888f65963db",
+      "title": "中国西北部地震中39人死亡,",
+      "originalTitle": "39 dead in earthquake in north-west China - state media",
+      "summary": "在中国西北部甘肃省发生5.8级地震后,另有数十人受伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T02:39:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-94fd469e465689e5ac882790",
+      "title": "Bondi纪念日最新消息:Albanese在Bondi纪念日为G20之行辩护;新南威尔士州5名警官因“例外勇敢”而获奖。",
+      "originalTitle": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
+      "summary": "悉尼将举办活动纪念去年大屠杀中遇难者。 州长最新消息指出,冲浪救生员表现出了“什么样的勇气 ” 。 州长萨姆·莫斯廷在邦迪宫外与记者们交谈,同时身着冲浪救生装备。 他们表现出了什么样的勇气和同情心,而不仅仅是冲浪救生员。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T02:30:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-557f81f581884d2efba28d41",
+      "title": "联盟赢得维多利亚历史上最大的议会多数,最终决定下议院席位",
+      "originalTitle": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
+      "summary": "自由党和全国党在立法议会的88个席位中赢得74席,因为工党减为仅3席,而绿党赢得9票,一党赢得2票,维多利亚州获得2票。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T02:29:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-ea85ad9be19635bd9d8c8f56",
+      "title": "Woolworths在网络攻击后遭到1.8亿美元的袭击,因为超市警告说会进一步损失",
+      "originalTitle": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+      "summary": "澳大利亚最大的超市连锁店说,在数据被破坏后,网上购物仍然停机。 在一次重大网络攻击击倒其在线购物门户并造成内部系统瘫痪后不到一周内,我们的突发新闻电子邮件、免费应用程序或每日新闻播客伍尔沃斯(Woolworths)遭受了约1.8亿美元的损失。 食品零售商警告说,在网络袭击中,当年的网络购物网关被切断时,网络购物网被切断。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T02:23:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-1722791af3764f5890d4a821",
+      "title": "Nacc发现「严重贪污行为」,",
+      "originalTitle": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
+      "summary": "前卫生官员John Dicer没有宣布与顾问发生利益冲突, 尽管她借了46 000美元购买财产, 反腐败监察报告发现我们突发新闻电子邮件、免费应用程序或每日新闻播客,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T01:30:19Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-132984f1419a2c6bc5819294",
+      "title": "Paul Martin,前加拿大总理和 \" G20之父 \" ,88岁死亡",
+      "originalTitle": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "summary": "前加拿大总理保罗·马丁(G20成立的关键人物之一)于88岁去世,他是自由党党员,2003年至2006年担任加拿大第21任总理。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-14T01:24:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-d6174dd29332604f21f16bec",
+      "title": "伯纳姆会打电话给普京 如果他加入G20视频",
+      "originalTitle": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "总理说,在与俄罗斯总统的任何会晤中,他将要求乌克兰立即停火。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-14T01:18:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-25aad6f57aa5e4a1718cc7b2",
+      "title": "加拿大前总理保罗·马丁于88岁去世",
+      "originalTitle": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "summary": "总理马克·卡尼(Mark Carney)说,马丁“献身于他的国家,留下了卓越的公共服务遗产”。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-14T01:08:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-354e588c3df7883c72f4aed8",
+      "title": "印度的银行客户应该担心他们的钱吗?",
+      "originalTitle": "Should India's bank customers be worried about their money?",
+      "summary": "全球袭击加剧了客户的恐惧,即使放款人加强了保障。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T23:34:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-7d9bd49f7a3238b9e7215246",
+      "title": "在2027年,苹果可以推出 智能眼镜和这么多iPhone",
+      "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "苹果将纪念iPhone20周年,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T21:51:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-bd63981ee732bb58207cac32",
+      "title": "塞尔维亚爆炸造成的死亡人数增至14人,因为仍有数千人流离失所",
+      "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "巴里奇爆炸造成1 700多人受伤,原因仍不清楚,官员们已警告不要进行猜测。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T20:59:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-38bb0c03a678f21c92c0faf9",
+      "title": "义鼓手Deen Castornovo在62岁时死亡",
+      "originalTitle": "Journey drummer Deen Castronovo dies aged 62",
+      "summary": "卡斯特罗诺沃在亚利桑那州发生医疗紧急事件后,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T20:10:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-84240f2911de0eb56b5733d7",
+      "title": "伯纳姆希望在20国集团首脑会议上与普京对抗乌克兰",
+      "originalTitle": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+      "summary": "联合王国首相说,当俄罗斯领导人通过视频连线加入时,他想“留在房间里”并呼吁停火。 Andy Burnham说,他将在20国集团峰会上看到弗拉基米尔·普京的视频连线时面对他,他说,他不打算离开会议室,而是要面对乌克兰的死亡人数。 总理说,他希望直接与鲁西人交谈。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-13T20:00:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-5d47c46e1ad6bb6c100c89ba",
+      "title": "现在交新朋友的最好应用",
+      "originalTitle": "The best apps to make new friends right now",
+      "summary": "我们汇编了一份友情应用程序清单, 从朋友发现平台,如BFF 到事件焦点,如Timeleft。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T20:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-147ee710fd9342b7d31e5f34",
+      "title": "Claude用户最大的要求是 AI 安全",
+      "originalTitle": "Claude users’ biggest request is AI safety",
+      "summary": "人类向490,074名克洛德和克洛德代码用户询问了AI如何影响他们的生活以及他们想要从公司得到什么。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-13T19:33:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-0bd615c7995b0526edaee045",
+      "title": "邦迪枪击事件一年过去了 一个分裂的澳大利亚在寻找希望",
+      "originalTitle": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "summary": "澳大利亚的形象 — — 一个和谐、安全的国家 — — 仍然被悲剧所粉碎。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T19:02:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-b653e8db96ca948b9bd05b9b",
+      "title": "协助破解巨速的华府的安静服装说,",
+      "originalTitle": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "summary": "一个60人的DC小组 帮助破解了巨型超速, 其领导者,谁运行它像启动, 说芯片走私问题 比人们欣赏的要大得多。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T18:46:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-33946a4068058edefdfd730b",
+      "title": "以色列新任外交部长说,加沙人民的苦难是“人类悲剧”。",
+      "originalTitle": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "summary": "在第一次主要讲话中,Yair Lapid说,加沙地带巴勒斯坦人的困境“无助于以色列的安全”。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-13T18:45:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-c1d31cbbf9bcbbe2e87b1670",
+      "title": "谁是大卫・利斯纳德, 强硬派 成为挑战者 海军陆战队勒庞?",
+      "originalTitle": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+      "summary": "坎恩的右翼市长正在总统大选中崛起,他想削减公共支出,并被比喻为阿根廷的哈维尔·米利(Javier Milie),他把自己塑造成一个马拉松、朋克爱好、反丑闻和自由市场激进分子,他认为他能够阻止法国极右领袖马里奥·勒庞的崛起。 坎恩保守派市长戴维·利斯纳尔德(David Lisnard)已经担任了他的第一位大总统。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T18:21:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-c8aeb6cfcef3176ba67c1bfa",
+      "title": "塞尔维亚在爆炸工厂发生致命爆炸后,开始哀悼三天",
+      "originalTitle": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "summary": "随着死亡人数上升到14人,敦促公众不要猜测爆炸原因,塞尔维亚在贝尔格莱德附近爆炸工厂爆炸造成14人死亡,近1 800人受伤后,已经开始三天的全国哀悼。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T17:15:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-4a6b048d4518ed0a968e4b6a",
+      "title": "TechCrunch 流动性:里维昂的自主权赌注开始得到回报",
+      "originalTitle": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-13T17:05:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-61e8bd691f9befda5778f8ec",
+      "title": "电视演员Lee Majors 87岁死亡",
+      "originalTitle": "TV actor Lee Majors dies aged 87",
+      "summary": "1960年代至1980年代,主要人物名声飞扬,在《堕落者》和《六百万富翁》中扮演电视角色。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T16:43:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-5c4642ceada790708415cc27",
+      "title": "在互联网上流传的AI Viking Slop,",
+      "originalTitle": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "这些视频与维京人启发的画面相呼应,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-13T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-0f6c368eaa0ae320632700d7",
+      "title": "塞尔维亚在爆炸工厂寻找致命爆炸原因时,死亡人数上升到13人。",
+      "originalTitle": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+      "summary": "在贝尔格莱德附近的爆炸工厂发生致命爆炸后宣布了三天的哀悼,造成1,700多人受伤。 塞尔维亚即将离任的卫生部长Zlatibor Lončar(Zlatibor Lončar)说,大约240人仍在医院就医。 街道和院子里充满了废墟、建筑物和房屋,窗户被炸掉,屋顶砖块被撕掉,类似一个被地震或冲突击中的地区。 继续阅读:（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T15:59:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-2cc31cfc788505769965b190",
+      "title": "研究者发现像俄亥俄州这样的电子游戏 可能会阻碍AI网络攻击",
+      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "研究人员发现了一种不寻常的工具,可以帮助消除AI驱动的网络攻击带来的日益严重的威胁。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-13T15:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-f9884ee7c775223f46aed907",
+      "title": "路易斯安那州决赛后 共和党在众议院赢得了最后两个决赛席位",
+      "originalTitle": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "在11月的中期选举中,没有候选人赢得多数后,星期六的投票开始。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T11:33:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-38fbe20c5917b4c1f27aaba8",
+      "title": "塞尔维亚爆炸现场的烟雾上升,原因不明",
+      "originalTitle": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "summary": "爆炸造成13人死亡,近1 800人受伤,居民仍然无法返回家园。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T10:38:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-dbeb11cc57149846cdffa033",
+      "title": "联合王国和丹麦探讨青年流动计划,以获得欧盟交易的回合排斥",
+      "originalTitle": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+      "summary": "年轻的英国人在丹麦学习面临限制,除非达成单独协议,允许英国和丹麦年轻人在英国和丹麦之间旅行、工作或学习的计划将在斯堪的纳维亚州被安迪·伯纳姆(Andy Burnham)最近与欧盟重置后,在英国和丹麦的会谈中讨论。 根据目前的协议,丹麦年轻人在英国当年不能来英国。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T08:40:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-6c0c3bf527b1d3c8f9f2babc",
+      "title": "“我的世界崩溃了”——被美国驱逐到中非共和国的古巴移民",
+      "originalTitle": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "summary": "英国广播公司的汤姆·贝特曼审视了特朗普政府所谓的第三国驱逐方案的影响,该方案将移民驱逐到他们没有联系的国家。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T04:13:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-854566d146b42003fd7b38d7",
+      "title": "Carney说,加拿大和印度将削减或取消大部分双边关税。",
+      "originalTitle": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "summary": "两国领导人说,他们成功地完成了关于贸易协议的谈判。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T03:36:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-f0c222c9eb51bbb710b24ae7",
+      "title": "逃脱的老虎在印度被活捉了一周",
+      "originalTitle": "Escaped tiger recaptured alive in India after a week on loose",
+      "summary": "逃离的老虎用大象、武装突击队、热无人机甚至活山羊发动了密集搜索。（机器翻译；尚未完成正文核查。）",
+      "category": "动物 / 自然",
+      "publishedAt": "2026-12-13T02:25:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
+    },
+    {
+      "id": "rss-073095d87e249e28d9d02bb3",
+      "title": "志愿人员向因塞尔维亚爆炸而流离失所的人提供床垫和食物",
+      "originalTitle": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "summary": "星期六晚些时候,从Barič周围地区撤离的数千人被要求离家出走,因为有可能发生进一步爆炸。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-13T00:02:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-14T02:52:41.971796Z",
+      "updatedAt": "2026-12-14T02:52:41.971796Z"
     }
   ],
   "history": [
@@ -261117,9 +262333,1360 @@
         "firstSeen": "2026-12-13T03:30:21.249638Z",
         "updatedAt": "2026-12-13T03:30:21.249638Z"
       }
+    },
+    {
+      "eventId": "rss-361eab2883d63888f65963db",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-361eab2883d63888f65963db",
+        "title": "中国西北部地震中39人死亡,",
+        "originalTitle": "39 dead in earthquake in north-west China - state media",
+        "summary": "在中国西北部甘肃省发生5.8级地震后,另有数十人受伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T02:39:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-94fd469e465689e5ac882790",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-94fd469e465689e5ac882790",
+        "title": "Bondi纪念日最新消息:Albanese在Bondi纪念日为G20之行辩护;新南威尔士州5名警官因“例外勇敢”而获奖。",
+        "originalTitle": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
+        "summary": "悉尼将举办活动纪念去年大屠杀中遇难者。 州长最新消息指出,冲浪救生员表现出了“什么样的勇气 ” 。 州长萨姆·莫斯廷在邦迪宫外与记者们交谈,同时身着冲浪救生装备。 他们表现出了什么样的勇气和同情心,而不仅仅是冲浪救生员。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T02:30:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-557f81f581884d2efba28d41",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-557f81f581884d2efba28d41",
+        "title": "联盟赢得维多利亚历史上最大的议会多数,最终决定下议院席位",
+        "originalTitle": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
+        "summary": "自由党和全国党在立法议会的88个席位中赢得74席,因为工党减为仅3席,而绿党赢得9票,一党赢得2票,维多利亚州获得2票。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T02:29:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-ea85ad9be19635bd9d8c8f56",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-ea85ad9be19635bd9d8c8f56",
+        "title": "Woolworths在网络攻击后遭到1.8亿美元的袭击,因为超市警告说会进一步损失",
+        "originalTitle": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+        "summary": "澳大利亚最大的超市连锁店说,在数据被破坏后,网上购物仍然停机。 在一次重大网络攻击击倒其在线购物门户并造成内部系统瘫痪后不到一周内,我们的突发新闻电子邮件、免费应用程序或每日新闻播客伍尔沃斯(Woolworths)遭受了约1.8亿美元的损失。 食品零售商警告说,在网络袭击中,当年的网络购物网关被切断时,网络购物网被切断。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T02:23:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-1722791af3764f5890d4a821",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-1722791af3764f5890d4a821",
+        "title": "Nacc发现「严重贪污行为」,",
+        "originalTitle": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
+        "summary": "前卫生官员John Dicer没有宣布与顾问发生利益冲突, 尽管她借了46 000美元购买财产, 反腐败监察报告发现我们突发新闻电子邮件、免费应用程序或每日新闻播客,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T01:30:19Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-132984f1419a2c6bc5819294",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-132984f1419a2c6bc5819294",
+        "title": "Paul Martin,前加拿大总理和 \" G20之父 \" ,88岁死亡",
+        "originalTitle": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+        "summary": "前加拿大总理保罗·马丁(G20成立的关键人物之一)于88岁去世,他是自由党党员,2003年至2006年担任加拿大第21任总理。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-14T01:24:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-d6174dd29332604f21f16bec",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-d6174dd29332604f21f16bec",
+        "title": "伯纳姆会打电话给普京 如果他加入G20视频",
+        "originalTitle": "Burnham will call out Putin if he joins G20 via video",
+        "summary": "总理说,在与俄罗斯总统的任何会晤中,他将要求乌克兰立即停火。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-14T01:18:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-25aad6f57aa5e4a1718cc7b2",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-25aad6f57aa5e4a1718cc7b2",
+        "title": "加拿大前总理保罗·马丁于88岁去世",
+        "originalTitle": "Canada's former Prime Minister Paul Martin dies aged 88",
+        "summary": "总理马克·卡尼(Mark Carney)说,马丁“献身于他的国家,留下了卓越的公共服务遗产”。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-14T01:08:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-354e588c3df7883c72f4aed8",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-354e588c3df7883c72f4aed8",
+        "title": "印度的银行客户应该担心他们的钱吗?",
+        "originalTitle": "Should India's bank customers be worried about their money?",
+        "summary": "全球袭击加剧了客户的恐惧,即使放款人加强了保障。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T23:34:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-7d9bd49f7a3238b9e7215246",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-7d9bd49f7a3238b9e7215246",
+        "title": "在2027年,苹果可以推出 智能眼镜和这么多iPhone",
+        "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "summary": "苹果将纪念iPhone20周年,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T21:51:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-bd63981ee732bb58207cac32",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-bd63981ee732bb58207cac32",
+        "title": "塞尔维亚爆炸造成的死亡人数增至14人,因为仍有数千人流离失所",
+        "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "summary": "巴里奇爆炸造成1 700多人受伤,原因仍不清楚,官员们已警告不要进行猜测。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T20:59:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-38bb0c03a678f21c92c0faf9",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-38bb0c03a678f21c92c0faf9",
+        "title": "义鼓手Deen Castornovo在62岁时死亡",
+        "originalTitle": "Journey drummer Deen Castronovo dies aged 62",
+        "summary": "卡斯特罗诺沃在亚利桑那州发生医疗紧急事件后,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T20:10:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-84240f2911de0eb56b5733d7",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-84240f2911de0eb56b5733d7",
+        "title": "伯纳姆希望在20国集团首脑会议上与普京对抗乌克兰",
+        "originalTitle": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+        "summary": "联合王国首相说,当俄罗斯领导人通过视频连线加入时,他想“留在房间里”并呼吁停火。 Andy Burnham说,他将在20国集团峰会上看到弗拉基米尔·普京的视频连线时面对他,他说,他不打算离开会议室,而是要面对乌克兰的死亡人数。 总理说,他希望直接与鲁西人交谈。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-13T20:00:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-5d47c46e1ad6bb6c100c89ba",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-5d47c46e1ad6bb6c100c89ba",
+        "title": "现在交新朋友的最好应用",
+        "originalTitle": "The best apps to make new friends right now",
+        "summary": "我们汇编了一份友情应用程序清单, 从朋友发现平台,如BFF 到事件焦点,如Timeleft。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T20:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-147ee710fd9342b7d31e5f34",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-147ee710fd9342b7d31e5f34",
+        "title": "Claude用户最大的要求是 AI 安全",
+        "originalTitle": "Claude users’ biggest request is AI safety",
+        "summary": "人类向490,074名克洛德和克洛德代码用户询问了AI如何影响他们的生活以及他们想要从公司得到什么。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-13T19:33:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-0bd615c7995b0526edaee045",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-0bd615c7995b0526edaee045",
+        "title": "邦迪枪击事件一年过去了 一个分裂的澳大利亚在寻找希望",
+        "originalTitle": "A year on from Bondi shooting, a divided Australia looks for hope",
+        "summary": "澳大利亚的形象 — — 一个和谐、安全的国家 — — 仍然被悲剧所粉碎。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T19:02:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-b653e8db96ca948b9bd05b9b",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-b653e8db96ca948b9bd05b9b",
+        "title": "协助破解巨速的华府的安静服装说,",
+        "originalTitle": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+        "summary": "一个60人的DC小组 帮助破解了巨型超速, 其领导者,谁运行它像启动, 说芯片走私问题 比人们欣赏的要大得多。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T18:46:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-33946a4068058edefdfd730b",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-33946a4068058edefdfd730b",
+        "title": "以色列新任外交部长说,加沙人民的苦难是“人类悲剧”。",
+        "originalTitle": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+        "summary": "在第一次主要讲话中,Yair Lapid说,加沙地带巴勒斯坦人的困境“无助于以色列的安全”。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-13T18:45:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-c1d31cbbf9bcbbe2e87b1670",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-c1d31cbbf9bcbbe2e87b1670",
+        "title": "谁是大卫・利斯纳德, 强硬派 成为挑战者 海军陆战队勒庞?",
+        "originalTitle": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "summary": "坎恩的右翼市长正在总统大选中崛起,他想削减公共支出,并被比喻为阿根廷的哈维尔·米利(Javier Milie),他把自己塑造成一个马拉松、朋克爱好、反丑闻和自由市场激进分子,他认为他能够阻止法国极右领袖马里奥·勒庞的崛起。 坎恩保守派市长戴维·利斯纳尔德(David Lisnard)已经担任了他的第一位大总统。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T18:21:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-c8aeb6cfcef3176ba67c1bfa",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-c8aeb6cfcef3176ba67c1bfa",
+        "title": "塞尔维亚在爆炸工厂发生致命爆炸后,开始哀悼三天",
+        "originalTitle": "Serbia begins three days of mourning after deadly blast at explosives factory",
+        "summary": "随着死亡人数上升到14人,敦促公众不要猜测爆炸原因,塞尔维亚在贝尔格莱德附近爆炸工厂爆炸造成14人死亡,近1 800人受伤后,已经开始三天的全国哀悼。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T17:15:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-4a6b048d4518ed0a968e4b6a",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-4a6b048d4518ed0a968e4b6a",
+        "title": "TechCrunch 流动性:里维昂的自主权赌注开始得到回报",
+        "originalTitle": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "summary": "欢迎回到TechCrunch行动中心 未来的交通中心 现在比以往任何时候 AI在其中扮演的角色（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-13T17:05:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-61e8bd691f9befda5778f8ec",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-61e8bd691f9befda5778f8ec",
+        "title": "电视演员Lee Majors 87岁死亡",
+        "originalTitle": "TV actor Lee Majors dies aged 87",
+        "summary": "1960年代至1980年代,主要人物名声飞扬,在《堕落者》和《六百万富翁》中扮演电视角色。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T16:43:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-5c4642ceada790708415cc27",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-5c4642ceada790708415cc27",
+        "title": "在互联网上流传的AI Viking Slop,",
+        "originalTitle": "There’s more to the AI viking slop that’s circulating the internet",
+        "summary": "这些视频与维京人启发的画面相呼应,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-13T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-0f6c368eaa0ae320632700d7",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-0f6c368eaa0ae320632700d7",
+        "title": "塞尔维亚在爆炸工厂寻找致命爆炸原因时,死亡人数上升到13人。",
+        "originalTitle": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+        "summary": "在贝尔格莱德附近的爆炸工厂发生致命爆炸后宣布了三天的哀悼,造成1,700多人受伤。 塞尔维亚即将离任的卫生部长Zlatibor Lončar(Zlatibor Lončar)说,大约240人仍在医院就医。 街道和院子里充满了废墟、建筑物和房屋,窗户被炸掉,屋顶砖块被撕掉,类似一个被地震或冲突击中的地区。 继续阅读:（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T15:59:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-2cc31cfc788505769965b190",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-2cc31cfc788505769965b190",
+        "title": "研究者发现像俄亥俄州这样的电子游戏 可能会阻碍AI网络攻击",
+        "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "summary": "研究人员发现了一种不寻常的工具,可以帮助消除AI驱动的网络攻击带来的日益严重的威胁。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-13T15:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-f9884ee7c775223f46aed907",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-f9884ee7c775223f46aed907",
+        "title": "路易斯安那州决赛后 共和党在众议院赢得了最后两个决赛席位",
+        "originalTitle": "Republicans win last two House seats of midterms following Louisiana runoffs",
+        "summary": "在11月的中期选举中,没有候选人赢得多数后,星期六的投票开始。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T11:33:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-38fbe20c5917b4c1f27aaba8",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-38fbe20c5917b4c1f27aaba8",
+        "title": "塞尔维亚爆炸现场的烟雾上升,原因不明",
+        "originalTitle": "Smoke rises from site of Serbia blast as cause remains unclear",
+        "summary": "爆炸造成13人死亡,近1 800人受伤,居民仍然无法返回家园。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T10:38:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-dbeb11cc57149846cdffa033",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-dbeb11cc57149846cdffa033",
+        "title": "联合王国和丹麦探讨青年流动计划,以获得欧盟交易的回合排斥",
+        "originalTitle": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+        "summary": "年轻的英国人在丹麦学习面临限制,除非达成单独协议,允许英国和丹麦年轻人在英国和丹麦之间旅行、工作或学习的计划将在斯堪的纳维亚州被安迪·伯纳姆(Andy Burnham)最近与欧盟重置后,在英国和丹麦的会谈中讨论。 根据目前的协议,丹麦年轻人在英国当年不能来英国。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T08:40:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-6c0c3bf527b1d3c8f9f2babc",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-6c0c3bf527b1d3c8f9f2babc",
+        "title": "“我的世界崩溃了”——被美国驱逐到中非共和国的古巴移民",
+        "originalTitle": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "summary": "英国广播公司的汤姆·贝特曼审视了特朗普政府所谓的第三国驱逐方案的影响,该方案将移民驱逐到他们没有联系的国家。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T04:13:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-854566d146b42003fd7b38d7",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-854566d146b42003fd7b38d7",
+        "title": "Carney说,加拿大和印度将削减或取消大部分双边关税。",
+        "originalTitle": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "summary": "两国领导人说,他们成功地完成了关于贸易协议的谈判。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T03:36:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-f0c222c9eb51bbb710b24ae7",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-f0c222c9eb51bbb710b24ae7",
+        "title": "逃脱的老虎在印度被活捉了一周",
+        "originalTitle": "Escaped tiger recaptured alive in India after a week on loose",
+        "summary": "逃离的老虎用大象、武装突击队、热无人机甚至活山羊发动了密集搜索。（机器翻译；尚未完成正文核查。）",
+        "category": "动物 / 自然",
+        "publishedAt": "2026-12-13T02:25:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
+    },
+    {
+      "eventId": "rss-073095d87e249e28d9d02bb3",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "data": {
+        "id": "rss-073095d87e249e28d9d02bb3",
+        "title": "志愿人员向因塞尔维亚爆炸而流离失所的人提供床垫和食物",
+        "originalTitle": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "summary": "星期六晚些时候,从Barič周围地区撤离的数千人被要求离家出走,因为有可能发生进一步爆炸。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-13T00:02:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-14T02:52:41.971796Z",
+        "updatedAt": "2026-12-14T02:52:41.971796Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-14T02:52:41.971796Z",
+      "at": "2026-12-14T02:52:41.971796Z",
+      "kind": "GitHub Actions 采集",
+      "count": 32,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 7}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-13T03:30:21.249638Z",
       "at": "2026-12-13T03:30:21.249638Z",
@@ -261812,13 +264379,6 @@
       "kind": "GitHub Actions 采集",
       "count": 44,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 15}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 11}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 16}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-19T12:22:37.021647Z",
-      "at": "2026-10-19T12:22:37.021647Z",
-      "kind": "GitHub Actions 采集",
-      "count": 22,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
