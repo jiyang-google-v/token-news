@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T20:34:05.492711Z",
+  "updatedAt": "2026-12-17T03:50:38.017540Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -131588,6 +131588,1070 @@
       "tokens": [],
       "firstSeen": "2026-12-16T20:34:05.492711Z",
       "updatedAt": "2026-12-16T20:34:05.492711Z"
+    },
+    {
+      "id": "rss-c123b6bcf7af034090d41688",
+      "title": "微软和亚马逊加入特朗普的AI协议 作为技术老板警告 网络攻击正在增加",
+      "originalTitle": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "微软老板Brad Smith告诉BBC, 科技产业正在“制造网络攻击”。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-17T03:28:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-f60684537abbcc68d1822044",
+      "title": "澳洲网络攻击现场最新消息:ANZ显示,",
+      "originalTitle": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+      "summary": "关注最新消息,即今天的国会调查,衡量澳大利亚面对危机的准备程度。 自由参议员Dave Sharma是议会调查国家公民准备和复原力的副主席。 他说,供应的多样性很重要。 在澳大利亚,我们确实有一个相对集中的市场结构,特别是在像苏普这样的地区。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T03:23:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-3f85a719e84b693bd13b602f",
+      "title": "Woolworths的市值损失超过7bn, 因为CEOAmanda Bardwell希望网上购物会回到复活节前。",
+      "originalTitle": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+      "summary": "Amanda Bardwell说,在网络攻击后恢复系统需要几周时间:澳大利亚网络攻击 — — 最新消息和最新消息 — — 澳大利亚网络攻击:到目前为止我们所知道的情况是:阅读者呼唤:告诉我们你与Woolworths在线停机和其他网络攻击有关的经验。（机器翻译；尚未完成正文核查。）",
+      "category": "商业 / 宏观",
+      "publishedAt": "2026-12-17T03:12:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-92ae51003c55783cdddf8680",
+      "title": "前美国海军飞行员Daniel Duggan 从澳大利亚引渡到美国",
+      "originalTitle": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+      "summary": "Duggan被美国指控非法训练中国军机长, 根据他的妻子Get our break news email, free app 或每日新闻播客Daniel Duggan被从澳大利亚引渡到美国,他妻子在星期四的声明中说,他要面对指控训练中国战斗机飞行员的指控。 美国要求引渡Duggan,这是一张表格。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T02:05:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-a354d9aa5a80c02abb694b0e",
+      "title": "两首好听的歌,一首熟悉的曲子 和一千万美金的争执",
+      "originalTitle": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "英国广播公司的《Shaimaa Khalil》 破解了Gotye和Doechii之间 使用他那首我以前认识的人的歌 提起的诉讼的最新消息。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T01:51:07Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-44aafd19c9724eff9e15ff3b",
+      "title": "Covid在10岁时中断了Radhika的学业 五年后,她赶上了吗?",
+      "originalTitle": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "summary": "2021年英国广播公司在印度Jharkhand州首次见到她时,Radhika是10岁。 五年后,她仍然在努力阅读。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T01:42:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-e47c3bb9931042181e1425ee",
+      "title": "受雇为中国球员玩电子游戏的非洲年轻人",
+      "originalTitle": "Young Africans hired to play video games for Chinese players",
+      "summary": "三角洲部队在中国的球员 付钱给年轻的非洲球员 让他们玩游戏的无聊部分（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T01:28:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-a5d28ba22ae362eaf939261f",
+      "title": "苹果的视野 Pro \" feels like a dead dude \" 给自己的零售人员",
+      "originalTitle": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "苹果公司269家店里只有3家 还在为《幻影计划》卖命（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T01:25:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-29fa2eb3d56a13717ac576a3",
+      "title": "Sam Wood 认罪 勒死和殴打妻子Snezana",
+      "originalTitle": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+      "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客前单身明星Sam Wood承认在10月的昆士兰节上勒死和殴打他的妻子Snezana。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T01:11:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-cde4124590239b2ed0556b1d",
+      "title": "Meta的 Muse 现在可以制作图像和视频, 所以为假日 AI slop 准备",
+      "originalTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Meta的Muse代理商的用户现在可以生成图像和视频,并在社交媒体的巨型应用程序中分享这些图像和视频。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-17T01:09:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-877d1c9a9524dc668d20e9dc",
+      "title": "Blair渴望与普京建立关系,",
+      "originalTitle": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "内阁办公室发布的新文件揭示了托尼·布莱尔与全球领导人的勾结。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-17T00:59:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-4d3b1eb9cb4a73b91d608e92",
+      "title": "俄罗斯培养的弱势女孩毒害乌克兰的士兵",
+      "originalTitle": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "警察说,约有60名乌克兰士兵成为战术的受害者,一些嫌疑人是儿童。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T00:30:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-7fbfe78b4ab79ceb5b32dc2e",
+      "title": "前AI研究人员称OpenAI和人类弯曲安全标准保持竞争力",
+      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "前OpenAI和人类研究家的宣誓声明提出了商业压力、雇员财政奖励和激烈竞争是否损害公司监督自己的人工智能安全做法的能力的问题。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-17T00:21:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-6e68675eb90e6328dd5a4a59",
+      "title": "Nvidia 黄老板向美国国会成员承认 与外国人发生更多的性关系",
+      "originalTitle": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "黄四郎复职后几星期 很可能会加紧监视他 成为AI巨头的首席执行官（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-17T00:18:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-273056dde9f61344472e9a3a",
+      "title": "尽管车臣人伤亡,布莱尔仍想与普京做生意,档案显示:",
+      "originalTitle": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "summary": "1999年12月,两位领导人首次发言,当时托尼·布莱尔对俄罗斯在车臣战争中的平民受害者日益感到担忧,他们希望与弗拉基米尔·普京“建立牢固的生意基础”,尽管国际上对俄罗斯当时对车臣战争中的平民伤亡感到关切,但新公布的文件显示,这两位领导人于1999年12月首次在电话上发言。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-17T00:01:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-7fbfe462cadf4db7ad759263",
+      "title": "Fintech VC Ribbit Capital eyes 1.5B 3个新基金",
+      "originalTitle": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "summary": "Ribbit Capital有三个新的投资工具,每个工具都有5亿美元的筹资目标。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T22:40:04Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-be112f803d70aa70bb8dec1d",
+      "title": "特斯拉开始推行监管 将机器人服务带到加州",
+      "originalTitle": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla申请了无司机测试许可证,这是在州内启动商业机器人服务的漫长监管过程的第二步。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T22:30:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-7a1478ceb6c5e5bf628a2e82",
+      "title": "拉脱维亚警卫因为俄罗斯进行间谍活动而入狱",
+      "originalTitle": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs因收集乌克兰支持者和边界防卫的情报而被监禁八年。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T22:15:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-3c21eefd68205009f49cf14d",
+      "title": "Google发射泰坦尼克号,这是它的第一个专用前沿网络模型",
+      "originalTitle": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google的第一个专用前沿网络模型拥有巨大的力量, 用来帮助研究人员发现关键系统中的零天弱点,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T22:01:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-b5c9dc9507bf4732cf81636a",
+      "title": "月光、金钱和硅谷最大的赌注背后的思想:谷歌X的严格VC",
+      "originalTitle": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "查查2027年2月4日 山景区 严格VC的两颗硅谷恒星（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T21:51:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-3f0668311abcad69080a245c",
+      "title": "BBC 校验显示纽约地铁攻击发生前 的闭路电视录像",
+      "originalTitle": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "summary": "最近在法庭上播放的影片显示 梁杰蔡上月被杀的情节（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T21:30:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-9bac676cb6020929705747da",
+      "title": "数百万迁徙的君主蝴蝶来到墨西哥",
+      "originalTitle": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "蝴蝶在8月底至9月之间开始在加拿大旅行,在冬季之前的两个月里旅行。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T21:19:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-eb1bb2ceb1f4ed38b2e59198",
+      "title": "Google 向学生和学校支付1美元的人工智能工具",
+      "originalTitle": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google还说,即使学校禁止AI, 也允许学校使用它的搜索引擎,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T21:15:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-fbae1bb278ce51c48b0b8126",
+      "title": "国家援助小组说,他们不需要新的法律来控制边境的AI。",
+      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "4名州检察长正在援引长期的疏忽、公共骚扰和其他法律,以阻止可能危险的边界AI的发展,而不是等待立法者通过新的安全立法。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T20:48:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-eb6b36e81acb350bbfcd3781",
+      "title": "加拿大间谍头儿说伊朗可能是袭击犹太教堂和美国领事馆的幕后黑手",
+      "originalTitle": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "Dan Rogers详细描述了加拿大面临的最大威胁,包括中国和俄罗斯对美国政治的外国干涉,最新消息。 加拿大间谍机构负责人说,一个针对犹太教堂和美国驻多伦多领事馆的以雇佣为对象的网络可能与伊朗政府有关。 星期三,加拿大安全情报局(CSIS)主任Dan Rogers(Dan Rogers)说,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T20:48:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-c493ceb3c8f92aa2d9bc7107",
+      "title": "UC Berkeley教授启动平台,帮助学者在AI时代保护和出版他们的工作",
+      "originalTitle": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "天文学教授Josh Bloom 建立了一个爱护AI的平台, 使学者们能够更快地发表更多的论文, 不用担心AI实验室会偷窥他们的工作。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T20:40:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-021ea967d0cb623ba3a45ea1",
+      "title": "Jensen Huang的丑闻:时间轴",
+      "originalTitle": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "我们更新了Nvidia和CEO Jensen的辞职和复职后 发生的事情的时间表（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-16T20:40:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
+    },
+    {
+      "id": "rss-0ad3c50397eced3159720662",
+      "title": "Muse在美国的Meta AI眼镜上到达",
+      "originalTitle": "Muse arrives on Meta AI glasses in the US",
+      "summary": "升级后将允许磨损者访问 Muse 连接的应用程序和服务, 继续跨设备的对话, 并使用自定义的提醒单词 。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-16T20:38:07Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-17T03:50:38.017540Z",
+      "updatedAt": "2026-12-17T03:50:38.017540Z"
     }
   ],
   "history": [
@@ -277037,9 +278101,1192 @@
         "firstSeen": "2026-12-16T20:34:05.492711Z",
         "updatedAt": "2026-12-16T20:34:05.492711Z"
       }
+    },
+    {
+      "eventId": "rss-c123b6bcf7af034090d41688",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-c123b6bcf7af034090d41688",
+        "title": "微软和亚马逊加入特朗普的AI协议 作为技术老板警告 网络攻击正在增加",
+        "originalTitle": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "summary": "微软老板Brad Smith告诉BBC, 科技产业正在“制造网络攻击”。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-17T03:28:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-f60684537abbcc68d1822044",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-f60684537abbcc68d1822044",
+        "title": "澳洲网络攻击现场最新消息:ANZ显示,",
+        "originalTitle": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+        "summary": "关注最新消息,即今天的国会调查,衡量澳大利亚面对危机的准备程度。 自由参议员Dave Sharma是议会调查国家公民准备和复原力的副主席。 他说,供应的多样性很重要。 在澳大利亚,我们确实有一个相对集中的市场结构,特别是在像苏普这样的地区。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T03:23:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-3f85a719e84b693bd13b602f",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-3f85a719e84b693bd13b602f",
+        "title": "Woolworths的市值损失超过7bn, 因为CEOAmanda Bardwell希望网上购物会回到复活节前。",
+        "originalTitle": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+        "summary": "Amanda Bardwell说,在网络攻击后恢复系统需要几周时间:澳大利亚网络攻击 — — 最新消息和最新消息 — — 澳大利亚网络攻击:到目前为止我们所知道的情况是:阅读者呼唤:告诉我们你与Woolworths在线停机和其他网络攻击有关的经验。（机器翻译；尚未完成正文核查。）",
+        "category": "商业 / 宏观",
+        "publishedAt": "2026-12-17T03:12:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-92ae51003c55783cdddf8680",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-92ae51003c55783cdddf8680",
+        "title": "前美国海军飞行员Daniel Duggan 从澳大利亚引渡到美国",
+        "originalTitle": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+        "summary": "Duggan被美国指控非法训练中国军机长, 根据他的妻子Get our break news email, free app 或每日新闻播客Daniel Duggan被从澳大利亚引渡到美国,他妻子在星期四的声明中说,他要面对指控训练中国战斗机飞行员的指控。 美国要求引渡Duggan,这是一张表格。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T02:05:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-a354d9aa5a80c02abb694b0e",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-a354d9aa5a80c02abb694b0e",
+        "title": "两首好听的歌,一首熟悉的曲子 和一千万美金的争执",
+        "originalTitle": "Two catchy songs, one familiar tune and a $10m dispute",
+        "summary": "英国广播公司的《Shaimaa Khalil》 破解了Gotye和Doechii之间 使用他那首我以前认识的人的歌 提起的诉讼的最新消息。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T01:51:07Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-44aafd19c9724eff9e15ff3b",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-44aafd19c9724eff9e15ff3b",
+        "title": "Covid在10岁时中断了Radhika的学业 五年后,她赶上了吗?",
+        "originalTitle": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+        "summary": "2021年英国广播公司在印度Jharkhand州首次见到她时,Radhika是10岁。 五年后,她仍然在努力阅读。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T01:42:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-e47c3bb9931042181e1425ee",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-e47c3bb9931042181e1425ee",
+        "title": "受雇为中国球员玩电子游戏的非洲年轻人",
+        "originalTitle": "Young Africans hired to play video games for Chinese players",
+        "summary": "三角洲部队在中国的球员 付钱给年轻的非洲球员 让他们玩游戏的无聊部分（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T01:28:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-a5d28ba22ae362eaf939261f",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-a5d28ba22ae362eaf939261f",
+        "title": "苹果的视野 Pro \" feels like a dead dude \" 给自己的零售人员",
+        "originalTitle": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+        "summary": "苹果公司269家店里只有3家 还在为《幻影计划》卖命（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T01:25:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-29fa2eb3d56a13717ac576a3",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-29fa2eb3d56a13717ac576a3",
+        "title": "Sam Wood 认罪 勒死和殴打妻子Snezana",
+        "originalTitle": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+        "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客前单身明星Sam Wood承认在10月的昆士兰节上勒死和殴打他的妻子Snezana。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T01:11:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-cde4124590239b2ed0556b1d",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-cde4124590239b2ed0556b1d",
+        "title": "Meta的 Muse 现在可以制作图像和视频, 所以为假日 AI slop 准备",
+        "originalTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Meta的Muse代理商的用户现在可以生成图像和视频,并在社交媒体的巨型应用程序中分享这些图像和视频。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-17T01:09:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-877d1c9a9524dc668d20e9dc",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-877d1c9a9524dc668d20e9dc",
+        "title": "Blair渴望与普京建立关系,",
+        "originalTitle": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "summary": "内阁办公室发布的新文件揭示了托尼·布莱尔与全球领导人的勾结。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-17T00:59:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-4d3b1eb9cb4a73b91d608e92",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-4d3b1eb9cb4a73b91d608e92",
+        "title": "俄罗斯培养的弱势女孩毒害乌克兰的士兵",
+        "originalTitle": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+        "summary": "警察说,约有60名乌克兰士兵成为战术的受害者,一些嫌疑人是儿童。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T00:30:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-7fbfe78b4ab79ceb5b32dc2e",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-7fbfe78b4ab79ceb5b32dc2e",
+        "title": "前AI研究人员称OpenAI和人类弯曲安全标准保持竞争力",
+        "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "summary": "前OpenAI和人类研究家的宣誓声明提出了商业压力、雇员财政奖励和激烈竞争是否损害公司监督自己的人工智能安全做法的能力的问题。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-17T00:21:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-6e68675eb90e6328dd5a4a59",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-6e68675eb90e6328dd5a4a59",
+        "title": "Nvidia 黄老板向美国国会成员承认 与外国人发生更多的性关系",
+        "originalTitle": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "summary": "黄四郎复职后几星期 很可能会加紧监视他 成为AI巨头的首席执行官（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-17T00:18:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-273056dde9f61344472e9a3a",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-273056dde9f61344472e9a3a",
+        "title": "尽管车臣人伤亡,布莱尔仍想与普京做生意,档案显示:",
+        "originalTitle": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "summary": "1999年12月,两位领导人首次发言,当时托尼·布莱尔对俄罗斯在车臣战争中的平民受害者日益感到担忧,他们希望与弗拉基米尔·普京“建立牢固的生意基础”,尽管国际上对俄罗斯当时对车臣战争中的平民伤亡感到关切,但新公布的文件显示,这两位领导人于1999年12月首次在电话上发言。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-17T00:01:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-7fbfe462cadf4db7ad759263",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-7fbfe462cadf4db7ad759263",
+        "title": "Fintech VC Ribbit Capital eyes 1.5B 3个新基金",
+        "originalTitle": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+        "summary": "Ribbit Capital有三个新的投资工具,每个工具都有5亿美元的筹资目标。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T22:40:04Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-be112f803d70aa70bb8dec1d",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-be112f803d70aa70bb8dec1d",
+        "title": "特斯拉开始推行监管 将机器人服务带到加州",
+        "originalTitle": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "summary": "Tesla申请了无司机测试许可证,这是在州内启动商业机器人服务的漫长监管过程的第二步。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T22:30:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-7a1478ceb6c5e5bf628a2e82",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-7a1478ceb6c5e5bf628a2e82",
+        "title": "拉脱维亚警卫因为俄罗斯进行间谍活动而入狱",
+        "originalTitle": "Latvian security guard jailed for spying for Russia",
+        "summary": "Igors Andrejevs因收集乌克兰支持者和边界防卫的情报而被监禁八年。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T22:15:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-3c21eefd68205009f49cf14d",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-3c21eefd68205009f49cf14d",
+        "title": "Google发射泰坦尼克号,这是它的第一个专用前沿网络模型",
+        "originalTitle": "Google launches Titanium, its first dedicated frontier cyber model",
+        "summary": "Google的第一个专用前沿网络模型拥有巨大的力量, 用来帮助研究人员发现关键系统中的零天弱点,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T22:01:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-b5c9dc9507bf4732cf81636a",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-b5c9dc9507bf4732cf81636a",
+        "title": "月光、金钱和硅谷最大的赌注背后的思想:谷歌X的严格VC",
+        "originalTitle": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+        "summary": "查查2027年2月4日 山景区 严格VC的两颗硅谷恒星（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T21:51:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-3f0668311abcad69080a245c",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-3f0668311abcad69080a245c",
+        "title": "BBC 校验显示纽约地铁攻击发生前 的闭路电视录像",
+        "originalTitle": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "summary": "最近在法庭上播放的影片显示 梁杰蔡上月被杀的情节（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T21:30:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-9bac676cb6020929705747da",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-9bac676cb6020929705747da",
+        "title": "数百万迁徙的君主蝴蝶来到墨西哥",
+        "originalTitle": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "summary": "蝴蝶在8月底至9月之间开始在加拿大旅行,在冬季之前的两个月里旅行。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T21:19:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-eb1bb2ceb1f4ed38b2e59198",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-eb1bb2ceb1f4ed38b2e59198",
+        "title": "Google 向学生和学校支付1美元的人工智能工具",
+        "originalTitle": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "summary": "Google还说,即使学校禁止AI, 也允许学校使用它的搜索引擎,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T21:15:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-fbae1bb278ce51c48b0b8126",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-fbae1bb278ce51c48b0b8126",
+        "title": "国家援助小组说,他们不需要新的法律来控制边境的AI。",
+        "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+        "summary": "4名州检察长正在援引长期的疏忽、公共骚扰和其他法律,以阻止可能危险的边界AI的发展,而不是等待立法者通过新的安全立法。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T20:48:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-eb6b36e81acb350bbfcd3781",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-eb6b36e81acb350bbfcd3781",
+        "title": "加拿大间谍头儿说伊朗可能是袭击犹太教堂和美国领事馆的幕后黑手",
+        "originalTitle": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "summary": "Dan Rogers详细描述了加拿大面临的最大威胁,包括中国和俄罗斯对美国政治的外国干涉,最新消息。 加拿大间谍机构负责人说,一个针对犹太教堂和美国驻多伦多领事馆的以雇佣为对象的网络可能与伊朗政府有关。 星期三,加拿大安全情报局(CSIS)主任Dan Rogers(Dan Rogers)说,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T20:48:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-c493ceb3c8f92aa2d9bc7107",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-c493ceb3c8f92aa2d9bc7107",
+        "title": "UC Berkeley教授启动平台,帮助学者在AI时代保护和出版他们的工作",
+        "originalTitle": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "summary": "天文学教授Josh Bloom 建立了一个爱护AI的平台, 使学者们能够更快地发表更多的论文, 不用担心AI实验室会偷窥他们的工作。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T20:40:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-021ea967d0cb623ba3a45ea1",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-021ea967d0cb623ba3a45ea1",
+        "title": "Jensen Huang的丑闻:时间轴",
+        "originalTitle": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "我们更新了Nvidia和CEO Jensen的辞职和复职后 发生的事情的时间表（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-16T20:40:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
+    },
+    {
+      "eventId": "rss-0ad3c50397eced3159720662",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "data": {
+        "id": "rss-0ad3c50397eced3159720662",
+        "title": "Muse在美国的Meta AI眼镜上到达",
+        "originalTitle": "Muse arrives on Meta AI glasses in the US",
+        "summary": "升级后将允许磨损者访问 Muse 连接的应用程序和服务, 继续跨设备的对话, 并使用自定义的提醒单词 。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-16T20:38:07Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-17T03:50:38.017540Z",
+        "updatedAt": "2026-12-17T03:50:38.017540Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-17T03:50:38.017540Z",
+      "at": "2026-12-17T03:50:38.017540Z",
+      "kind": "GitHub Actions 采集",
+      "count": 28,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 3}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 11}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-16T20:34:05.492711Z",
       "at": "2026-12-16T20:34:05.492711Z",
@@ -277732,13 +279979,6 @@
       "kind": "GitHub Actions 采集",
       "count": 44,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-21T12:21:19.969672Z",
-      "at": "2026-10-21T12:21:19.969672Z",
-      "kind": "GitHub Actions 采集",
-      "count": 17,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 5}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
