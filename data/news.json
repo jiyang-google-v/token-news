@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T03:00:32.867391Z",
+  "updatedAt": "2026-12-19T16:14:23.208416Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -137896,6 +137896,538 @@
       "tokens": [],
       "firstSeen": "2026-12-19T03:00:32.867391Z",
       "updatedAt": "2026-12-19T03:00:32.867391Z"
+    },
+    {
+      "id": "rss-ce9cc35dd3b06213128a2fc5",
+      "title": "乌克兰“伊隆将军”在接受民意测验后辞去英国大使职务",
+      "originalTitle": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "前军事领导人瓦莱里·扎卢兹尼(Valerii Zaluzhnyi)上月被证明是总统泽伦斯基(Zelenskyy)的主要政治对手,乌克兰武装部队前人民领袖瓦莱里·扎卢兹尼(Valerii Zaluzhnyi)辞去乌克兰驻联合王国大使一职。 2024年,53岁的扎卢兹尼(Zaluzhny)在被总统沃洛季米尔·泽伦斯基(Volodymyr Zelenskyy)辞去乌克兰最高军事指挥官职务后开始担任外交职务。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T15:44:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-d4d299a5fe2315f5085f0918",
+      "title": "罗马尼亚指控俄罗斯攻击纳托国水域的三艘货轮",
+      "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "整个欧洲对俄罗斯对支持乌克兰的国家发动混合攻击日益感到关切。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T15:05:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-75834125c0193bc47cb6ace6",
+      "title": "NHS 接受酒精依赖性试验“改变游戏”治疗",
+      "originalTitle": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "summary": "在肯特、萨里和苏塞克斯,约有500名酗酒者参加澳大利亚方案200万英镑的试验 ——你正在恢复你的生活 ” : 在英格兰,依赖酒者的酗酒者将获得一种“改变游戏”的新方法,在一次全国保健服务试验中治疗酗酒,他们将在家里进行远程监测,而不是花几个星期时间进行康复。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T15:00:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-9335ff311ec513f8029fc1c4",
+      "title": "Joe和Lauren在澳洲有工作等着你,",
+      "originalTitle": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "summary": "随着澳大利亚努力减少移民,年轻的英国旅行者面临个人和职业动荡,因为工作节日签证延误,数百名英国工作节日工人和年轻专业人员等了几个月才来到澳大利亚,阿尔巴内斯政府设置的签证审批时间过慢,造成许多个人和职业动荡。 近90 000个英国背包工人来到奥斯岛。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T14:00:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-a7de8fb3f0fdbacc0a8ffaa3",
+      "title": "悉尼在2027年 主办威廉的环境地球弹射奖",
+      "originalTitle": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "威尔士王子说,这个区域“处于我们星球面临的许多挑战的前线”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T13:01:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-9221ae2c3c768e942d4d7c09",
+      "title": "Dune经销商对中国首映取消后服装设计师的评论表示歉意",
+      "originalTitle": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "summary": "中国几个城市的电影院也进行了预先放映。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T12:37:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-d4961e4ea9eb63da54ce8a10",
+      "title": "里约海滩零容忍行动以黑人和穷人为目标。",
+      "originalTitle": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "summary": "检察官和活动家说,旨在遏制犯罪的检查站剥夺了行动自由权。 片段显示,一位年轻的巴西白人妇女抱怨说,因为“可怕的人”乘坐“可怕的公共汽车”她不能再去里约热内卢著名的科帕卡巴纳海滩。 “他们都是肮脏的人,你看着他们的脸,想逃跑,”她sa说。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T11:00:36Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-cb97c1e13fbaf770e9b90f82",
+      "title": "美国说,成千上万的索马里难民可以被驱逐出境",
+      "originalTitle": "US says thousands of Somali refugees could be deported",
+      "summary": "国务院声称索马里难民对美国构成“持续的恐怖威胁”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T07:27:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-f2b9530fa7cc72686ddfae6b",
+      "title": "从瑞典被驱逐出境的英国人 最后在英国睡得很苦",
+      "originalTitle": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "查尔斯在瑞典居住了近10年之后,他被迫与妻子和家分离,65岁的英国男子在被瑞典驱逐并被迫与妻子和家分离之后,在联合王国过着粗野的生活。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T06:00:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-943e880f403458565d7e616c",
+      "title": "俄罗斯会攻击欧洲吗?",
+      "originalTitle": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "summary": "随着俄罗斯言辞的强硬及其破坏运动变得更加厚颜无耻,人们担心普京将考验纳托的边界。 自冷战以来,欧洲与俄罗斯广泛冲突的前景首次达到了政治议程的首位,西方和俄罗斯政客和情报官员定期公开传达冲突可能性的信息。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T05:00:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-85a9cb64731de38138375442",
+      "title": "斐济延长了灾害状态,因为厄尔尼诺现象助长严重干旱",
+      "originalTitle": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "供水也受到威胁,该国65%以上的监测水源处于临界水平。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T04:47:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-80e66cf9c5a8ae67eba9fb95",
+      "title": "法律专家说,即使有了新的法律,新的Epstein文件的发布也面临着不确定的道路",
+      "originalTitle": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "summary": "Trump政府威胁要为新的Epstein法进行法律斗争, 法律专家说,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T03:33:24Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-8f57fdb11ffa581b80d47636",
+      "title": "日本批准大幅提高国防开支以回应“强烈的危机感”。",
+      "originalTitle": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "计划说中国是日本的“最大战略挑战”,促使北京指责东京威胁地区和平。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T03:10:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-157c8fc19b5a3ae3b130fba5",
+      "title": "我用做童工的工具 来制造令人不安的 令人毛骨悚然的服装",
+      "originalTitle": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "阿巴斯·曼德加今年在巴黎时装周展示了他的作品,他从小就摆脱了贫困。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T01:13:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-19T16:14:23.208416Z",
+      "updatedAt": "2026-12-19T16:14:23.208416Z"
     }
   ],
   "history": [
@@ -290317,9 +290849,604 @@
         "firstSeen": "2026-12-19T03:00:32.867391Z",
         "updatedAt": "2026-12-19T03:00:32.867391Z"
       }
+    },
+    {
+      "eventId": "rss-ce9cc35dd3b06213128a2fc5",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-ce9cc35dd3b06213128a2fc5",
+        "title": "乌克兰“伊隆将军”在接受民意测验后辞去英国大使职务",
+        "originalTitle": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+        "summary": "前军事领导人瓦莱里·扎卢兹尼(Valerii Zaluzhnyi)上月被证明是总统泽伦斯基(Zelenskyy)的主要政治对手,乌克兰武装部队前人民领袖瓦莱里·扎卢兹尼(Valerii Zaluzhnyi)辞去乌克兰驻联合王国大使一职。 2024年,53岁的扎卢兹尼(Zaluzhny)在被总统沃洛季米尔·泽伦斯基(Volodymyr Zelenskyy)辞去乌克兰最高军事指挥官职务后开始担任外交职务。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T15:44:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-d4d299a5fe2315f5085f0918",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-d4d299a5fe2315f5085f0918",
+        "title": "罗马尼亚指控俄罗斯攻击纳托国水域的三艘货轮",
+        "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "整个欧洲对俄罗斯对支持乌克兰的国家发动混合攻击日益感到关切。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T15:05:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-75834125c0193bc47cb6ace6",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-75834125c0193bc47cb6ace6",
+        "title": "NHS 接受酒精依赖性试验“改变游戏”治疗",
+        "originalTitle": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+        "summary": "在肯特、萨里和苏塞克斯,约有500名酗酒者参加澳大利亚方案200万英镑的试验 ——你正在恢复你的生活 ” : 在英格兰,依赖酒者的酗酒者将获得一种“改变游戏”的新方法,在一次全国保健服务试验中治疗酗酒,他们将在家里进行远程监测,而不是花几个星期时间进行康复。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T15:00:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-9335ff311ec513f8029fc1c4",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-9335ff311ec513f8029fc1c4",
+        "title": "Joe和Lauren在澳洲有工作等着你,",
+        "originalTitle": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+        "summary": "随着澳大利亚努力减少移民,年轻的英国旅行者面临个人和职业动荡,因为工作节日签证延误,数百名英国工作节日工人和年轻专业人员等了几个月才来到澳大利亚,阿尔巴内斯政府设置的签证审批时间过慢,造成许多个人和职业动荡。 近90 000个英国背包工人来到奥斯岛。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T14:00:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-a7de8fb3f0fdbacc0a8ffaa3",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-a7de8fb3f0fdbacc0a8ffaa3",
+        "title": "悉尼在2027年 主办威廉的环境地球弹射奖",
+        "originalTitle": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "summary": "威尔士王子说,这个区域“处于我们星球面临的许多挑战的前线”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T13:01:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-9221ae2c3c768e942d4d7c09",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-9221ae2c3c768e942d4d7c09",
+        "title": "Dune经销商对中国首映取消后服装设计师的评论表示歉意",
+        "originalTitle": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+        "summary": "中国几个城市的电影院也进行了预先放映。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T12:37:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-d4961e4ea9eb63da54ce8a10",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-d4961e4ea9eb63da54ce8a10",
+        "title": "里约海滩零容忍行动以黑人和穷人为目标。",
+        "originalTitle": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+        "summary": "检察官和活动家说,旨在遏制犯罪的检查站剥夺了行动自由权。 片段显示,一位年轻的巴西白人妇女抱怨说,因为“可怕的人”乘坐“可怕的公共汽车”她不能再去里约热内卢著名的科帕卡巴纳海滩。 “他们都是肮脏的人,你看着他们的脸,想逃跑,”她sa说。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T11:00:36Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-cb97c1e13fbaf770e9b90f82",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-cb97c1e13fbaf770e9b90f82",
+        "title": "美国说,成千上万的索马里难民可以被驱逐出境",
+        "originalTitle": "US says thousands of Somali refugees could be deported",
+        "summary": "国务院声称索马里难民对美国构成“持续的恐怖威胁”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T07:27:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-f2b9530fa7cc72686ddfae6b",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-f2b9530fa7cc72686ddfae6b",
+        "title": "从瑞典被驱逐出境的英国人 最后在英国睡得很苦",
+        "originalTitle": "British man deported from Sweden ended up sleeping rough in UK",
+        "summary": "查尔斯在瑞典居住了近10年之后,他被迫与妻子和家分离,65岁的英国男子在被瑞典驱逐并被迫与妻子和家分离之后,在联合王国过着粗野的生活。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T06:00:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-943e880f403458565d7e616c",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-943e880f403458565d7e616c",
+        "title": "俄罗斯会攻击欧洲吗?",
+        "originalTitle": "Will Russia attack Europe? Spy agencies on what could happen next",
+        "summary": "随着俄罗斯言辞的强硬及其破坏运动变得更加厚颜无耻,人们担心普京将考验纳托的边界。 自冷战以来,欧洲与俄罗斯广泛冲突的前景首次达到了政治议程的首位,西方和俄罗斯政客和情报官员定期公开传达冲突可能性的信息。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T05:00:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-85a9cb64731de38138375442",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-85a9cb64731de38138375442",
+        "title": "斐济延长了灾害状态,因为厄尔尼诺现象助长严重干旱",
+        "originalTitle": "Fiji extends state of disaster as El Niño fuels severe drought",
+        "summary": "供水也受到威胁,该国65%以上的监测水源处于临界水平。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T04:47:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-80e66cf9c5a8ae67eba9fb95",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-80e66cf9c5a8ae67eba9fb95",
+        "title": "法律专家说,即使有了新的法律,新的Epstein文件的发布也面临着不确定的道路",
+        "originalTitle": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+        "summary": "Trump政府威胁要为新的Epstein法进行法律斗争, 法律专家说,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T03:33:24Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-8f57fdb11ffa581b80d47636",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-8f57fdb11ffa581b80d47636",
+        "title": "日本批准大幅提高国防开支以回应“强烈的危机感”。",
+        "originalTitle": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+        "summary": "计划说中国是日本的“最大战略挑战”,促使北京指责东京威胁地区和平。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T03:10:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
+    },
+    {
+      "eventId": "rss-157c8fc19b5a3ae3b130fba5",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "data": {
+        "id": "rss-157c8fc19b5a3ae3b130fba5",
+        "title": "我用做童工的工具 来制造令人不安的 令人毛骨悚然的服装",
+        "originalTitle": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+        "summary": "阿巴斯·曼德加今年在巴黎时装周展示了他的作品,他从小就摆脱了贫困。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T01:13:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-19T16:14:23.208416Z",
+        "updatedAt": "2026-12-19T16:14:23.208416Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-19T16:14:23.208416Z",
+      "at": "2026-12-19T16:14:23.208416Z",
+      "kind": "GitHub Actions 采集",
+      "count": 14,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-19T03:00:32.867391Z",
       "at": "2026-12-19T03:00:32.867391Z",
@@ -291012,13 +292139,6 @@
       "kind": "GitHub Actions 采集",
       "count": 24,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-24T00:15:12.661090Z",
-      "at": "2026-10-24T00:15:12.661090Z",
-      "kind": "GitHub Actions 采集",
-      "count": 25,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 11}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
