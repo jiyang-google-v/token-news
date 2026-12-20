@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T16:14:23.208416Z",
+  "updatedAt": "2026-12-20T02:45:27.289587Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -138428,6 +138428,766 @@
       "tokens": [],
       "firstSeen": "2026-12-19T16:14:23.208416Z",
       "updatedAt": "2026-12-19T16:14:23.208416Z"
+    },
+    {
+      "id": "rss-c2d8c901aa55df0c01d72b07",
+      "title": "澳大利亚的网络攻击夏天:为什么可能看不到黑幕的结束?",
+      "originalTitle": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "随着数十家企业和数以百万计的客户已经受到影响, 澳大利亚人被警告要期待更多的AI燃料数据被破坏 阅读器拨号:告诉我们你与Woolworths的网络断线和其他网络攻击的经验 随着12月的继续,现在的网友们每天的到来, “我们通知你,我们是网络攻击的受害者,你的信息被泄露了（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T02:27:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-9847d56283c04034947dc57d",
+      "title": "尽管有安全顾虑, 登山潮吸引了更多的肯尼亚人到山上",
+      "originalTitle": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "随着越来越多的肯尼亚人徒步旅行,事故甚至死亡人数也在增加。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T01:15:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-c1d9eef13a2530744d5da0c2",
+      "title": "这家人和少年犯住在一起 说这比普通监狱更难",
+      "originalTitle": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "如果一些青年男子经历家庭生活而不是监狱生活,他们能否不再犯罪?（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T00:49:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-bc50a72f23ca1c14dd8e48a3",
+      "title": "我找了个人工智能机器人打电话,事情是这样的",
+      "originalTitle": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "人工智能机器人代表人类 数以百万计的人打电话 但有一个警告（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-20T00:40:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-7982955d9ae659f5100c1dd6",
+      "title": "内务,阿尔迪,Kmart 最近受网络攻击影响,",
+      "originalTitle": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "政府各部门表示在星期天使用了一些在线表格和门户网站, 因为在广泛的黑客事件继续发生后, 我们的突发新闻电子邮件, 免费的应用程序或每日的新闻播客。 家庭事务部在网络攻击中继续攻击澳大利亚企业和组织, Kmart 和 Aldi 是最近受影响的人之一。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T00:29:45Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-99d48993b037e6ce21e88dec",
+      "title": "要找到一个2026年那么热的澳洲吗? 古老的树木提供了线索",
+      "originalTitle": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "科学家们利用塔斯马尼亚松树 揭示了2000年的气温, 但是说可能已经超过10万年了, 因为这个国家是如此的温暖。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T23:43:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-7f215e8425b62f213ec4bd72",
+      "title": "威廉王子称悉尼为2027年地球射弹奖的主办人,",
+      "originalTitle": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "summary": "Kylie Minogue、Jacinda Ardern和Robert Irwin在全球环保领导力的推动下宣布欢迎。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T23:39:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-4e3d67c685016ee3165e5b06",
+      "title": "他令人惊叹的考试结果 引发了对AI作弊的怀疑 然后他被发现死了",
+      "originalTitle": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "研究教练李振宇的死 凸显了考试在决定韩国年轻人的前途中 扮演的举足轻重的角色（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-19T23:05:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-65fe5a468b57983eb6a5c492",
+      "title": "Kathy Hochul的否决对纽约州议会的监控定价禁令来说是好消息",
+      "originalTitle": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "纽约市于12月12日通过了单独的禁令。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T21:26:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-eea2e5520836a5ecc388f611",
+      "title": "FAA 告密者说,AI的推出让空中交通管制员感到“困惑和沮丧”。",
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "联邦航空管理局的一名空中交通管制员说,一个名为SMART系统的AI工具“仓促整合”使他的同事“感到困惑和沮丧”。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-19T20:43:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-231f0c25082d262625e2cf6a",
+      "title": "第一夫人梅拉妮娅·特朗普 称共和党的Epstein指控是\"谎言\"",
+      "originalTitle": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie指控Donald Trump拒绝让Jeffrey Epstein的档案公开, 因为他们含有关于他妻子的尴尬信息。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-19T20:38:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-dee0a60b25195ed253e2c212",
+      "title": "人类学是否限制人工智能的安全研究,",
+      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "人类说,“我们期望这个方法不受欢迎。”（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-19T20:05:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-64a8b4cce722925fb6444bcd",
+      "title": "警方和法院镇压法国的圣诞节前抗议活动",
+      "originalTitle": "Police and courts crack down on France’s pre-Christmas protests",
+      "summary": "计划穿过巴黎的游行被禁止,而警察在火车站检查袋子,对示威者使用催泪瓦斯,法国警察在星期六使用催泪瓦斯与抗议者发生冲突,因为当局利用安全部队的大规模存在和法院的命令,防止圣诞节前一天的重要购物发生骚乱。 警察加强了对人群和袋子的检查,特别是在大火车站,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T19:19:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-863b5ae581e82e8f7a411982",
+      "title": "美国计划向以色列运送6美元的军火,",
+      "originalTitle": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "美国国务院说,它将向四个盟国出售7.8bn(6.1bn英镑)的武器。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T19:12:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-2e74b245d747babd5174ffbd",
+      "title": "智利的英美铜矿在溢出后下令暂停作业",
+      "originalTitle": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "智利的环境监督者已经命令首都以东的矿区停工10天。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T19:07:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-d296f123f311f69856ea9564",
+      "title": "乌克兰指控基辅汽车炸弹炸死军事指挥官的人",
+      "originalTitle": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "俄罗斯出生的66岁青年被怀疑奉俄罗斯乌克兰安全部门的指示将车辆运入乌克兰,被控本月早些时候在基辅市中心组织爆炸,炸死一名美化的乌克兰指挥官和另外三人。 官员们说,乌克兰安全局(又称SBU)在星期六的声明中说,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T18:33:48Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-812b19e6255fe14e8cf8582c",
+      "title": "在厄尔尼诺引起的灾难性降雨之后,厄瓜多尔至少有12人死亡",
+      "originalTitle": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "summary": "厄瓜多尔总统诺沃亚(Daniel Noboa)说,在圣维森特这个因厄尔尼诺而受暴雨蹂躏的沿海城镇和遭受持续暴雨和洪水袭击的其他地区,救援人员正在寻找圣维森特的幸存者。 之后,至少有9人于星期五在西部省份马纳比的圣维森特死亡。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T18:33:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-2b6c27542470f72d00948ae9",
+      "title": "Xteink X4 经典是一个很棒的迷你阅读器,",
+      "originalTitle": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "summary": "对于59美元,它卖现在,X4经典包装 相当的拳头,但要小心它的应用程序商店的吸引力。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-146442813d8136eca6efa1f0",
+      "title": "这个节日旅行最方便的装置",
+      "originalTitle": "The best gadgets to make traveling easier this holiday season",
+      "summary": "旅行可能会造成压力和疲劳,特别是长途飞行或路途旅行,但拥有正确的工具和配件可以使任何旅程更加舒适和方便。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T17:23:18Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-64173852d5ae617c93c826b0",
+      "title": "乌克兰说,它已经查明基辅汽车炸弹的嫌疑人 杀死了高级将军",
+      "originalTitle": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "乌克兰官员没有公布他们要缺席指控犯有恐怖主义罪行的人的姓名。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-19T15:59:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T02:45:27.289587Z",
+      "updatedAt": "2026-12-20T02:45:27.289587Z"
     }
   ],
   "history": [
@@ -291437,9 +292197,856 @@
         "firstSeen": "2026-12-19T16:14:23.208416Z",
         "updatedAt": "2026-12-19T16:14:23.208416Z"
       }
+    },
+    {
+      "eventId": "rss-c2d8c901aa55df0c01d72b07",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-c2d8c901aa55df0c01d72b07",
+        "title": "澳大利亚的网络攻击夏天:为什么可能看不到黑幕的结束?",
+        "originalTitle": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+        "summary": "随着数十家企业和数以百万计的客户已经受到影响, 澳大利亚人被警告要期待更多的AI燃料数据被破坏 阅读器拨号:告诉我们你与Woolworths的网络断线和其他网络攻击的经验 随着12月的继续,现在的网友们每天的到来, “我们通知你,我们是网络攻击的受害者,你的信息被泄露了（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T02:27:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-9847d56283c04034947dc57d",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-9847d56283c04034947dc57d",
+        "title": "尽管有安全顾虑, 登山潮吸引了更多的肯尼亚人到山上",
+        "originalTitle": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+        "summary": "随着越来越多的肯尼亚人徒步旅行,事故甚至死亡人数也在增加。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T01:15:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-c1d9eef13a2530744d5da0c2",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-c1d9eef13a2530744d5da0c2",
+        "title": "这家人和少年犯住在一起 说这比普通监狱更难",
+        "originalTitle": "This family share a home with young offenders - and say it's tougher than regular prison",
+        "summary": "如果一些青年男子经历家庭生活而不是监狱生活,他们能否不再犯罪?（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T00:49:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-bc50a72f23ca1c14dd8e48a3",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-bc50a72f23ca1c14dd8e48a3",
+        "title": "我找了个人工智能机器人打电话,事情是这样的",
+        "originalTitle": "I asked an AI bot to make my phone calls. Here's what happened",
+        "summary": "人工智能机器人代表人类 数以百万计的人打电话 但有一个警告（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-20T00:40:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-7982955d9ae659f5100c1dd6",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-7982955d9ae659f5100c1dd6",
+        "title": "内务,阿尔迪,Kmart 最近受网络攻击影响,",
+        "originalTitle": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+        "summary": "政府各部门表示在星期天使用了一些在线表格和门户网站, 因为在广泛的黑客事件继续发生后, 我们的突发新闻电子邮件, 免费的应用程序或每日的新闻播客。 家庭事务部在网络攻击中继续攻击澳大利亚企业和组织, Kmart 和 Aldi 是最近受影响的人之一。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T00:29:45Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-99d48993b037e6ce21e88dec",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-99d48993b037e6ce21e88dec",
+        "title": "要找到一个2026年那么热的澳洲吗? 古老的树木提供了线索",
+        "originalTitle": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+        "summary": "科学家们利用塔斯马尼亚松树 揭示了2000年的气温, 但是说可能已经超过10万年了, 因为这个国家是如此的温暖。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T23:43:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-7f215e8425b62f213ec4bd72",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-7f215e8425b62f213ec4bd72",
+        "title": "威廉王子称悉尼为2027年地球射弹奖的主办人,",
+        "originalTitle": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+        "summary": "Kylie Minogue、Jacinda Ardern和Robert Irwin在全球环保领导力的推动下宣布欢迎。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T23:39:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-4e3d67c685016ee3165e5b06",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-4e3d67c685016ee3165e5b06",
+        "title": "他令人惊叹的考试结果 引发了对AI作弊的怀疑 然后他被发现死了",
+        "originalTitle": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "summary": "研究教练李振宇的死 凸显了考试在决定韩国年轻人的前途中 扮演的举足轻重的角色（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-19T23:05:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-65fe5a468b57983eb6a5c492",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-65fe5a468b57983eb6a5c492",
+        "title": "Kathy Hochul的否决对纽约州议会的监控定价禁令来说是好消息",
+        "originalTitle": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+        "summary": "纽约市于12月12日通过了单独的禁令。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T21:26:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-eea2e5520836a5ecc388f611",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-eea2e5520836a5ecc388f611",
+        "title": "FAA 告密者说,AI的推出让空中交通管制员感到“困惑和沮丧”。",
+        "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "联邦航空管理局的一名空中交通管制员说,一个名为SMART系统的AI工具“仓促整合”使他的同事“感到困惑和沮丧”。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-19T20:43:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-231f0c25082d262625e2cf6a",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-231f0c25082d262625e2cf6a",
+        "title": "第一夫人梅拉妮娅·特朗普 称共和党的Epstein指控是\"谎言\"",
+        "originalTitle": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "summary": "Thomas Massie指控Donald Trump拒绝让Jeffrey Epstein的档案公开, 因为他们含有关于他妻子的尴尬信息。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-19T20:38:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-dee0a60b25195ed253e2c212",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-dee0a60b25195ed253e2c212",
+        "title": "人类学是否限制人工智能的安全研究,",
+        "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "人类说,“我们期望这个方法不受欢迎。”（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-19T20:05:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-64a8b4cce722925fb6444bcd",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-64a8b4cce722925fb6444bcd",
+        "title": "警方和法院镇压法国的圣诞节前抗议活动",
+        "originalTitle": "Police and courts crack down on France’s pre-Christmas protests",
+        "summary": "计划穿过巴黎的游行被禁止,而警察在火车站检查袋子,对示威者使用催泪瓦斯,法国警察在星期六使用催泪瓦斯与抗议者发生冲突,因为当局利用安全部队的大规模存在和法院的命令,防止圣诞节前一天的重要购物发生骚乱。 警察加强了对人群和袋子的检查,特别是在大火车站,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T19:19:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-863b5ae581e82e8f7a411982",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-863b5ae581e82e8f7a411982",
+        "title": "美国计划向以色列运送6美元的军火,",
+        "originalTitle": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "summary": "美国国务院说,它将向四个盟国出售7.8bn(6.1bn英镑)的武器。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T19:12:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-2e74b245d747babd5174ffbd",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-2e74b245d747babd5174ffbd",
+        "title": "智利的英美铜矿在溢出后下令暂停作业",
+        "originalTitle": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "summary": "智利的环境监督者已经命令首都以东的矿区停工10天。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T19:07:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-d296f123f311f69856ea9564",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-d296f123f311f69856ea9564",
+        "title": "乌克兰指控基辅汽车炸弹炸死军事指挥官的人",
+        "originalTitle": "Ukraine charges man over Kyiv car bomb that killed military commander",
+        "summary": "俄罗斯出生的66岁青年被怀疑奉俄罗斯乌克兰安全部门的指示将车辆运入乌克兰,被控本月早些时候在基辅市中心组织爆炸,炸死一名美化的乌克兰指挥官和另外三人。 官员们说,乌克兰安全局(又称SBU)在星期六的声明中说,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T18:33:48Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-812b19e6255fe14e8cf8582c",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-812b19e6255fe14e8cf8582c",
+        "title": "在厄尔尼诺引起的灾难性降雨之后,厄瓜多尔至少有12人死亡",
+        "originalTitle": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+        "summary": "厄瓜多尔总统诺沃亚(Daniel Noboa)说,在圣维森特这个因厄尔尼诺而受暴雨蹂躏的沿海城镇和遭受持续暴雨和洪水袭击的其他地区,救援人员正在寻找圣维森特的幸存者。 之后,至少有9人于星期五在西部省份马纳比的圣维森特死亡。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T18:33:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-2b6c27542470f72d00948ae9",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-2b6c27542470f72d00948ae9",
+        "title": "Xteink X4 经典是一个很棒的迷你阅读器,",
+        "originalTitle": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+        "summary": "对于59美元,它卖现在,X4经典包装 相当的拳头,但要小心它的应用程序商店的吸引力。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T18:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-146442813d8136eca6efa1f0",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-146442813d8136eca6efa1f0",
+        "title": "这个节日旅行最方便的装置",
+        "originalTitle": "The best gadgets to make traveling easier this holiday season",
+        "summary": "旅行可能会造成压力和疲劳,特别是长途飞行或路途旅行,但拥有正确的工具和配件可以使任何旅程更加舒适和方便。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T17:23:18Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
+    },
+    {
+      "eventId": "rss-64173852d5ae617c93c826b0",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "data": {
+        "id": "rss-64173852d5ae617c93c826b0",
+        "title": "乌克兰说,它已经查明基辅汽车炸弹的嫌疑人 杀死了高级将军",
+        "originalTitle": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "summary": "乌克兰官员没有公布他们要缺席指控犯有恐怖主义罪行的人的姓名。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-19T15:59:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T02:45:27.289587Z",
+        "updatedAt": "2026-12-20T02:45:27.289587Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-20T02:45:27.289587Z",
+      "at": "2026-12-20T02:45:27.289587Z",
+      "kind": "GitHub Actions 采集",
+      "count": 20,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 5}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-19T16:14:23.208416Z",
       "at": "2026-12-19T16:14:23.208416Z",
@@ -292132,13 +293739,6 @@
       "kind": "GitHub Actions 采集",
       "count": 22,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 10}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-24T12:16:06.272130Z",
-      "at": "2026-10-24T12:16:06.272130Z",
-      "kind": "GitHub Actions 采集",
-      "count": 24,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
