@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T02:45:27.289587Z",
+  "updatedAt": "2026-12-20T16:30:40.043090Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -139188,6 +139188,652 @@
       "tokens": [],
       "firstSeen": "2026-12-20T02:45:27.289587Z",
       "updatedAt": "2026-12-20T02:45:27.289587Z"
+    },
+    {
+      "id": "rss-e31198c1f048eeac30e9683c",
+      "title": "A16z的马丁·卡萨多在AI中非常成功,他正在建设自己的西方世界。",
+      "originalTitle": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "马丁·卡萨多在AI上走投无路 他正在建立一个由西方世界启发的持久世界 他把房子交给了格罗克波特 让它建了一个\"Weird Science\"的家（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-20T16:10:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-399748b67a3cac3af0c2093f",
+      "title": "数以万计的真主党支持者在贝鲁特中部举行群众抗议活动",
+      "originalTitle": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "该武装团体支持者的抗议是在近20年来与黎巴嫩国家最严重的对抗中发生的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T15:59:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-c6dcc552771270a9db49480e",
+      "title": "乌克兰说,对普京克里米亚桥的新打击阻止了铁路交通。",
+      "originalTitle": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "由于官员检查损坏结构,桥对面的服务暂停。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-20T15:50:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-f4efc6327d3401e270863fa8",
+      "title": "万斯在保守派会议上大喊大叫",
+      "originalTitle": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "副总统在美洲节日演讲, 由Turning Point United States上演, 这个组织以前由他的亲密朋友Charlie Kirk经营, 他于2025年被枪杀。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T15:29:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-6ce64278ddd02f005d48646d",
+      "title": "随着俄欧紧张局势的加剧,乌克兰对克尔奇桥发动新的攻击",
+      "originalTitle": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "summary": "欧洲的一系列事件表明,莫斯科对乌克兰的战争显然在前线以外急剧升级,乌克兰于星期天第二次攻击连接克里米亚和俄罗斯的克尔奇桥,因为欧洲其他地方的一系列事件强烈表明,莫斯科正试图大力加剧紧张局势,以削弱非洲大陆的假象。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T15:28:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-5285a20104872dba38e2352e",
+      "title": "一名被禁止在加拿大行医的医生 怎么会在佛罗里达获得执照?",
+      "originalTitle": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "summary": "为什么他建议工业漂白剂和抗寄生虫剂治疗Covid、流感和癌症? 2019年,Viliam“William” Makis在加拿大失去了医疗执照,今年被禁止自称是艾伯塔省的医生。 Makis的研究得到了佛罗里达的外科医生Joseph Ladapo的公开支持,现在在佛罗里达州拥有积极的医疗执照,并正在推荐一名医生。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T14:09:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-969b3507bb99782255d2ca93",
+      "title": "基本民意调查:劳动党2026年在四张图表中失去了莫霍",
+      "originalTitle": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+      "summary": "一年前,政府领导了一场赢得选举的领先。 如果今天投票,安东尼·阿尔巴内斯会收拾他的行李。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客安东尼·阿尔巴内斯和他的工党政府年底与选民的擦伤和针锋相对。 一年前,根据《卫报基本投票 》 , 他们举行了一场赢得选举的领先。 但是,如果投票被投给了选民的话。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T14:00:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-c688ef8cffa743b3c72e023a",
+      "title": "马尔代夫说,它有文件 显示历史 要求查戈斯群岛",
+      "originalTitle": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "政府公布可追溯到16世纪的文件 上面写着支持历史的主张（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T13:11:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-f301033b92724c771deaec86",
+      "title": "Jordan为了致命的教堂枪击 处决了三个人",
+      "originalTitle": "Jordan executes three men over deadly church shooting",
+      "summary": "他们和其他六个人一起被处决,这是近十年来该国最大的大规模处决。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T11:32:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-b0897459b50d50a26590eb15",
+      "title": "以色列总理艾森科特(Eisenkot)说政府不会投降,",
+      "originalTitle": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "summary": "在前总理本雅明·内塔尼亚胡打来电话后,数千人走上了特拉维夫的街头。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T11:14:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-abe1efc0d9f714b4ca3b0471",
+      "title": "伊朗禁止以暴力和裸体为由出售GTA 6",
+      "originalTitle": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "这个国家的游戏管理者说,它也具有“非常规关系”的特点,不适合儿童。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T09:37:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-c7111e515f5f204413289d92",
+      "title": "肯尼亚的Ogiek人指责科学家“抢劫”,",
+      "originalTitle": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "summary": "土著少数民族谴责研究人员未经同意发表传统知识。 一份学术论文以大象自医自药的叙述刊登了国际头条,受到肯尼亚土著Ogiek少数民族成员的谴责,他们说他们的传统知识未经集体同意而发表。 研究报告发表在《科学》杂志上。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T06:00:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-f742a573fc623154daab9cb5",
+      "title": "西班牙积极分子敦促即将离任的政府清理积压的移民申请",
+      "originalTitle": "Spanish activists urge outgoing government to clear backlog of migration applications",
+      "summary": "右翼政府对于申请合法化身份的120万人来说意味着什么,人们越来越担心。 西班牙的移民权利运动者呼吁佩德罗·桑切斯的离任政府采取紧急行动,因为右翼政府对于申请合法化身份的近120万人来说可能意味着什么。 “我们的电话一直没有停止铃声。 ”（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T06:00:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-778e40f0153db4d9ed7d6bad",
+      "title": "澳大利亚内政部受到最新一波网络攻击的袭击",
+      "originalTitle": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "最近几周,一些组织受到全国各地一系列网络攻击的影响。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T05:26:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-0018ab300eade4c0b22f85a8",
+      "title": "圣诞飞行因地区飞行员争夺 工资和条件而取消",
+      "originalTitle": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "summary": "长期的工业争端影响到QantasLink18架空中客车A220飞机的机队,该机机队占航空公司国内航班的12%。 我们的突发新闻电子邮件、免费的应用程序或每日的新闻播客。 一些在圣诞节休息期间的Qantas航班由于航空公司与其一些飞行员之间的长期工业争端而被取消。 这场争端只影响到QantasLink的18个机队。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T03:19:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-7a999d1910d1afa212ddf2ea",
+      "title": "塞尔维亚寻求国际帮助,调查工厂爆炸",
+      "originalTitle": "Serbia seeks international help to investigate factory explosion",
+      "summary": "塞尔维亚说,它不排除造成16人死亡的爆炸的任何原因,而据称美国官员指责俄罗斯间谍。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T02:00:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
+    },
+    {
+      "id": "rss-b8fd54e865d5f1dd04b42a02",
+      "title": "注意:为什么成千上万的抗议者走上特拉维夫街头",
+      "originalTitle": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "summary": "总理本雅明·内塔尼亚胡呼吁全国抗议,以推翻新当选的加迪·艾森科特。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-20T00:16:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-20T16:30:40.043090Z",
+      "updatedAt": "2026-12-20T16:30:40.043090Z"
     }
   ],
   "history": [
@@ -293037,9 +293683,730 @@
         "firstSeen": "2026-12-20T02:45:27.289587Z",
         "updatedAt": "2026-12-20T02:45:27.289587Z"
       }
+    },
+    {
+      "eventId": "rss-e31198c1f048eeac30e9683c",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-e31198c1f048eeac30e9683c",
+        "title": "A16z的马丁·卡萨多在AI中非常成功,他正在建设自己的西方世界。",
+        "originalTitle": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "summary": "马丁·卡萨多在AI上走投无路 他正在建立一个由西方世界启发的持久世界 他把房子交给了格罗克波特 让它建了一个\"Weird Science\"的家（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-20T16:10:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-399748b67a3cac3af0c2093f",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-399748b67a3cac3af0c2093f",
+        "title": "数以万计的真主党支持者在贝鲁特中部举行群众抗议活动",
+        "originalTitle": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "该武装团体支持者的抗议是在近20年来与黎巴嫩国家最严重的对抗中发生的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T15:59:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-c6dcc552771270a9db49480e",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-c6dcc552771270a9db49480e",
+        "title": "乌克兰说,对普京克里米亚桥的新打击阻止了铁路交通。",
+        "originalTitle": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "由于官员检查损坏结构,桥对面的服务暂停。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-20T15:50:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-f4efc6327d3401e270863fa8",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-f4efc6327d3401e270863fa8",
+        "title": "万斯在保守派会议上大喊大叫",
+        "originalTitle": "Vance calls out hecklers as he's booed at conservative conference",
+        "summary": "副总统在美洲节日演讲, 由Turning Point United States上演, 这个组织以前由他的亲密朋友Charlie Kirk经营, 他于2025年被枪杀。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T15:29:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-6ce64278ddd02f005d48646d",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-6ce64278ddd02f005d48646d",
+        "title": "随着俄欧紧张局势的加剧,乌克兰对克尔奇桥发动新的攻击",
+        "originalTitle": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+        "summary": "欧洲的一系列事件表明,莫斯科对乌克兰的战争显然在前线以外急剧升级,乌克兰于星期天第二次攻击连接克里米亚和俄罗斯的克尔奇桥,因为欧洲其他地方的一系列事件强烈表明,莫斯科正试图大力加剧紧张局势,以削弱非洲大陆的假象。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T15:28:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-5285a20104872dba38e2352e",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-5285a20104872dba38e2352e",
+        "title": "一名被禁止在加拿大行医的医生 怎么会在佛罗里达获得执照?",
+        "originalTitle": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+        "summary": "为什么他建议工业漂白剂和抗寄生虫剂治疗Covid、流感和癌症? 2019年,Viliam“William” Makis在加拿大失去了医疗执照,今年被禁止自称是艾伯塔省的医生。 Makis的研究得到了佛罗里达的外科医生Joseph Ladapo的公开支持,现在在佛罗里达州拥有积极的医疗执照,并正在推荐一名医生。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T14:09:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-969b3507bb99782255d2ca93",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-969b3507bb99782255d2ca93",
+        "title": "基本民意调查:劳动党2026年在四张图表中失去了莫霍",
+        "originalTitle": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+        "summary": "一年前,政府领导了一场赢得选举的领先。 如果今天投票,安东尼·阿尔巴内斯会收拾他的行李。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客安东尼·阿尔巴内斯和他的工党政府年底与选民的擦伤和针锋相对。 一年前,根据《卫报基本投票 》 , 他们举行了一场赢得选举的领先。 但是,如果投票被投给了选民的话。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T14:00:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-c688ef8cffa743b3c72e023a",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-c688ef8cffa743b3c72e023a",
+        "title": "马尔代夫说,它有文件 显示历史 要求查戈斯群岛",
+        "originalTitle": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "summary": "政府公布可追溯到16世纪的文件 上面写着支持历史的主张（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T13:11:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-f301033b92724c771deaec86",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-f301033b92724c771deaec86",
+        "title": "Jordan为了致命的教堂枪击 处决了三个人",
+        "originalTitle": "Jordan executes three men over deadly church shooting",
+        "summary": "他们和其他六个人一起被处决,这是近十年来该国最大的大规模处决。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T11:32:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-b0897459b50d50a26590eb15",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-b0897459b50d50a26590eb15",
+        "title": "以色列总理艾森科特(Eisenkot)说政府不会投降,",
+        "originalTitle": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+        "summary": "在前总理本雅明·内塔尼亚胡打来电话后,数千人走上了特拉维夫的街头。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T11:14:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-abe1efc0d9f714b4ca3b0471",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-abe1efc0d9f714b4ca3b0471",
+        "title": "伊朗禁止以暴力和裸体为由出售GTA 6",
+        "originalTitle": "Iran bans sale of GTA 6 over violence and nudity",
+        "summary": "这个国家的游戏管理者说,它也具有“非常规关系”的特点,不适合儿童。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T09:37:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-c7111e515f5f204413289d92",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-c7111e515f5f204413289d92",
+        "title": "肯尼亚的Ogiek人指责科学家“抢劫”,",
+        "originalTitle": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "summary": "土著少数民族谴责研究人员未经同意发表传统知识。 一份学术论文以大象自医自药的叙述刊登了国际头条,受到肯尼亚土著Ogiek少数民族成员的谴责,他们说他们的传统知识未经集体同意而发表。 研究报告发表在《科学》杂志上。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T06:00:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-f742a573fc623154daab9cb5",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-f742a573fc623154daab9cb5",
+        "title": "西班牙积极分子敦促即将离任的政府清理积压的移民申请",
+        "originalTitle": "Spanish activists urge outgoing government to clear backlog of migration applications",
+        "summary": "右翼政府对于申请合法化身份的120万人来说意味着什么,人们越来越担心。 西班牙的移民权利运动者呼吁佩德罗·桑切斯的离任政府采取紧急行动,因为右翼政府对于申请合法化身份的近120万人来说可能意味着什么。 “我们的电话一直没有停止铃声。 ”（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T06:00:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-778e40f0153db4d9ed7d6bad",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-778e40f0153db4d9ed7d6bad",
+        "title": "澳大利亚内政部受到最新一波网络攻击的袭击",
+        "originalTitle": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "summary": "最近几周,一些组织受到全国各地一系列网络攻击的影响。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T05:26:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-0018ab300eade4c0b22f85a8",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-0018ab300eade4c0b22f85a8",
+        "title": "圣诞飞行因地区飞行员争夺 工资和条件而取消",
+        "originalTitle": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+        "summary": "长期的工业争端影响到QantasLink18架空中客车A220飞机的机队,该机机队占航空公司国内航班的12%。 我们的突发新闻电子邮件、免费的应用程序或每日的新闻播客。 一些在圣诞节休息期间的Qantas航班由于航空公司与其一些飞行员之间的长期工业争端而被取消。 这场争端只影响到QantasLink的18个机队。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T03:19:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-7a999d1910d1afa212ddf2ea",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-7a999d1910d1afa212ddf2ea",
+        "title": "塞尔维亚寻求国际帮助,调查工厂爆炸",
+        "originalTitle": "Serbia seeks international help to investigate factory explosion",
+        "summary": "塞尔维亚说,它不排除造成16人死亡的爆炸的任何原因,而据称美国官员指责俄罗斯间谍。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T02:00:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
+    },
+    {
+      "eventId": "rss-b8fd54e865d5f1dd04b42a02",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "data": {
+        "id": "rss-b8fd54e865d5f1dd04b42a02",
+        "title": "注意:为什么成千上万的抗议者走上特拉维夫街头",
+        "originalTitle": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+        "summary": "总理本雅明·内塔尼亚胡呼吁全国抗议,以推翻新当选的加迪·艾森科特。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-20T00:16:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-20T16:30:40.043090Z",
+        "updatedAt": "2026-12-20T16:30:40.043090Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-20T16:30:40.043090Z",
+      "at": "2026-12-20T16:30:40.043090Z",
+      "kind": "GitHub Actions 采集",
+      "count": 17,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-20T02:45:27.289587Z",
       "at": "2026-12-20T02:45:27.289587Z",
@@ -293732,13 +295099,6 @@
       "kind": "GitHub Actions 采集",
       "count": 12,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-25T00:10:39.557905Z",
-      "at": "2026-10-25T00:10:39.557905Z",
-      "kind": "GitHub Actions 采集",
-      "count": 22,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 10}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
