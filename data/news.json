@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T20:34:51.046481Z",
+  "updatedAt": "2026-12-22T04:46:52.912953Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -142076,6 +142076,500 @@
       "tokens": [],
       "firstSeen": "2026-12-21T20:34:51.046481Z",
       "updatedAt": "2026-12-21T20:34:51.046481Z"
+    },
+    {
+      "id": "rss-37a3305a753b17959d4076dc",
+      "title": "新南威尔士州政客为了政治利益“例行夸大”青年犯罪,",
+      "originalTitle": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+      "summary": "明斯政府的强硬态度是行不通的,应该提高刑事责任年龄,调查可以发现我们突发新闻的电子邮件、免费的应用程序或每日的新闻播客。 没有证据表明明斯政府对青年犯罪的强硬态度产生了任何效果,调查发现,而政客们为了“政治目的”“例行地夸大”青年犯罪的流行程度。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T04:20:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-4ab8aa51a7c79906b357fb75",
+      "title": "被“无致命性”子弹击毙后死亡的男子受到维多利亚警方的“过度”武力攻击,验尸官发现:",
+      "originalTitle": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+      "summary": "在Mark Jason Smith被困在家中后,警方称这些武器没有武器那么有害。 一名维多利亚州验尸官发现,马克·杰森·史密斯发现,他死前曾被电击过十多次,并被用“致命”子弹射过五次。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T04:02:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-23b6d67c74e2bcae57d5b3cb",
+      "title": "美国通过法案 禁止预测市场 赌死和战争",
+      "originalTitle": "US passes bill to ban prediction market bets on death and war",
+      "summary": "预测平台在用户似乎在有争议的赌注上兑现后正面临越来越多的审查。（机器翻译；尚未完成正文核查。）",
+      "category": "商业 / 宏观",
+      "publishedAt": "2026-12-22T02:55:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-25362c1666c1db0c270ec6c7",
+      "title": "Sydney Swans球员预示着对性攻击指控者及其律师的诽谤行动",
+      "originalTitle": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+      "summary": "艾萨克·希尼和查德·华纳聘请诽谤问题首席律师苏·克莱桑图负责此事。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客悉尼·斯旺斯球员艾萨克·希尼和查德·华纳预示了对两名妇女进行诽谤的行动。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T02:35:45Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-8ae9760aafa5f6005645a867",
+      "title": "美国国会在Nvidia丑闻之后通过了AI芯片出口限制",
+      "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "欧洲委员会批评该法案,称该法案与“确保经济安全的共同目标”背道而驰。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-22T01:35:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-52c7378456034e47b99bf471",
+      "title": "为什么加拿大要求公民手头存钱",
+      "originalTitle": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "加拿大新的网络攻击准备准则引发了一场对话,讨论如何最好地准备可能发生的AI式攻击。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-21T23:02:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-0fed73e8bd238cf379c3f46c",
+      "title": "Eisenkot会见和平委员会后,以色列在加沙的袭击造成7人死亡。",
+      "originalTitle": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "以色列军方说,这次袭击是针对哈马斯战士的,其中一人在关闭的联合国办公大楼中杀害了一名儿童。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-21T22:44:35Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-d6a857fefe9d04c76ddcd1bc",
+      "title": "微软CEO为造成网络安全危机而推出AI实验室,",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "Satya Nadella在星期天的个人博客上发表文章, 提醒AI实验室,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-21T21:55:48Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-1d698408f801d81eea217f99",
+      "title": "这个来自Syitren的反光蓝牙扬声器 是我最喜欢的新桌面附件",
+      "originalTitle": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren的N200蓝牙扬声器 会给你的办公室 带来一个有趣的 早期的内网时代的感觉（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-21T21:46:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-f2d160170a4bb9f2a6d3c819",
+      "title": "减少努力,减少利害关系——过去十年中《维也纳公约》如何变化",
+      "originalTitle": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "越共的动作比十年前要快 做功课的少 而且他们正在为更小的初创企业而安顿下来（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-21T21:41:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-66b63f25964e89ff2227512e",
+      "title": "开放国际协会正在放松对其网络安全模式的限制",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "面对企业投诉,OpenAI发布了一个新的网络安全模式,旨在帮助维权者更快地修补其系统。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-21T21:35:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-4b23715598a5dd837cb3a783",
+      "title": "Slate 自动开始生产其低成本的模拟EV皮卡",
+      "originalTitle": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto公司在很多汽车制造商都停车的地方摇摆着, 一辆简单的没有油漆的灰色电车, 缺少现代车辆中常见的技术钟声和哨声。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-21T21:31:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
+    },
+    {
+      "id": "rss-c8068779d253e3f5c591677c",
+      "title": "微软老板呼唤新AI模式创造的“不断增长的税收”",
+      "originalTitle": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella批评主要以AI为主的公司,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-21T20:46:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-22T04:46:52.912953Z",
+      "updatedAt": "2026-12-22T04:46:52.912953Z"
     }
   ],
   "history": [
@@ -299117,9 +299611,562 @@
         "firstSeen": "2026-12-21T20:34:51.046481Z",
         "updatedAt": "2026-12-21T20:34:51.046481Z"
       }
+    },
+    {
+      "eventId": "rss-37a3305a753b17959d4076dc",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-37a3305a753b17959d4076dc",
+        "title": "新南威尔士州政客为了政治利益“例行夸大”青年犯罪,",
+        "originalTitle": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+        "summary": "明斯政府的强硬态度是行不通的,应该提高刑事责任年龄,调查可以发现我们突发新闻的电子邮件、免费的应用程序或每日的新闻播客。 没有证据表明明斯政府对青年犯罪的强硬态度产生了任何效果,调查发现,而政客们为了“政治目的”“例行地夸大”青年犯罪的流行程度。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T04:20:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-4ab8aa51a7c79906b357fb75",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-4ab8aa51a7c79906b357fb75",
+        "title": "被“无致命性”子弹击毙后死亡的男子受到维多利亚警方的“过度”武力攻击,验尸官发现:",
+        "originalTitle": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+        "summary": "在Mark Jason Smith被困在家中后,警方称这些武器没有武器那么有害。 一名维多利亚州验尸官发现,马克·杰森·史密斯发现,他死前曾被电击过十多次,并被用“致命”子弹射过五次。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T04:02:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-23b6d67c74e2bcae57d5b3cb",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-23b6d67c74e2bcae57d5b3cb",
+        "title": "美国通过法案 禁止预测市场 赌死和战争",
+        "originalTitle": "US passes bill to ban prediction market bets on death and war",
+        "summary": "预测平台在用户似乎在有争议的赌注上兑现后正面临越来越多的审查。（机器翻译；尚未完成正文核查。）",
+        "category": "商业 / 宏观",
+        "publishedAt": "2026-12-22T02:55:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-25362c1666c1db0c270ec6c7",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-25362c1666c1db0c270ec6c7",
+        "title": "Sydney Swans球员预示着对性攻击指控者及其律师的诽谤行动",
+        "originalTitle": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+        "summary": "艾萨克·希尼和查德·华纳聘请诽谤问题首席律师苏·克莱桑图负责此事。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客悉尼·斯旺斯球员艾萨克·希尼和查德·华纳预示了对两名妇女进行诽谤的行动。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T02:35:45Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-8ae9760aafa5f6005645a867",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-8ae9760aafa5f6005645a867",
+        "title": "美国国会在Nvidia丑闻之后通过了AI芯片出口限制",
+        "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "欧洲委员会批评该法案,称该法案与“确保经济安全的共同目标”背道而驰。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-22T01:35:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-52c7378456034e47b99bf471",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-52c7378456034e47b99bf471",
+        "title": "为什么加拿大要求公民手头存钱",
+        "originalTitle": "Why Canada is asking citizens to keep cash on hand",
+        "summary": "加拿大新的网络攻击准备准则引发了一场对话,讨论如何最好地准备可能发生的AI式攻击。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-21T23:02:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-0fed73e8bd238cf379c3f46c",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-0fed73e8bd238cf379c3f46c",
+        "title": "Eisenkot会见和平委员会后,以色列在加沙的袭击造成7人死亡。",
+        "originalTitle": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "以色列军方说,这次袭击是针对哈马斯战士的,其中一人在关闭的联合国办公大楼中杀害了一名儿童。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-21T22:44:35Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-d6a857fefe9d04c76ddcd1bc",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-d6a857fefe9d04c76ddcd1bc",
+        "title": "微软CEO为造成网络安全危机而推出AI实验室,",
+        "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "Satya Nadella在星期天的个人博客上发表文章, 提醒AI实验室,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-21T21:55:48Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-1d698408f801d81eea217f99",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-1d698408f801d81eea217f99",
+        "title": "这个来自Syitren的反光蓝牙扬声器 是我最喜欢的新桌面附件",
+        "originalTitle": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "summary": "Syitren的N200蓝牙扬声器 会给你的办公室 带来一个有趣的 早期的内网时代的感觉（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-21T21:46:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-f2d160170a4bb9f2a6d3c819",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-f2d160170a4bb9f2a6d3c819",
+        "title": "减少努力,减少利害关系——过去十年中《维也纳公约》如何变化",
+        "originalTitle": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "summary": "越共的动作比十年前要快 做功课的少 而且他们正在为更小的初创企业而安顿下来（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-21T21:41:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-66b63f25964e89ff2227512e",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-66b63f25964e89ff2227512e",
+        "title": "开放国际协会正在放松对其网络安全模式的限制",
+        "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "面对企业投诉,OpenAI发布了一个新的网络安全模式,旨在帮助维权者更快地修补其系统。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-21T21:35:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-4b23715598a5dd837cb3a783",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-4b23715598a5dd837cb3a783",
+        "title": "Slate 自动开始生产其低成本的模拟EV皮卡",
+        "originalTitle": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "summary": "Slate Auto公司在很多汽车制造商都停车的地方摇摆着, 一辆简单的没有油漆的灰色电车, 缺少现代车辆中常见的技术钟声和哨声。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-21T21:31:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
+    },
+    {
+      "eventId": "rss-c8068779d253e3f5c591677c",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "data": {
+        "id": "rss-c8068779d253e3f5c591677c",
+        "title": "微软老板呼唤新AI模式创造的“不断增长的税收”",
+        "originalTitle": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "summary": "Satya Nadella批评主要以AI为主的公司,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-21T20:46:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-22T04:46:52.912953Z",
+        "updatedAt": "2026-12-22T04:46:52.912953Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-22T04:46:52.912953Z",
+      "at": "2026-12-22T04:46:52.912953Z",
+      "kind": "GitHub Actions 采集",
+      "count": 13,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 3}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 3}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 5}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-21T20:34:51.046481Z",
       "at": "2026-12-21T20:34:51.046481Z",
@@ -299812,13 +300859,6 @@
       "kind": "GitHub Actions 采集",
       "count": 35,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 13}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 10}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-26T14:16:25.759804Z",
-      "at": "2026-10-26T14:16:25.759804Z",
-      "kind": "GitHub Actions 采集",
-      "count": 35,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 17}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 15}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
