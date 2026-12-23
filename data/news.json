@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T18:29:56.956550Z",
+  "updatedAt": "2026-12-23T03:57:30.055475Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -144166,6 +144166,538 @@
       "tokens": [],
       "firstSeen": "2026-12-22T18:29:56.956550Z",
       "updatedAt": "2026-12-22T18:29:56.956550Z"
+    },
+    {
+      "id": "rss-f986b35e19cc0516dcf39b42",
+      "title": "Jess Wilson未能在入侵日前通过抗争法,",
+      "originalTitle": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "summary": "维多利亚联盟政府计划在1月26日入侵日集会前为抗议者推出移动法,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-23T02:50:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-071286c8449d375c33e78d54",
+      "title": "澳洲政府机关在网络攻击危机期间,",
+      "originalTitle": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "summary": "公司监管者Asic对中断企业道歉,因为研究所的血捐医疗记录暴露了我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳大利亚的公司监管者是几个政府机构之一,它们将在圣诞节间歇期间关闭在线服务,因为该国在12月的网络袭击中陷入困境。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-23T02:12:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-d2872f76a03bdd0c3721ad63",
+      "title": "美国国土安全部命令索马里难民离开本国或被驱逐出境",
+      "originalTitle": "US homeland security orders Somali refugees to leave country or be deported",
+      "summary": "由Markwayne Mullin领导的新闻部说,索马里国民在2月15日之前必须离开索马里,国土安全部命令索马里难民在2月15日之前离开该国或面临驱逐出境。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-23T00:55:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-f7bcbda7918ef9d015f667be",
+      "title": "智利就铜矿河溢漏 向英格丽的美国高管收费",
+      "originalTitle": "Chile charges Anglo American executives over copper mine river spill",
+      "summary": "当局说,英美将河水污染归咎于安第斯山脉的异常积雪,随后智利突然解冻,对英美本地子公司两名主管提出刑事指控,并传唤英国矿业公司的首席执行官,因为一枚铜矿泄漏威胁了首都的饮用水。 国家防务委员会(CDE)“发动了一场大爆炸 ” 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-23T00:44:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-024544b0386d51d902db5b63",
+      "title": "为何电视价格暴涨",
+      "originalTitle": "Why TV prices are beating inflation",
+      "summary": "当大多数事情越来越昂贵时,电视就变得更有价值了。为什么?（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-23T00:01:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-78918d02ea49290ccf7969de",
+      "title": "`为病人赢得胜利 ' :流产药物可以很快列入公共银行系统,帮助成千上万的妇女",
+      "originalTitle": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "summary": "发生流产的妇女很快就可以支付25美元的治疗费用。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客数以万计的妇女更接近于获得更廉价的药物,以管理一种被称为流产的怀孕损失。 药品福利咨询委员会在其11月的会议上建议MS-2步骤,一个梳子。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T23:00:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-b655fe2a4fcf2ba6b7ff63ec",
+      "title": "寒冷的改变让消防员放心,",
+      "originalTitle": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "降雨帮助维多利亚州、南澳大利亚州和塔斯马尼亚州平静的灌木丛火灾失控, 气温下降达20摄氏度,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T22:52:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-a842b8e53e6ba33312ca942e",
+      "title": "技术生命",
+      "originalTitle": "Tech Life",
+      "summary": "一个虚构的情景测试了国际专家如何处理AI紧急事件。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-22T22:30:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-c511a092aed534bdb0b9d9a1",
+      "title": "至少有6人在Zaporizhzhia被俄罗斯攻击打死,基辅也遭到袭击",
+      "originalTitle": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "summary": "袭击发生在莫斯科和基辅的前一天晚上,俄罗斯对两个乌克兰城市发动了三次节日停火中的第一次袭击。 当局说,星期二,一系列周日停火的前一天晚上应该生效。 俄罗斯对东南部城市Zaporizhzhia的三小时轰炸越来越激烈。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T21:33:45Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-d65a5b447cc5d71c7cfca127",
+      "title": "朋友的人工智能套装现在做杂务,每月可达999美元。",
+      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "AI伙伴正在增加网络浏览和购物能力,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-22T21:13:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-5ba9d45ee51988b74181c73d",
+      "title": "人工智能特工在问他们的意识问题",
+      "originalTitle": "AI agents are asking questions about their consciousness",
+      "summary": "人工智能代理最终是由数学组成的,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-22T20:43:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-6e7783f34ffab886e99d555a",
+      "title": "SpaceX首次将星舰及其助推器一起收复",
+      "originalTitle": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX对《星际飞船》火箭的第16次飞行试验发现,该公司首次回收了重型助推器和航天器本身。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T20:30:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-51bbf9b791202b9469ba5c61",
+      "title": "SpaceX 制造了史无前例的双击星际飞船火箭",
+      "originalTitle": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "星舰第16号航班的顶级赛事 标志着轨道火箭的两个阶段 第一次被回收（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T20:13:34Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
+    },
+    {
+      "id": "rss-dbc9daa894462d63be31d12b",
+      "title": "我们对乌克兰新弹道导弹的了解",
+      "originalTitle": "What we know about Ukraine's new ballistic missile",
+      "summary": "泽伦斯基总统声称,该国研制的一枚弹道导弹首次成功击中了俄罗斯的一个目标。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-22T20:04:03Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-23T03:57:30.055475Z",
+      "updatedAt": "2026-12-23T03:57:30.055475Z"
     }
   ],
   "history": [
@@ -303517,9 +304049,604 @@
         "firstSeen": "2026-12-22T18:29:56.956550Z",
         "updatedAt": "2026-12-22T18:29:56.956550Z"
       }
+    },
+    {
+      "eventId": "rss-f986b35e19cc0516dcf39b42",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-f986b35e19cc0516dcf39b42",
+        "title": "Jess Wilson未能在入侵日前通过抗争法,",
+        "originalTitle": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+        "summary": "维多利亚联盟政府计划在1月26日入侵日集会前为抗议者推出移动法,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-23T02:50:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-071286c8449d375c33e78d54",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-071286c8449d375c33e78d54",
+        "title": "澳洲政府机关在网络攻击危机期间,",
+        "originalTitle": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+        "summary": "公司监管者Asic对中断企业道歉,因为研究所的血捐医疗记录暴露了我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳大利亚的公司监管者是几个政府机构之一,它们将在圣诞节间歇期间关闭在线服务,因为该国在12月的网络袭击中陷入困境。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-23T02:12:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-d2872f76a03bdd0c3721ad63",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-d2872f76a03bdd0c3721ad63",
+        "title": "美国国土安全部命令索马里难民离开本国或被驱逐出境",
+        "originalTitle": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary": "由Markwayne Mullin领导的新闻部说,索马里国民在2月15日之前必须离开索马里,国土安全部命令索马里难民在2月15日之前离开该国或面临驱逐出境。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-23T00:55:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-f7bcbda7918ef9d015f667be",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-f7bcbda7918ef9d015f667be",
+        "title": "智利就铜矿河溢漏 向英格丽的美国高管收费",
+        "originalTitle": "Chile charges Anglo American executives over copper mine river spill",
+        "summary": "当局说,英美将河水污染归咎于安第斯山脉的异常积雪,随后智利突然解冻,对英美本地子公司两名主管提出刑事指控,并传唤英国矿业公司的首席执行官,因为一枚铜矿泄漏威胁了首都的饮用水。 国家防务委员会(CDE)“发动了一场大爆炸 ” 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-23T00:44:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-024544b0386d51d902db5b63",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-024544b0386d51d902db5b63",
+        "title": "为何电视价格暴涨",
+        "originalTitle": "Why TV prices are beating inflation",
+        "summary": "当大多数事情越来越昂贵时,电视就变得更有价值了。为什么?（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-23T00:01:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-78918d02ea49290ccf7969de",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-78918d02ea49290ccf7969de",
+        "title": "`为病人赢得胜利 ' :流产药物可以很快列入公共银行系统,帮助成千上万的妇女",
+        "originalTitle": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+        "summary": "发生流产的妇女很快就可以支付25美元的治疗费用。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客数以万计的妇女更接近于获得更廉价的药物,以管理一种被称为流产的怀孕损失。 药品福利咨询委员会在其11月的会议上建议MS-2步骤,一个梳子。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T23:00:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-b655fe2a4fcf2ba6b7ff63ec",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-b655fe2a4fcf2ba6b7ff63ec",
+        "title": "寒冷的改变让消防员放心,",
+        "originalTitle": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+        "summary": "降雨帮助维多利亚州、南澳大利亚州和塔斯马尼亚州平静的灌木丛火灾失控, 气温下降达20摄氏度,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T22:52:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-a842b8e53e6ba33312ca942e",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-a842b8e53e6ba33312ca942e",
+        "title": "技术生命",
+        "originalTitle": "Tech Life",
+        "summary": "一个虚构的情景测试了国际专家如何处理AI紧急事件。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-22T22:30:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-c511a092aed534bdb0b9d9a1",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-c511a092aed534bdb0b9d9a1",
+        "title": "至少有6人在Zaporizhzhia被俄罗斯攻击打死,基辅也遭到袭击",
+        "originalTitle": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+        "summary": "袭击发生在莫斯科和基辅的前一天晚上,俄罗斯对两个乌克兰城市发动了三次节日停火中的第一次袭击。 当局说,星期二,一系列周日停火的前一天晚上应该生效。 俄罗斯对东南部城市Zaporizhzhia的三小时轰炸越来越激烈。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T21:33:45Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-d65a5b447cc5d71c7cfca127",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-d65a5b447cc5d71c7cfca127",
+        "title": "朋友的人工智能套装现在做杂务,每月可达999美元。",
+        "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary": "AI伙伴正在增加网络浏览和购物能力,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-22T21:13:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-5ba9d45ee51988b74181c73d",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-5ba9d45ee51988b74181c73d",
+        "title": "人工智能特工在问他们的意识问题",
+        "originalTitle": "AI agents are asking questions about their consciousness",
+        "summary": "人工智能代理最终是由数学组成的,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-22T20:43:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-6e7783f34ffab886e99d555a",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-6e7783f34ffab886e99d555a",
+        "title": "SpaceX首次将星舰及其助推器一起收复",
+        "originalTitle": "SpaceX recovered Starship and its booster together for the first time",
+        "summary": "SpaceX对《星际飞船》火箭的第16次飞行试验发现,该公司首次回收了重型助推器和航天器本身。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T20:30:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-51bbf9b791202b9469ba5c61",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-51bbf9b791202b9469ba5c61",
+        "title": "SpaceX 制造了史无前例的双击星际飞船火箭",
+        "originalTitle": "SpaceX makes historic double catch of Starship rocket",
+        "summary": "星舰第16号航班的顶级赛事 标志着轨道火箭的两个阶段 第一次被回收（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T20:13:34Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
+    },
+    {
+      "eventId": "rss-dbc9daa894462d63be31d12b",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "data": {
+        "id": "rss-dbc9daa894462d63be31d12b",
+        "title": "我们对乌克兰新弹道导弹的了解",
+        "originalTitle": "What we know about Ukraine's new ballistic missile",
+        "summary": "泽伦斯基总统声称,该国研制的一枚弹道导弹首次成功击中了俄罗斯的一个目标。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-22T20:04:03Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-23T03:57:30.055475Z",
+        "updatedAt": "2026-12-23T03:57:30.055475Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-23T03:57:30.055475Z",
+      "at": "2026-12-23T03:57:30.055475Z",
+      "kind": "GitHub Actions 采集",
+      "count": 14,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 2}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-22T18:29:56.956550Z",
       "at": "2026-12-22T18:29:56.956550Z",
@@ -304212,13 +305339,6 @@
       "kind": "GitHub Actions 采集",
       "count": 50,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 18}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-27T12:25:53.704802Z",
-      "at": "2026-10-27T12:25:53.704802Z",
-      "kind": "GitHub Actions 采集",
-      "count": 29,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
