@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T03:47:36.544151Z",
+  "updatedAt": "2026-12-25T18:03:16.802463Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -148118,6 +148118,614 @@
       "tokens": [],
       "firstSeen": "2026-12-25T03:47:36.544151Z",
       "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-1c664f2b5312d48287ef75a7",
+      "title": "美国暴风雨造成超过20万人无电,",
+      "originalTitle": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "东北地区受到的打击最大,超过1 800次航班被推迟,另外360次航班至今被取消。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T17:30:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-75e52bf72b46c7325e568764",
+      "title": "南非影响力者Sbahle Mpisane,33岁,在约翰内斯堡被发现死亡",
+      "originalTitle": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "警方说,Mpisane, 一个健身影响者 和真实的电视明星, 被刺伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T17:00:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-133392b9d0b4e85bbfe2e573",
+      "title": "教皇利奥为乌克兰、加沙和苏丹儿童祈祷,",
+      "originalTitle": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "教皇谈到正在进行的冲突的黑暗,以及孤独者和无家可归者经历的黑暗。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T16:09:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-dd88f4d6545e2b68c698e8ea",
+      "title": "Pope Leo对「战争的黑暗」感到悲哀,",
+      "originalTitle": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary": "Pontiff谴责乌克兰、苏丹和加沙的平民苦难,并谴责 \" 严重违反国际人道主义法的行为 \" ,Pope Leo对 \" 战争的黑暗性 \" 表示遗憾,同时在他的传统的圣诞节致辞中再次警告与人工智能有关的风险。 Leo在乌克兰脆弱的两天休战中向聚集在圣彼得广场的大约25 000人发表讲话,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-25T14:57:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-898bbb4544b9be5be75e9249",
+      "title": "为什么现在美国和古巴之间的紧张程度很高?",
+      "originalTitle": "Why are tensions high between the US and Cuba right now?",
+      "summary": "一系列经济制裁和特朗普不断升级的军事行动威胁将同古巴的紧张局势推向新的高度。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T14:55:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-6e48c1f1e40fa63475ff4bfc",
+      "title": "中国警告说,全球经济因美国芯片法而陷入混乱",
+      "originalTitle": "China warns of global economic chaos over US chip law",
+      "summary": "特朗普承认立法会“引发大规模贸易战争,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T14:01:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-173d62e089afedbb1b62ba61",
+      "title": "意大利城镇关于给予蜜蜂作为欧洲先发制人的权利的投票",
+      "originalTitle": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "summary": "在秘鲁发起的改变人类理解与昆虫关系的运动已遍及全球。 意大利的一个城镇即将成为欧洲第一个分配蜜蜂权利的城市,标志着在亚马逊开始的、正在世界各地蔓延的一个项目向前迈出了一大步。 圣安赫洛·利莫萨诺是意大利南部的一个小社区,只有几百个。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T14:00:56Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-c1754c2e0a5ead83d8a4413d",
+      "title": "从世界第一青少年社交媒体禁令到AI推动的网络攻击,",
+      "originalTitle": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳洲在2026年获得全球名声,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-25T14:00:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-523362927da6fdee61e86e50",
+      "title": "俄罗斯和乌克兰维持了圣诞休战 但克里姆林宫拒绝延长休战的呼声",
+      "originalTitle": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "双方相互指责对方违反停火,但双方都没有报告对三个短暂停火中的第二个进行重大打击。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T13:03:48Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-c8248402922eebc8b6bcfca5",
+      "title": "俄罗斯攻击在乌克兰造成两人死亡 声称在圣诞节休战",
+      "originalTitle": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "summary": "莫斯科和基辅相互指责对方违反停火,但主要在节日期间三次停火中第一次维持俄罗斯对乌克兰的袭击,造成两人死亡,另外八人受伤,因为莫斯科和基辅继续相互指责对方违反计划在圣诞节和新年期间达成的一系列48小时停火协议中的第一个协议。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T11:58:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-24b246529fbaf9b2e54432f5",
+      "title": "澳大利亚大陆夏季遭受罕见的圣诞雪雪",
+      "originalTitle": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "summary": "在热浪过后,南极冷空气的扫荡使新南威尔士高地的雨水变成雪,而西北欧的圣诞节最温暖,在夏季中,澳大利亚的一个地区曾发生过罕见的圣诞雪。 本周早些时候,向澳大利亚南部移动的高压将南极冷空气吸引到非洲大陆的南部,进行扫荡。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T08:50:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-a1f03d2eb57742c4beb253fe",
+      "title": "退出税能否结束意大利作为超级富人避风港的地位?",
+      "originalTitle": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "summary": "2027年竞选的Giorgia Meloni正在准备对富人征税,但面临强烈的反弹。 今年,对富人征税的呼声越来越响,特别是欧洲带头提出这一指控。 整个大陆的数十万人抗议生活成本的上涨,呼吁他们的政府向社会中最富有的人征税,以填补公共债券的缺口。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T08:00:47Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-7cce7f5606612de89938bd56",
+      "title": "即使在圣诞节,正义的轮子也随着人们在网上法庭上争取自由而翻转",
+      "originalTitle": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "summary": "在作为法官、律师和囚犯运作的少数澳大利亚机构中,新南威尔士州保释法院从全州各地聚集一堂。 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 数百万澳大利亚人和家人一起聚在一起吃圣诞午餐,其他人则被困在警察局牢房里,等待网络空间的法官决定他们的命运。 新南威尔士州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T05:24:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-1ed5138446e48263a622fbd9",
+      "title": "中国很少只白熊猫,",
+      "originalTitle": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary": "大型熊猫缺乏通常的黑色和白色迷彩服,估计在2019年第一次目击之后为九岁。 在一张照片中,黑白大熊猫在一片填雪的森林里走过一条长途跋涉。 在另一张照片中,人们可以看到,他似乎用树枝抓鼻子。 这是科学界所认识的第一个全白熊猫;通常,熊猫的毛皮上有巨大的黑白斑块。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T05:00:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-4a003715848de2c567896ec0",
+      "title": "孟加拉的下台领袖说她随时会回来 人们害怕暴力",
+      "originalTitle": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "尽管Sheikh Hasina被判犯有危害人类罪后被判死刑,但她坚持要返回。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T00:22:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
+    },
+    {
+      "id": "rss-08b3d7fc9fd06275795b4a0f",
+      "title": "刚果河洪水在金沙萨至少造成115人死亡",
+      "originalTitle": "DR Congo floods kill at least 115 in Kinshasa",
+      "summary": "一些受害者于本周溺死,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-24T23:14:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T18:03:16.802463Z",
+      "updatedAt": "2026-12-25T18:03:16.802463Z"
     }
   ],
   "history": [
@@ -311837,9 +312445,688 @@
         "firstSeen": "2026-12-25T03:47:36.544151Z",
         "updatedAt": "2026-12-25T03:47:36.544151Z"
       }
+    },
+    {
+      "eventId": "rss-1c664f2b5312d48287ef75a7",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-1c664f2b5312d48287ef75a7",
+        "title": "美国暴风雨造成超过20万人无电,",
+        "originalTitle": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "summary": "东北地区受到的打击最大,超过1 800次航班被推迟,另外360次航班至今被取消。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T17:30:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-75e52bf72b46c7325e568764",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-75e52bf72b46c7325e568764",
+        "title": "南非影响力者Sbahle Mpisane,33岁,在约翰内斯堡被发现死亡",
+        "originalTitle": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "summary": "警方说,Mpisane, 一个健身影响者 和真实的电视明星, 被刺伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T17:00:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-133392b9d0b4e85bbfe2e573",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-133392b9d0b4e85bbfe2e573",
+        "title": "教皇利奥为乌克兰、加沙和苏丹儿童祈祷,",
+        "originalTitle": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "summary": "教皇谈到正在进行的冲突的黑暗,以及孤独者和无家可归者经历的黑暗。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T16:09:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-dd88f4d6545e2b68c698e8ea",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-dd88f4d6545e2b68c698e8ea",
+        "title": "Pope Leo对「战争的黑暗」感到悲哀,",
+        "originalTitle": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+        "summary": "Pontiff谴责乌克兰、苏丹和加沙的平民苦难,并谴责 \" 严重违反国际人道主义法的行为 \" ,Pope Leo对 \" 战争的黑暗性 \" 表示遗憾,同时在他的传统的圣诞节致辞中再次警告与人工智能有关的风险。 Leo在乌克兰脆弱的两天休战中向聚集在圣彼得广场的大约25 000人发表讲话,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-25T14:57:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-898bbb4544b9be5be75e9249",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-898bbb4544b9be5be75e9249",
+        "title": "为什么现在美国和古巴之间的紧张程度很高?",
+        "originalTitle": "Why are tensions high between the US and Cuba right now?",
+        "summary": "一系列经济制裁和特朗普不断升级的军事行动威胁将同古巴的紧张局势推向新的高度。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T14:55:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-6e48c1f1e40fa63475ff4bfc",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-6e48c1f1e40fa63475ff4bfc",
+        "title": "中国警告说,全球经济因美国芯片法而陷入混乱",
+        "originalTitle": "China warns of global economic chaos over US chip law",
+        "summary": "特朗普承认立法会“引发大规模贸易战争,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T14:01:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-173d62e089afedbb1b62ba61",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-173d62e089afedbb1b62ba61",
+        "title": "意大利城镇关于给予蜜蜂作为欧洲先发制人的权利的投票",
+        "originalTitle": "Italian town votes on granting rights to bees as sentient beings in European first",
+        "summary": "在秘鲁发起的改变人类理解与昆虫关系的运动已遍及全球。 意大利的一个城镇即将成为欧洲第一个分配蜜蜂权利的城市,标志着在亚马逊开始的、正在世界各地蔓延的一个项目向前迈出了一大步。 圣安赫洛·利莫萨诺是意大利南部的一个小社区,只有几百个。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T14:00:56Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-c1754c2e0a5ead83d8a4413d",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-c1754c2e0a5ead83d8a4413d",
+        "title": "从世界第一青少年社交媒体禁令到AI推动的网络攻击,",
+        "originalTitle": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+        "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳洲在2026年获得全球名声,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-25T14:00:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-523362927da6fdee61e86e50",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-523362927da6fdee61e86e50",
+        "title": "俄罗斯和乌克兰维持了圣诞休战 但克里姆林宫拒绝延长休战的呼声",
+        "originalTitle": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+        "summary": "双方相互指责对方违反停火,但双方都没有报告对三个短暂停火中的第二个进行重大打击。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T13:03:48Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-c8248402922eebc8b6bcfca5",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-c8248402922eebc8b6bcfca5",
+        "title": "俄罗斯攻击在乌克兰造成两人死亡 声称在圣诞节休战",
+        "originalTitle": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+        "summary": "莫斯科和基辅相互指责对方违反停火,但主要在节日期间三次停火中第一次维持俄罗斯对乌克兰的袭击,造成两人死亡,另外八人受伤,因为莫斯科和基辅继续相互指责对方违反计划在圣诞节和新年期间达成的一系列48小时停火协议中的第一个协议。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T11:58:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-24b246529fbaf9b2e54432f5",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-24b246529fbaf9b2e54432f5",
+        "title": "澳大利亚大陆夏季遭受罕见的圣诞雪雪",
+        "originalTitle": "Mainland Australia experiences rare Christmas snow in midst of summer",
+        "summary": "在热浪过后,南极冷空气的扫荡使新南威尔士高地的雨水变成雪,而西北欧的圣诞节最温暖,在夏季中,澳大利亚的一个地区曾发生过罕见的圣诞雪。 本周早些时候,向澳大利亚南部移动的高压将南极冷空气吸引到非洲大陆的南部,进行扫荡。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T08:50:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-a1f03d2eb57742c4beb253fe",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-a1f03d2eb57742c4beb253fe",
+        "title": "退出税能否结束意大利作为超级富人避风港的地位?",
+        "originalTitle": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+        "summary": "2027年竞选的Giorgia Meloni正在准备对富人征税,但面临强烈的反弹。 今年,对富人征税的呼声越来越响,特别是欧洲带头提出这一指控。 整个大陆的数十万人抗议生活成本的上涨,呼吁他们的政府向社会中最富有的人征税,以填补公共债券的缺口。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T08:00:47Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-7cce7f5606612de89938bd56",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-7cce7f5606612de89938bd56",
+        "title": "即使在圣诞节,正义的轮子也随着人们在网上法庭上争取自由而翻转",
+        "originalTitle": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+        "summary": "在作为法官、律师和囚犯运作的少数澳大利亚机构中,新南威尔士州保释法院从全州各地聚集一堂。 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 数百万澳大利亚人和家人一起聚在一起吃圣诞午餐,其他人则被困在警察局牢房里,等待网络空间的法官决定他们的命运。 新南威尔士州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州州（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T05:24:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-1ed5138446e48263a622fbd9",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-1ed5138446e48263a622fbd9",
+        "title": "中国很少只白熊猫,",
+        "originalTitle": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+        "summary": "大型熊猫缺乏通常的黑色和白色迷彩服,估计在2019年第一次目击之后为九岁。 在一张照片中,黑白大熊猫在一片填雪的森林里走过一条长途跋涉。 在另一张照片中,人们可以看到,他似乎用树枝抓鼻子。 这是科学界所认识的第一个全白熊猫;通常,熊猫的毛皮上有巨大的黑白斑块。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T05:00:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-4a003715848de2c567896ec0",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-4a003715848de2c567896ec0",
+        "title": "孟加拉的下台领袖说她随时会回来 人们害怕暴力",
+        "originalTitle": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "summary": "尽管Sheikh Hasina被判犯有危害人类罪后被判死刑,但她坚持要返回。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T00:22:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
+    },
+    {
+      "eventId": "rss-08b3d7fc9fd06275795b4a0f",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "data": {
+        "id": "rss-08b3d7fc9fd06275795b4a0f",
+        "title": "刚果河洪水在金沙萨至少造成115人死亡",
+        "originalTitle": "DR Congo floods kill at least 115 in Kinshasa",
+        "summary": "一些受害者于本周溺死,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-24T23:14:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T18:03:16.802463Z",
+        "updatedAt": "2026-12-25T18:03:16.802463Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-25T18:03:16.802463Z",
+      "at": "2026-12-25T18:03:16.802463Z",
+      "kind": "GitHub Actions 采集",
+      "count": 16,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 8}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-25T03:47:36.544151Z",
       "at": "2026-12-25T03:47:36.544151Z",
@@ -312532,13 +313819,6 @@
       "kind": "GitHub Actions 采集",
       "count": 31,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 4}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 14}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-30T00:26:06.859776Z",
-      "at": "2026-10-30T00:26:06.859776Z",
-      "kind": "GitHub Actions 采集",
-      "count": 42,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 9}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
