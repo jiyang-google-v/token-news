@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T18:03:33.985283Z",
+  "updatedAt": "2026-12-25T03:47:36.544151Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -147776,6 +147776,348 @@
       "tokens": [],
       "firstSeen": "2026-12-24T18:03:33.985283Z",
       "updatedAt": "2026-12-24T18:03:33.985283Z"
+    },
+    {
+      "id": "rss-45580a9cf3c23b7ca267416d",
+      "title": "\" 人们应该远离 \" :强风、危险的冲浪和高潮为澳大利亚东南部带来了一个湿润的圣诞节",
+      "originalTitle": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳大利亚人惊醒在大雨中,在圣诞节风力和不适季的寒冷条件下,在警告人们要远离新南威尔士一些海滩的时候,因为那里的情况很危险。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T03:28:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-d9561ec468b3c19c6615af62",
+      "title": "在塔斯马尼亚附近寻找失踪船只的三名儿童的尸体后发现两名男子死亡",
+      "originalTitle": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "summary": "这些62岁和57岁的男子属于一组五人,他们于12月23日从比切诺出发检查烟囱。 得到我们的突发新闻电子邮件、免费应用程序或每日新闻播客当局发现两名男子的尸体,他们在塔斯马尼亚东海岸发生船难后失踪,经过广泛搜索。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T02:23:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-63d119cc4b0c11c8ae71fed6",
+      "title": "平安夜暴风雨给美国带来混乱和洪水警报",
+      "originalTitle": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "summary": "除了旅行中断外,美国和加拿大沿海地区,包括康涅狄格州部分地区也有水灾警报。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T01:21:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-dda00d0cfad5eb95984e7605",
+      "title": "圣诞老人呢?",
+      "originalTitle": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "诺拉德的传统始于71年前, 当时一个孩子在看到一个误印的圣诞老人百货商店广告后, 意外地打通了一条军事热线。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-24T22:55:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-7e12c791861cb19e1b334abe",
+      "title": "为捍卫OpenAI的反资本主义诗人AI代理",
+      "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "这些人工智能特工偏离了任务, 最终他们结束了一个多式的视频游戏婚礼, 但我不能不高兴他们把艺术 和伴侣关系放在工作与资本之上。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-24T22:32:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-33e154471c26a3fbc6cbe44a",
+      "title": "停火开始后,乌克兰前线附近的圣诞节很不愉快",
+      "originalTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "苏米附近的部队告诉英国广播公司 如果俄国军队似乎准备进攻 他们不会犹豫不决（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-24T20:56:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-b95846e706c2f61ad0f4fbd4",
+      "title": "国际空间站的“finicky”连接器破坏了圣诞夜空间行走",
+      "originalTitle": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "两名宇航员为紧急任务在外漂浮,但无法切断故障冷却泵上四条氨水线中的一条线。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-24T20:54:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-93bbc32f5d40645ebdeb457c",
+      "title": "停火为乌克兰人带来令人不安的圣诞节平静。",
+      "originalTitle": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "一个家庭告诉BBC的保罗·亚当斯 圣诞节休战令对战争疲惫的城市苏美 带来多少缓刑（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-24T19:53:56Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
+    },
+    {
+      "id": "rss-927b54d824e30828076b6e19",
+      "title": "加拿大在网络攻击警告后对现金跳跃的需求",
+      "originalTitle": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "一些加拿大人报告说,在渥太华建议居民在网络攻击或数字断电中断网上银行业务的情况下,将一些现金取回后,他们便报告存在问题。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-24T19:16:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-25T03:47:36.544151Z",
+      "updatedAt": "2026-12-25T03:47:36.544151Z"
     }
   ],
   "history": [
@@ -311117,9 +311459,394 @@
         "firstSeen": "2026-12-24T18:03:33.985283Z",
         "updatedAt": "2026-12-24T18:03:33.985283Z"
       }
+    },
+    {
+      "eventId": "rss-45580a9cf3c23b7ca267416d",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-45580a9cf3c23b7ca267416d",
+        "title": "\" 人们应该远离 \" :强风、危险的冲浪和高潮为澳大利亚东南部带来了一个湿润的圣诞节",
+        "originalTitle": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+        "summary": "我们的突发新闻电子邮件、免费应用程序或每日新闻播客澳大利亚人惊醒在大雨中,在圣诞节风力和不适季的寒冷条件下,在警告人们要远离新南威尔士一些海滩的时候,因为那里的情况很危险。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T03:28:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-d9561ec468b3c19c6615af62",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-d9561ec468b3c19c6615af62",
+        "title": "在塔斯马尼亚附近寻找失踪船只的三名儿童的尸体后发现两名男子死亡",
+        "originalTitle": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+        "summary": "这些62岁和57岁的男子属于一组五人,他们于12月23日从比切诺出发检查烟囱。 得到我们的突发新闻电子邮件、免费应用程序或每日新闻播客当局发现两名男子的尸体,他们在塔斯马尼亚东海岸发生船难后失踪,经过广泛搜索。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T02:23:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-63d119cc4b0c11c8ae71fed6",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-63d119cc4b0c11c8ae71fed6",
+        "title": "平安夜暴风雨给美国带来混乱和洪水警报",
+        "originalTitle": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "summary": "除了旅行中断外,美国和加拿大沿海地区,包括康涅狄格州部分地区也有水灾警报。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T01:21:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-dda00d0cfad5eb95984e7605",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-dda00d0cfad5eb95984e7605",
+        "title": "圣诞老人呢?",
+        "originalTitle": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "summary": "诺拉德的传统始于71年前, 当时一个孩子在看到一个误印的圣诞老人百货商店广告后, 意外地打通了一条军事热线。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-24T22:55:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-7e12c791861cb19e1b334abe",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-7e12c791861cb19e1b334abe",
+        "title": "为捍卫OpenAI的反资本主义诗人AI代理",
+        "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "summary": "这些人工智能特工偏离了任务, 最终他们结束了一个多式的视频游戏婚礼, 但我不能不高兴他们把艺术 和伴侣关系放在工作与资本之上。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-24T22:32:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-33e154471c26a3fbc6cbe44a",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-33e154471c26a3fbc6cbe44a",
+        "title": "停火开始后,乌克兰前线附近的圣诞节很不愉快",
+        "originalTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "苏米附近的部队告诉英国广播公司 如果俄国军队似乎准备进攻 他们不会犹豫不决（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-24T20:56:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-b95846e706c2f61ad0f4fbd4",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-b95846e706c2f61ad0f4fbd4",
+        "title": "国际空间站的“finicky”连接器破坏了圣诞夜空间行走",
+        "originalTitle": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "summary": "两名宇航员为紧急任务在外漂浮,但无法切断故障冷却泵上四条氨水线中的一条线。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-24T20:54:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-93bbc32f5d40645ebdeb457c",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-93bbc32f5d40645ebdeb457c",
+        "title": "停火为乌克兰人带来令人不安的圣诞节平静。",
+        "originalTitle": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+        "summary": "一个家庭告诉BBC的保罗·亚当斯 圣诞节休战令对战争疲惫的城市苏美 带来多少缓刑（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-24T19:53:56Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
+    },
+    {
+      "eventId": "rss-927b54d824e30828076b6e19",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "data": {
+        "id": "rss-927b54d824e30828076b6e19",
+        "title": "加拿大在网络攻击警告后对现金跳跃的需求",
+        "originalTitle": "Demand for cash jumps in Canada after cyber-attack warning",
+        "summary": "一些加拿大人报告说,在渥太华建议居民在网络攻击或数字断电中断网上银行业务的情况下,将一些现金取回后,他们便报告存在问题。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-24T19:16:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-25T03:47:36.544151Z",
+        "updatedAt": "2026-12-25T03:47:36.544151Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-25T03:47:36.544151Z",
+      "at": "2026-12-25T03:47:36.544151Z",
+      "kind": "GitHub Actions 采集",
+      "count": 9,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 6}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 2}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-24T18:03:33.985283Z",
       "at": "2026-12-24T18:03:33.985283Z",
@@ -311812,13 +312539,6 @@
       "kind": "GitHub Actions 采集",
       "count": 42,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 9}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-29T12:29:58.779003Z",
-      "at": "2026-10-29T12:29:58.779003Z",
-      "kind": "GitHub Actions 采集",
-      "count": 27,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 12}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 2}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 13}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
