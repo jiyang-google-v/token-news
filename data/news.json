@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T03:44:35.184709Z",
+  "updatedAt": "2026-12-26T17:06:07.041320Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -149068,6 +149068,918 @@
       "tokens": [],
       "firstSeen": "2026-12-26T03:44:35.184709Z",
       "updatedAt": "2026-12-26T03:44:35.184709Z"
+    },
+    {
+      "id": "rss-41a07f670976962d3c5243a5",
+      "title": "芬兰指控俄罗斯在击落导弹嫌犯几天后再次侵犯领空",
+      "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "芬兰国防部长说,芬兰认真对待“涉嫌侵犯领土”事件,并已展开调查。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T16:48:08Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-458577b4eab5d0f276e06c8a",
+      "title": "在Sheikh Hasina计划返回之前,",
+      "originalTitle": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "人民联盟积极分子在前人民党计划返回之前设置路障,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T16:14:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-5ba86e302597d28f44580d49",
+      "title": "17个最大的汽车 交通 空间 和防御技术启动 从干扰启动战场",
+      "originalTitle": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是自动/运输和空间启动战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-fa9a80dae9c5fcbde55b15d7",
+      "title": "军队说,博科圣地在尼日尔边境附近杀害了56名乍得士兵。",
+      "originalTitle": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "这次袭击发生在乍得湖地区,当时圣战者暴力再次抬头,影响到几个西非国家。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T15:19:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-495c1108cfb790616dc57255",
+      "title": "英国警告说,移民大修将使国家与欧洲 \" 脱节 \" 。",
+      "originalTitle": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "summary": "由前外务秘书戴维·米利班德领导的国际援救委员会说,内政秘书的改革将把英国排除在政治主流之外。 由前外务秘书戴维·米利班德经营的人道主义慈善组织声称,政府移民政策的改变将使英国脱离欧洲政治主流。 由内政秘书沙巴纳领导的改革将让英国脱离欧洲主流。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T15:00:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-c03fc58929f7997f78129db1",
+      "title": "18个顶级AG,食品,能源, 和清洁技术启动 从干扰启动战场",
+      "originalTitle": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是食品/科技和清洁能源类别中最好的新手。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-f9b623171fa8e37a164a6d71",
+      "title": "基辅在圣诞节停火结束后不久遭到导弹袭击,",
+      "originalTitle": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "在俄罗斯和乌克兰对基辅的三次节日休战中,俄罗斯对基辅发动了三次休战,之后,在莫斯科无视延长圣诞节休战的呼吁,导致战火平息的48小时的圣诞节停火结束后不久,俄罗斯对基辅发动了三次休战,其中第一次造成1人死亡,至少12人受伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T14:39:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-46fd93d8e7105cd8c395a23d",
+      "title": "在巴西,至少有14名老人在养老院火灾中丧生",
+      "originalTitle": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "官员说,还有一些人从圣卡塔琳娜州南部的设施中获救。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T12:10:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-807f7fa46b8df364b9ad5caa",
+      "title": "尼日利亚总统「T-Pain」希望连选连任,",
+      "originalTitle": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "最近周二上午,Sgt Sunday在尼日利亚河州和巴耶尔萨州边境的一辆私家车上挂了标记。 该警官正寻求从安全检查站免费搭车到附近的市场,以收取他和他的同事使用的一些可充电的火炬。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-26T12:00:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-e39e7ca92adf2dbcff8fe2d6",
+      "title": "迈阿密的古巴流亡者对马尔科·鲁比奥寄予厚望,",
+      "originalTitle": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "summary": "支持者希望国务卿能够帮助推翻古巴政府,但干预会给总统野心带来风险,在古巴流亡者长期聚集的迈阿密餐馆“凡尔赛外 ” ( Versailles ) , 在那里,古巴流亡者们长期聚集在一起谴责哈瓦那共产主义政府,这是一场不寻常的抗议活动。 示威者们不是在哈瓦那,而是在华盛顿提出不满,抗议特朗普政府。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T11:00:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-cc2d5732fbbe0d6a3af3e091",
+      "title": "中国希望,加强儿童保育将解决迫在眉睫的人口危机",
+      "originalTitle": "China hopes boosting childcare will address looming demographic crisis",
+      "summary": "在中国南部深圳市的雨天清晨,20名左右的幼儿欢喜地尖叫着,当一名穿白色大衣的医护人员看着他们时,他们环绕着一个游戏区,走向一个发人深省。 这个明亮而空旷的日托中心是由该市一家顶尖妇产科医院经营的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T10:00:18Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-d4cc3af3bb6147a17c076d3f",
+      "title": "伟大的意大利葡萄酒抢劫:谁从高档葡萄酒店偷了3万瓶?",
+      "originalTitle": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "summary": "托斯卡尼省未解决的盗窃案价值500万欧元,皮埃蒙特省两次小规模的抢劫案表明,在马切西安提诺里葡萄酒庄园的洞穴地下地下室,葡萄酒对罪犯的吸引力与艺术一样高,在托斯卡尼省的一个小村庄巴吉诺的山坡上雕刻,在橡木桶排成一排,其内装物慢慢老化。这里的景色很清静,就像艺术画廊一样。但是,雷佐·科塔雷拉(Renzo Cotarella),奇奇奇。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T08:08:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-4d4023a51b58a7a9c9f25339",
+      "title": "西方对大赦国际的公众舆论,其定义是不信任,调查发现",
+      "originalTitle": "Western public opinion towards AI defined by distrust, survey finds",
+      "summary": "跨大西洋民意测验显示,在对技术的悲观态度下,西欧和美国人对人造情报极持怀疑态度,对建立这种情报的公司极不信任,并一致要求更严格的限制和较慢的发展,根据一项国际调查。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-26T08:08:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-d2cf81e061b086dbb135d9fd",
+      "title": "\" 我的房子被炸入红树林 \" :重建被梅丽莎飓风撕裂的生活",
+      "originalTitle": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "summary": "Sea The Change Foundation等组织正在帮助人们从最致命的风暴中恢复过来,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T08:00:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-ee52321c5865f01db37a8c2f",
+      "title": "厄瓜多尔山崩至少造成17人死亡,",
+      "originalTitle": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "summary": "与厄尔尼诺有关的气候灾害在拉丁美洲造成了严重破坏。 至少17人死于厄尔尼诺暴雨引发的山崩,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T07:27:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-438534655dc356b2517822e7",
+      "title": "\" 博科哈拉姆 \" 组织在圣战暴力激增期间杀害了56名乍得士兵",
+      "originalTitle": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "summary": "军队说,在乍得湖地区冲突中,它杀死了200多名圣战团体战士。 尼日利亚军队说,在冲突发生后的第二天,即星期五末,博科圣地民兵袭击乍得湖地区一支乍得军事巡逻队,造成56名士兵死亡,145人受伤。 乍得河流域是尼日利亚之间一片广阔的沼泽地带。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T07:15:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-59b51fad02ca6d227a74cd8a",
+      "title": "半岛电视台网络被禁止在巴基斯坦运作",
+      "originalTitle": "Al Jazeera network banned from operating in Pakistan",
+      "summary": "广播员说,这次行动部分是因为报道了一次好战的袭击,破坏了新闻自由。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T07:05:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-43d93bc783d6e7b0d787448a",
+      "title": "巴西至少有14人死于养老院火灾",
+      "originalTitle": "At least 14 die in retirement home fire in Brazil",
+      "summary": "一位当地政府官员说, 圣卡塔琳娜军方消防队在7点24分当地时间(2224格林尼治平时)回应Belo市的圣诞节火灾,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T05:27:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-cfb81bea2bb9a5d50327a0d4",
+      "title": "日本国防大臣承认 士兵死亡是失败的",
+      "originalTitle": "Japan's defence minister admits failures over soldier's death",
+      "summary": "一名年轻士兵据称在一次训练中被殴打致死的案件震惊了日本。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-26T05:10:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-fa66d17af348224ba19585e6",
+      "title": "作为昆士兰气旋的支架,",
+      "originalTitle": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "预测来自60多年来悉尼最寒冷的圣诞节记录,新南威尔士州SES参加1 700次紧急呼救。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客数以百万计的澳大利亚人本周末正在迎来更恶劣的天气。 气象学家警告说,远在昆士兰州的热带低谷可能成为夏季的第一个旋风。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T04:12:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-f87ae7335213cf90d98eef1e",
+      "title": "救援人员在死亡的厄瓜多尔山崩后寻找幸存者",
+      "originalTitle": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "政府指出, 在埃斯梅拉达斯省, 至少有17人因暴雨造成山崩而丧生。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T03:50:18Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-7ae4a142137a561380d9a384",
+      "title": "爱是盲目的南非 激起关于支付彩礼的辩论",
+      "originalTitle": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "summary": "虽然有些人说这是传统的一部分,但另一些人则认为,支付lobola可以让妇女感到自己是主人。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T00:02:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-274d21c865fa8953e5ab2007",
+      "title": "布鲁斯·威利斯的妻子要求美国痴呆症登记",
+      "originalTitle": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis说,这将增加研究 导致她丈夫 能够说出他著名的电影系列。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T21:01:04Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-0fdfdd748c105bf039960e95",
+      "title": "哈利・波特的粉丝和评论家 在新的电视节目上发表他们的判决",
+      "originalTitle": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "经过多年的等待 哈利波特电视剧的前两集终于到了（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-25T17:42:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-26T17:06:07.041320Z",
+      "updatedAt": "2026-12-26T17:06:07.041320Z"
     }
   ],
   "history": [
@@ -313837,9 +314749,1024 @@
         "firstSeen": "2026-12-26T03:44:35.184709Z",
         "updatedAt": "2026-12-26T03:44:35.184709Z"
       }
+    },
+    {
+      "eventId": "rss-41a07f670976962d3c5243a5",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-41a07f670976962d3c5243a5",
+        "title": "芬兰指控俄罗斯在击落导弹嫌犯几天后再次侵犯领空",
+        "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "summary": "芬兰国防部长说,芬兰认真对待“涉嫌侵犯领土”事件,并已展开调查。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T16:48:08Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-458577b4eab5d0f276e06c8a",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-458577b4eab5d0f276e06c8a",
+        "title": "在Sheikh Hasina计划返回之前,",
+        "originalTitle": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "summary": "人民联盟积极分子在前人民党计划返回之前设置路障,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T16:14:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-5ba86e302597d28f44580d49",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-5ba86e302597d28f44580d49",
+        "title": "17个最大的汽车 交通 空间 和防御技术启动 从干扰启动战场",
+        "originalTitle": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是自动/运输和空间启动战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-26T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-fa9a80dae9c5fcbde55b15d7",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-fa9a80dae9c5fcbde55b15d7",
+        "title": "军队说,博科圣地在尼日尔边境附近杀害了56名乍得士兵。",
+        "originalTitle": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "summary": "这次袭击发生在乍得湖地区,当时圣战者暴力再次抬头,影响到几个西非国家。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T15:19:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-495c1108cfb790616dc57255",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-495c1108cfb790616dc57255",
+        "title": "英国警告说,移民大修将使国家与欧洲 \" 脱节 \" 。",
+        "originalTitle": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+        "summary": "由前外务秘书戴维·米利班德领导的国际援救委员会说,内政秘书的改革将把英国排除在政治主流之外。 由前外务秘书戴维·米利班德经营的人道主义慈善组织声称,政府移民政策的改变将使英国脱离欧洲政治主流。 由内政秘书沙巴纳领导的改革将让英国脱离欧洲主流。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T15:00:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-c03fc58929f7997f78129db1",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-c03fc58929f7997f78129db1",
+        "title": "18个顶级AG,食品,能源, 和清洁技术启动 从干扰启动战场",
+        "originalTitle": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是食品/科技和清洁能源类别中最好的新手。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-26T15:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-f9b623171fa8e37a164a6d71",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-f9b623171fa8e37a164a6d71",
+        "title": "基辅在圣诞节停火结束后不久遭到导弹袭击,",
+        "originalTitle": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "summary": "在俄罗斯和乌克兰对基辅的三次节日休战中,俄罗斯对基辅发动了三次休战,之后,在莫斯科无视延长圣诞节休战的呼吁,导致战火平息的48小时的圣诞节停火结束后不久,俄罗斯对基辅发动了三次休战,其中第一次造成1人死亡,至少12人受伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T14:39:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-46fd93d8e7105cd8c395a23d",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-46fd93d8e7105cd8c395a23d",
+        "title": "在巴西,至少有14名老人在养老院火灾中丧生",
+        "originalTitle": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "summary": "官员说,还有一些人从圣卡塔琳娜州南部的设施中获救。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T12:10:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-807f7fa46b8df364b9ad5caa",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-807f7fa46b8df364b9ad5caa",
+        "title": "尼日利亚总统「T-Pain」希望连选连任,",
+        "originalTitle": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "summary": "最近周二上午,Sgt Sunday在尼日利亚河州和巴耶尔萨州边境的一辆私家车上挂了标记。 该警官正寻求从安全检查站免费搭车到附近的市场,以收取他和他的同事使用的一些可充电的火炬。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-26T12:00:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-e39e7ca92adf2dbcff8fe2d6",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-e39e7ca92adf2dbcff8fe2d6",
+        "title": "迈阿密的古巴流亡者对马尔科·鲁比奥寄予厚望,",
+        "originalTitle": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+        "summary": "支持者希望国务卿能够帮助推翻古巴政府,但干预会给总统野心带来风险,在古巴流亡者长期聚集的迈阿密餐馆“凡尔赛外 ” ( Versailles ) , 在那里,古巴流亡者们长期聚集在一起谴责哈瓦那共产主义政府,这是一场不寻常的抗议活动。 示威者们不是在哈瓦那,而是在华盛顿提出不满,抗议特朗普政府。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T11:00:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-cc2d5732fbbe0d6a3af3e091",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-cc2d5732fbbe0d6a3af3e091",
+        "title": "中国希望,加强儿童保育将解决迫在眉睫的人口危机",
+        "originalTitle": "China hopes boosting childcare will address looming demographic crisis",
+        "summary": "在中国南部深圳市的雨天清晨,20名左右的幼儿欢喜地尖叫着,当一名穿白色大衣的医护人员看着他们时,他们环绕着一个游戏区,走向一个发人深省。 这个明亮而空旷的日托中心是由该市一家顶尖妇产科医院经营的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T10:00:18Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-d4cc3af3bb6147a17c076d3f",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-d4cc3af3bb6147a17c076d3f",
+        "title": "伟大的意大利葡萄酒抢劫:谁从高档葡萄酒店偷了3万瓶?",
+        "originalTitle": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "summary": "托斯卡尼省未解决的盗窃案价值500万欧元,皮埃蒙特省两次小规模的抢劫案表明,在马切西安提诺里葡萄酒庄园的洞穴地下地下室,葡萄酒对罪犯的吸引力与艺术一样高,在托斯卡尼省的一个小村庄巴吉诺的山坡上雕刻,在橡木桶排成一排,其内装物慢慢老化。这里的景色很清静,就像艺术画廊一样。但是,雷佐·科塔雷拉(Renzo Cotarella),奇奇奇。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T08:08:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-4d4023a51b58a7a9c9f25339",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-4d4023a51b58a7a9c9f25339",
+        "title": "西方对大赦国际的公众舆论,其定义是不信任,调查发现",
+        "originalTitle": "Western public opinion towards AI defined by distrust, survey finds",
+        "summary": "跨大西洋民意测验显示,在对技术的悲观态度下,西欧和美国人对人造情报极持怀疑态度,对建立这种情报的公司极不信任,并一致要求更严格的限制和较慢的发展,根据一项国际调查。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-26T08:08:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-d2cf81e061b086dbb135d9fd",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-d2cf81e061b086dbb135d9fd",
+        "title": "\" 我的房子被炸入红树林 \" :重建被梅丽莎飓风撕裂的生活",
+        "originalTitle": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+        "summary": "Sea The Change Foundation等组织正在帮助人们从最致命的风暴中恢复过来,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T08:00:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-ee52321c5865f01db37a8c2f",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-ee52321c5865f01db37a8c2f",
+        "title": "厄瓜多尔山崩至少造成17人死亡,",
+        "originalTitle": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+        "summary": "与厄尔尼诺有关的气候灾害在拉丁美洲造成了严重破坏。 至少17人死于厄尔尼诺暴雨引发的山崩,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T07:27:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-438534655dc356b2517822e7",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-438534655dc356b2517822e7",
+        "title": "\" 博科哈拉姆 \" 组织在圣战暴力激增期间杀害了56名乍得士兵",
+        "originalTitle": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "summary": "军队说,在乍得湖地区冲突中,它杀死了200多名圣战团体战士。 尼日利亚军队说,在冲突发生后的第二天,即星期五末,博科圣地民兵袭击乍得湖地区一支乍得军事巡逻队,造成56名士兵死亡,145人受伤。 乍得河流域是尼日利亚之间一片广阔的沼泽地带。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T07:15:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-59b51fad02ca6d227a74cd8a",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-59b51fad02ca6d227a74cd8a",
+        "title": "半岛电视台网络被禁止在巴基斯坦运作",
+        "originalTitle": "Al Jazeera network banned from operating in Pakistan",
+        "summary": "广播员说,这次行动部分是因为报道了一次好战的袭击,破坏了新闻自由。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T07:05:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-43d93bc783d6e7b0d787448a",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-43d93bc783d6e7b0d787448a",
+        "title": "巴西至少有14人死于养老院火灾",
+        "originalTitle": "At least 14 die in retirement home fire in Brazil",
+        "summary": "一位当地政府官员说, 圣卡塔琳娜军方消防队在7点24分当地时间(2224格林尼治平时)回应Belo市的圣诞节火灾,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T05:27:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-cfb81bea2bb9a5d50327a0d4",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-cfb81bea2bb9a5d50327a0d4",
+        "title": "日本国防大臣承认 士兵死亡是失败的",
+        "originalTitle": "Japan's defence minister admits failures over soldier's death",
+        "summary": "一名年轻士兵据称在一次训练中被殴打致死的案件震惊了日本。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-26T05:10:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-fa66d17af348224ba19585e6",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-fa66d17af348224ba19585e6",
+        "title": "作为昆士兰气旋的支架,",
+        "originalTitle": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+        "summary": "预测来自60多年来悉尼最寒冷的圣诞节记录,新南威尔士州SES参加1 700次紧急呼救。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客数以百万计的澳大利亚人本周末正在迎来更恶劣的天气。 气象学家警告说,远在昆士兰州的热带低谷可能成为夏季的第一个旋风。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T04:12:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-f87ae7335213cf90d98eef1e",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-f87ae7335213cf90d98eef1e",
+        "title": "救援人员在死亡的厄瓜多尔山崩后寻找幸存者",
+        "originalTitle": "Rescuers search for survivors after deadly Ecuador landslides",
+        "summary": "政府指出, 在埃斯梅拉达斯省, 至少有17人因暴雨造成山崩而丧生。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T03:50:18Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-7ae4a142137a561380d9a384",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-7ae4a142137a561380d9a384",
+        "title": "爱是盲目的南非 激起关于支付彩礼的辩论",
+        "originalTitle": "Love Is Blind South Africa fuels debate over paying bride prices",
+        "summary": "虽然有些人说这是传统的一部分,但另一些人则认为,支付lobola可以让妇女感到自己是主人。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T00:02:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-274d21c865fa8953e5ab2007",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-274d21c865fa8953e5ab2007",
+        "title": "布鲁斯·威利斯的妻子要求美国痴呆症登记",
+        "originalTitle": "Bruce Willis' wife calls for US dementia registry",
+        "summary": "Emma Heming Willis说,这将增加研究 导致她丈夫 能够说出他著名的电影系列。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T21:01:04Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
+    },
+    {
+      "eventId": "rss-0fdfdd748c105bf039960e95",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "data": {
+        "id": "rss-0fdfdd748c105bf039960e95",
+        "title": "哈利・波特的粉丝和评论家 在新的电视节目上发表他们的判决",
+        "originalTitle": "Harry Potter fans and critics give their verdicts on new TV show",
+        "summary": "经过多年的等待 哈利波特电视剧的前两集终于到了（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-25T17:42:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-26T17:06:07.041320Z",
+        "updatedAt": "2026-12-26T17:06:07.041320Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-26T17:06:07.041320Z",
+      "at": "2026-12-26T17:06:07.041320Z",
+      "kind": "GitHub Actions 采集",
+      "count": 24,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-26T03:44:35.184709Z",
       "at": "2026-12-26T03:44:35.184709Z",
@@ -314532,13 +316459,6 @@
       "kind": "GitHub Actions 采集",
       "count": 16,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-31T00:27:47.554065Z",
-      "at": "2026-10-31T00:27:47.554065Z",
-      "kind": "GitHub Actions 采集",
-      "count": 39,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 8}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 17}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
