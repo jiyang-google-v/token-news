@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T03:18:18.498310Z",
+  "updatedAt": "2026-12-27T17:37:30.035834Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -150436,6 +150436,804 @@
       "tokens": [],
       "firstSeen": "2026-12-27T03:18:18.498310Z",
       "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-453f653d636630a75f00bd8a",
+      "title": "Vodafone说网络攻击影响“关于某些客户的有限信息”。",
+      "originalTitle": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "手机载体Vodafone(Vodafone)宣布, 12月22日的网络攻击破坏了“关于某些客户的有限信息”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T17:18:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-feac6f0f4d6c1a5298abe3f4",
+      "title": "亚太2026年结束于高网络警报",
+      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "亚洲在2026年底的网络高度警戒中, 被怀疑是AI协助的袭击袭击了中国的支付部门,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-9d7e42ebb09694f9120738d0",
+      "title": "法国饶舌歌手喀麦隆表演前, 至少有21人在体育场被压死",
+      "originalTitle": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+      "summary": "数以千计的人试图穿过Tiakola音乐会场的小入口, 21人被杀,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T16:48:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-536f4fa411ffa1fdb4035574",
+      "title": "民众聚集在真主党指挥官的葬礼游行中,",
+      "originalTitle": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "summary": "葬礼是在以色列军方在贝鲁特南部空袭中暗杀真主党最高军事指挥官之后举行的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T16:40:24Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-d57ee52324591aeddc376221",
+      "title": "170年后巴黎BHV百货商店关闭",
+      "originalTitle": "Historic Paris BHV department store closes after 170 years",
+      "summary": "著名的商店于1856年开业,在多年的困难和最近的收购投标失败之后关闭。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T16:09:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-f47567dab1f9744c4ebe58a0",
+      "title": "记录喜马拉雅山雪和雨 带来雪崩和山崩的威胁",
+      "originalTitle": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "在过去48小时内,该区域至少有12人死亡,专家将厄尔尼诺与降水量增加联系起来。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T16:00:48Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-b6ab64d56fba4e555fc2c1a5",
+      "title": "21个最大的消费者, 科技, 以及社会影响启动 从破坏启动战地",
+      "originalTitle": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是消费者、科技和社会影响力的完整清单,还有200名选手,还有一份使他们变得特别的注释。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-393d1392e4441ab81960db1b",
+      "title": "20多人在Tiakola音乐会前在喀麦隆体育场被压倒身亡",
+      "originalTitle": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "目击者说,人们开始推向场地入口,导致一些人跌倒和被践踏。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T15:37:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-444f620e3d24146de7668ed5",
+      "title": "英国政府表示, “没有根据”建议北爱尔兰多数人希望退出工会。",
+      "originalTitle": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "summary": "爱尔兰即将到来的Taoiseach,Simon Harris说,爱尔兰正在走向统一,`不计划是不负责任的 ' 。 联合王国政府说,在爱尔兰即将到来的Taoiseach说他将加紧计划统一之后,北爱尔兰没有“根据”表示有多数人希望离开联合王国。 临时领导人,即副领袖西蒙·哈里斯(Simon Harris),他就是英国的副手。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T15:25:24Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-5a351ea61ba7b8cdacf051e6",
+      "title": "38个顶级生物技术、药剂、健康和健康 刚从混乱的起跑战场开始",
+      "originalTitle": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是生物技术和健康战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-b1fb97f3e2b63d4e13f66b7a",
+      "title": "今年的澳大利亚经济充满了乌云。 2027年太阳最终会破灭吗?",
+      "originalTitle": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "summary": "是否在卡片上出现衰退 — — 以及接下来的房价呢? 让我们来解开未来一年的大经济问题吧 — — 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客 — — 一年来对经济感到焦虑,而另一年则开始。 2026年是艰难的,2027年的前景是不确定和可能同样艰难的。 继续阅读:（机器翻译；尚未完成正文核查。）",
+      "category": "商业 / 宏观",
+      "publishedAt": "2026-12-27T14:00:56Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-003845e95fe127b960c13069",
+      "title": "总统说,玻利维亚的厄尔尼诺热浪导致13人死亡",
+      "originalTitle": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "罗德里戈·巴斯总统说,由于气温达到40摄氏度,他对死亡感到“深深的悲痛”。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-27T13:34:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-3a769b41a85dc35c56619fe9",
+      "title": "伯纳姆发誓要加快把被冻结的俄罗斯资产交给基辅",
+      "originalTitle": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "summary": "总理说,发放223英镑的主权基金“可能正在改变乌克兰的战争努力 ” 。 Andy Burnham说,他将更加努力地与欧洲领导人一起寻找办法,让乌克兰获得数十亿英镑的冻结俄罗斯资产,并说这些资金可以帮助在明年圣诞节前结束战争。 总理的诺言是,在基辅48小时的克赖斯马之后,俄罗斯在基辅恢复了对基辅的打击。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T12:44:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-4a0095544ef7f4063eea4521",
+      "title": "在利雅得被拦截的胡塞导弹碎片杀死的两名妇女 官员说",
+      "originalTitle": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "10月以来,由于与伊朗支持的反叛团体交战,死亡人数在沙特首都首例。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T12:01:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-bb28e622952efd44ad8f5ea0",
+      "title": "美国大使说,古巴的政权是“令人发指的”,因为军事活动引起人们的注意。",
+      "originalTitle": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "联合国大使麦克·瓦尔茨的言论,随着美国正在考虑对其加勒比邻国采取军事行动的猜测增加。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T08:33:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-1a2405c304544cb4c6ea8d77",
+      "title": "警察对特拉维夫示威者使用眩晕手榴弹和水炮",
+      "originalTitle": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "summary": "以色列前总理本雅明·内塔尼亚胡说,集会将持续到Gadi Eisenkot的新政府被推翻为止。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T07:58:57Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-2399d0c318ba03b80c5b70db",
+      "title": "猪放屁箱在对笼子里的动物大喊大叫后在欧盟逐步停用",
+      "originalTitle": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "summary": "明年将提出 \" 向笔制度过渡 \" 的立法草案,同时提出禁止母猪笼子和杀死雄性小鸡的建议。 根据即将出台的欧盟法律,为了回应公众对笼子动物的不满,将逐步取消将母猪关在严重危害其健康和福利的箱子里的做法。 负责动物福利的欧洲专员奥利维尔·瓦将负责动物福利。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T07:00:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-8070f852a8449d41cd13d29e",
+      "title": "英国空中交通管制主管:\"99.9%的时间没有出错\"",
+      "originalTitle": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+      "summary": "马丁·罗尔夫(Martin Rolfe)排除了在九月的飞行混乱新年审查之前辞职的可能性。 英国主要空中交通管制部门的上司已经排除了在独立审查其最新的系统故障之前辞职的可能性。 马丁·罗尔夫(Martin Rolfe)是英国国家空中交通服务公司(Nats)的首席执行官,在英国自称为“最讨厌的人 ” 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T07:00:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-f038cab3a00bbf608e0e9f1f",
+      "title": "游泳至多88美元:维多利亚州议会最近考虑关闭或缩减公共游泳池,费用高于预算",
+      "originalTitle": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "summary": "澳洲皇家拯救生命组织(Royal Life Saving Australia)表示, 面对永久关闭的威胁,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T05:12:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-6df4c9ea2c04903b7bf0bdb3",
+      "title": "政党人士-尼日利亚人不顾经济困境,",
+      "originalTitle": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary": "尼日利亚人如何享受长达一个月的政党季节而不花钱买不起?（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T00:03:03Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-8201378f02f68fa476fad284",
+      "title": "韩国食物正处在一个全球性的时刻,",
+      "originalTitle": "Korean food is having a global moment - but is struggling at home",
+      "summary": "古老定义的韩国食物的独特烹饪传统越来越难生存。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T23:05:52Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T17:37:30.035834Z",
+      "updatedAt": "2026-12-27T17:37:30.035834Z"
     }
   ],
   "history": [
@@ -316717,9 +317515,898 @@
         "firstSeen": "2026-12-27T03:18:18.498310Z",
         "updatedAt": "2026-12-27T03:18:18.498310Z"
       }
+    },
+    {
+      "eventId": "rss-453f653d636630a75f00bd8a",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-453f653d636630a75f00bd8a",
+        "title": "Vodafone说网络攻击影响“关于某些客户的有限信息”。",
+        "originalTitle": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "summary": "手机载体Vodafone(Vodafone)宣布, 12月22日的网络攻击破坏了“关于某些客户的有限信息”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T17:18:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-feac6f0f4d6c1a5298abe3f4",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-feac6f0f4d6c1a5298abe3f4",
+        "title": "亚太2026年结束于高网络警报",
+        "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "亚洲在2026年底的网络高度警戒中, 被怀疑是AI协助的袭击袭击了中国的支付部门,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T17:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-9d7e42ebb09694f9120738d0",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-9d7e42ebb09694f9120738d0",
+        "title": "法国饶舌歌手喀麦隆表演前, 至少有21人在体育场被压死",
+        "originalTitle": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+        "summary": "数以千计的人试图穿过Tiakola音乐会场的小入口, 21人被杀,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T16:48:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-536f4fa411ffa1fdb4035574",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-536f4fa411ffa1fdb4035574",
+        "title": "民众聚集在真主党指挥官的葬礼游行中,",
+        "originalTitle": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+        "summary": "葬礼是在以色列军方在贝鲁特南部空袭中暗杀真主党最高军事指挥官之后举行的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T16:40:24Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-d57ee52324591aeddc376221",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-d57ee52324591aeddc376221",
+        "title": "170年后巴黎BHV百货商店关闭",
+        "originalTitle": "Historic Paris BHV department store closes after 170 years",
+        "summary": "著名的商店于1856年开业,在多年的困难和最近的收购投标失败之后关闭。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T16:09:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-f47567dab1f9744c4ebe58a0",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-f47567dab1f9744c4ebe58a0",
+        "title": "记录喜马拉雅山雪和雨 带来雪崩和山崩的威胁",
+        "originalTitle": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "summary": "在过去48小时内,该区域至少有12人死亡,专家将厄尔尼诺与降水量增加联系起来。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T16:00:48Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-b6ab64d56fba4e555fc2c1a5",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-b6ab64d56fba4e555fc2c1a5",
+        "title": "21个最大的消费者, 科技, 以及社会影响启动 从破坏启动战地",
+        "originalTitle": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是消费者、科技和社会影响力的完整清单,还有200名选手,还有一份使他们变得特别的注释。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-27T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-393d1392e4441ab81960db1b",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-393d1392e4441ab81960db1b",
+        "title": "20多人在Tiakola音乐会前在喀麦隆体育场被压倒身亡",
+        "originalTitle": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "summary": "目击者说,人们开始推向场地入口,导致一些人跌倒和被践踏。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T15:37:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-444f620e3d24146de7668ed5",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-444f620e3d24146de7668ed5",
+        "title": "英国政府表示, “没有根据”建议北爱尔兰多数人希望退出工会。",
+        "originalTitle": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+        "summary": "爱尔兰即将到来的Taoiseach,Simon Harris说,爱尔兰正在走向统一,`不计划是不负责任的 ' 。 联合王国政府说,在爱尔兰即将到来的Taoiseach说他将加紧计划统一之后,北爱尔兰没有“根据”表示有多数人希望离开联合王国。 临时领导人,即副领袖西蒙·哈里斯(Simon Harris),他就是英国的副手。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T15:25:24Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-5a351ea61ba7b8cdacf051e6",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-5a351ea61ba7b8cdacf051e6",
+        "title": "38个顶级生物技术、药剂、健康和健康 刚从混乱的起跑战场开始",
+        "originalTitle": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是生物技术和健康战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-27T15:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-b1fb97f3e2b63d4e13f66b7a",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-b1fb97f3e2b63d4e13f66b7a",
+        "title": "今年的澳大利亚经济充满了乌云。 2027年太阳最终会破灭吗?",
+        "originalTitle": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+        "summary": "是否在卡片上出现衰退 — — 以及接下来的房价呢? 让我们来解开未来一年的大经济问题吧 — — 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客 — — 一年来对经济感到焦虑,而另一年则开始。 2026年是艰难的,2027年的前景是不确定和可能同样艰难的。 继续阅读:（机器翻译；尚未完成正文核查。）",
+        "category": "商业 / 宏观",
+        "publishedAt": "2026-12-27T14:00:56Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-003845e95fe127b960c13069",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-003845e95fe127b960c13069",
+        "title": "总统说,玻利维亚的厄尔尼诺热浪导致13人死亡",
+        "originalTitle": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "summary": "罗德里戈·巴斯总统说,由于气温达到40摄氏度,他对死亡感到“深深的悲痛”。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-27T13:34:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-3a769b41a85dc35c56619fe9",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-3a769b41a85dc35c56619fe9",
+        "title": "伯纳姆发誓要加快把被冻结的俄罗斯资产交给基辅",
+        "originalTitle": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "summary": "总理说,发放223英镑的主权基金“可能正在改变乌克兰的战争努力 ” 。 Andy Burnham说,他将更加努力地与欧洲领导人一起寻找办法,让乌克兰获得数十亿英镑的冻结俄罗斯资产,并说这些资金可以帮助在明年圣诞节前结束战争。 总理的诺言是,在基辅48小时的克赖斯马之后,俄罗斯在基辅恢复了对基辅的打击。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T12:44:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-4a0095544ef7f4063eea4521",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-4a0095544ef7f4063eea4521",
+        "title": "在利雅得被拦截的胡塞导弹碎片杀死的两名妇女 官员说",
+        "originalTitle": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "summary": "10月以来,由于与伊朗支持的反叛团体交战,死亡人数在沙特首都首例。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T12:01:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-bb28e622952efd44ad8f5ea0",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-bb28e622952efd44ad8f5ea0",
+        "title": "美国大使说,古巴的政权是“令人发指的”,因为军事活动引起人们的注意。",
+        "originalTitle": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "summary": "联合国大使麦克·瓦尔茨的言论,随着美国正在考虑对其加勒比邻国采取军事行动的猜测增加。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T08:33:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-1a2405c304544cb4c6ea8d77",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-1a2405c304544cb4c6ea8d77",
+        "title": "警察对特拉维夫示威者使用眩晕手榴弹和水炮",
+        "originalTitle": "Police use stun grenades and water cannon on Tel Aviv protesters",
+        "summary": "以色列前总理本雅明·内塔尼亚胡说,集会将持续到Gadi Eisenkot的新政府被推翻为止。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T07:58:57Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-2399d0c318ba03b80c5b70db",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-2399d0c318ba03b80c5b70db",
+        "title": "猪放屁箱在对笼子里的动物大喊大叫后在欧盟逐步停用",
+        "originalTitle": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+        "summary": "明年将提出 \" 向笔制度过渡 \" 的立法草案,同时提出禁止母猪笼子和杀死雄性小鸡的建议。 根据即将出台的欧盟法律,为了回应公众对笼子动物的不满,将逐步取消将母猪关在严重危害其健康和福利的箱子里的做法。 负责动物福利的欧洲专员奥利维尔·瓦将负责动物福利。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T07:00:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-8070f852a8449d41cd13d29e",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-8070f852a8449d41cd13d29e",
+        "title": "英国空中交通管制主管:\"99.9%的时间没有出错\"",
+        "originalTitle": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+        "summary": "马丁·罗尔夫(Martin Rolfe)排除了在九月的飞行混乱新年审查之前辞职的可能性。 英国主要空中交通管制部门的上司已经排除了在独立审查其最新的系统故障之前辞职的可能性。 马丁·罗尔夫(Martin Rolfe)是英国国家空中交通服务公司(Nats)的首席执行官,在英国自称为“最讨厌的人 ” 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T07:00:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-f038cab3a00bbf608e0e9f1f",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-f038cab3a00bbf608e0e9f1f",
+        "title": "游泳至多88美元:维多利亚州议会最近考虑关闭或缩减公共游泳池,费用高于预算",
+        "originalTitle": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+        "summary": "澳洲皇家拯救生命组织(Royal Life Saving Australia)表示, 面对永久关闭的威胁,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T05:12:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-6df4c9ea2c04903b7bf0bdb3",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-6df4c9ea2c04903b7bf0bdb3",
+        "title": "政党人士-尼日利亚人不顾经济困境,",
+        "originalTitle": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "summary": "尼日利亚人如何享受长达一个月的政党季节而不花钱买不起?（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T00:03:03Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
+    },
+    {
+      "eventId": "rss-8201378f02f68fa476fad284",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "data": {
+        "id": "rss-8201378f02f68fa476fad284",
+        "title": "韩国食物正处在一个全球性的时刻,",
+        "originalTitle": "Korean food is having a global moment - but is struggling at home",
+        "summary": "古老定义的韩国食物的独特烹饪传统越来越难生存。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T23:05:52Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T17:37:30.035834Z",
+        "updatedAt": "2026-12-27T17:37:30.035834Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-27T17:37:30.035834Z",
+      "at": "2026-12-27T17:37:30.035834Z",
+      "kind": "GitHub Actions 采集",
+      "count": 21,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 10}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-27T03:18:18.498310Z",
       "at": "2026-12-27T03:18:18.498310Z",
@@ -317412,13 +319099,6 @@
       "kind": "GitHub Actions 采集",
       "count": 14,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-01T00:25:45.938755Z",
-      "at": "2026-11-01T00:25:45.938755Z",
-      "kind": "GitHub Actions 采集",
-      "count": 25,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
