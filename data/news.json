@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T17:06:07.041320Z",
+  "updatedAt": "2026-12-27T03:18:18.498310Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -149980,6 +149980,462 @@
       "tokens": [],
       "firstSeen": "2026-12-26T17:06:07.041320Z",
       "updatedAt": "2026-12-26T17:06:07.041320Z"
+    },
+    {
+      "id": "rss-33f1da88f9ea04de62bc52f3",
+      "title": "电路公司披露了18000名网上顾客的信用卡细节 可能已经暴露在网络漏洞中",
+      "originalTitle": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+      "summary": "Appliance 巨人说,9月1日圣诞日发现的“恶意脚本”已经嵌入其网站上。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客信用卡,大约18 000名大型电路电器客户的详情可能因为恶意代码而受损。 该公司说,这几个月来一直影响其零售网站。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T01:57:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-aa4c2e1fe144b7beeb83d568",
+      "title": "第一季的气旋将前往昆士兰 成为维多利亚州和南澳大利亚州 应对灾难性的野火危险的支架",
+      "originalTitle": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary": "澳洲东南部的狂风和潮湿天气随着火灾风险在南澳大利亚东部和维多利亚西部的出现而缓解。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客昆士兰州正在迎来他们本季的第一次飓风,因为全国另一端的家庭正在准备下星期的灾难性火灾危险预报。 来自美特局的克里斯蒂·约翰逊(Christie Johnson)正在为他们的飓风而欢呼。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T01:28:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-e986c20bd5d1efc5df580050",
+      "title": "支持Netanyahu的抗议者与以色列警察发生冲突,",
+      "originalTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "暴动警察使用眩晕手榴弹,数百名示威者冲破特拉维夫主要公路上的路障。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T00:40:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-c6caf96f59b1a3418f4ad4ec",
+      "title": "以色列说,真主党的最高军事指挥官是空袭的目标。",
+      "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "这是本月早些时候Gadi Eisenkot担任总理以来以色列对真主党发动的最重大攻击。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T00:38:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-0893733163d2873a7605a924",
+      "title": "观看:朝鲜食物正在全国消失——英国广播公司制作一些材料,以了解为什么",
+      "originalTitle": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "英国广播公司的Jake Kwon制作韩国菜,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T23:06:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-71a67b355a98c127cda945c7",
+      "title": "贝鲁特在圣诞节暂停后, 停止所有航班作为抗议活动封锁道路。",
+      "originalTitle": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "多年来真主党与政府之间最激烈的争吵中,旅行者被迫徒步拖走行李。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T23:03:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-0f9f14b037ed8a615b887e90",
+      "title": "朝鲜的隐秘入侵据说是由AI和社会工程所推动的",
+      "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "朝鲜黑客据说在秘密交换机上 牺牲了至少五名工人的电脑。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-26T21:30:32Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-131fe978206c956e6acd42d6",
+      "title": "这对影响者来说是个艰难的时刻",
+      "originalTitle": "It’s a tough time for influencers",
+      "summary": "多数影响力人物的金融前景急剧下滑。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T20:56:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-a0c3d31fea72fdaaeff8912f",
+      "title": "尼日利亚有21人在等待食物和圣诞礼物时被挤压致死",
+      "originalTitle": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "这一事件发生在尼日利亚南部至少19人在类似事件中死亡的一天之后。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T20:45:16Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-173c2179f3844891ccfb1b33",
+      "title": "观察:印度尼西亚的闭路电视上捕捉到滑坡",
+      "originalTitle": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "曼德赫地区滑坡造成停电,道路和车辆受损。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T20:33:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-ca00577a794f4e3398455d56",
+      "title": "土耳其将哈马斯首领置于以色列暗杀恐惧保护之下,",
+      "originalTitle": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "官方声称土耳其告诉Khalil al-Hayya,他们追踪了表明以色列企图杀害那里的哈马斯领导人的秘密消息。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-26T19:03:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
+    },
+    {
+      "id": "rss-4323d7f063e522b22042066d",
+      "title": "研究发现人工智能聊天机 放弃安全的医疗建议 当用户推退",
+      "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "虽然AI聊天机器人在第一次被问到时可以提供扎实的医疗建议,但根据一项新的研究,面对用户的抵制,他们往往会放弃这种建议。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-26T18:25:12Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-27T03:18:18.498310Z",
+      "updatedAt": "2026-12-27T03:18:18.498310Z"
     }
   ],
   "history": [
@@ -315757,9 +316213,520 @@
         "firstSeen": "2026-12-26T17:06:07.041320Z",
         "updatedAt": "2026-12-26T17:06:07.041320Z"
       }
+    },
+    {
+      "eventId": "rss-33f1da88f9ea04de62bc52f3",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-33f1da88f9ea04de62bc52f3",
+        "title": "电路公司披露了18000名网上顾客的信用卡细节 可能已经暴露在网络漏洞中",
+        "originalTitle": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+        "summary": "Appliance 巨人说,9月1日圣诞日发现的“恶意脚本”已经嵌入其网站上。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客信用卡,大约18 000名大型电路电器客户的详情可能因为恶意代码而受损。 该公司说,这几个月来一直影响其零售网站。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T01:57:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-aa4c2e1fe144b7beeb83d568",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-aa4c2e1fe144b7beeb83d568",
+        "title": "第一季的气旋将前往昆士兰 成为维多利亚州和南澳大利亚州 应对灾难性的野火危险的支架",
+        "originalTitle": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+        "summary": "澳洲东南部的狂风和潮湿天气随着火灾风险在南澳大利亚东部和维多利亚西部的出现而缓解。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客昆士兰州正在迎来他们本季的第一次飓风,因为全国另一端的家庭正在准备下星期的灾难性火灾危险预报。 来自美特局的克里斯蒂·约翰逊(Christie Johnson)正在为他们的飓风而欢呼。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T01:28:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-e986c20bd5d1efc5df580050",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-e986c20bd5d1efc5df580050",
+        "title": "支持Netanyahu的抗议者与以色列警察发生冲突,",
+        "originalTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "暴动警察使用眩晕手榴弹,数百名示威者冲破特拉维夫主要公路上的路障。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T00:40:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-c6caf96f59b1a3418f4ad4ec",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-c6caf96f59b1a3418f4ad4ec",
+        "title": "以色列说,真主党的最高军事指挥官是空袭的目标。",
+        "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "summary": "这是本月早些时候Gadi Eisenkot担任总理以来以色列对真主党发动的最重大攻击。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T00:38:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-0893733163d2873a7605a924",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-0893733163d2873a7605a924",
+        "title": "观看:朝鲜食物正在全国消失——英国广播公司制作一些材料,以了解为什么",
+        "originalTitle": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+        "summary": "英国广播公司的Jake Kwon制作韩国菜,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T23:06:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-71a67b355a98c127cda945c7",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-71a67b355a98c127cda945c7",
+        "title": "贝鲁特在圣诞节暂停后, 停止所有航班作为抗议活动封锁道路。",
+        "originalTitle": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "summary": "多年来真主党与政府之间最激烈的争吵中,旅行者被迫徒步拖走行李。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T23:03:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-0f9f14b037ed8a615b887e90",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-0f9f14b037ed8a615b887e90",
+        "title": "朝鲜的隐秘入侵据说是由AI和社会工程所推动的",
+        "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "朝鲜黑客据说在秘密交换机上 牺牲了至少五名工人的电脑。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-26T21:30:32Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-131fe978206c956e6acd42d6",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-131fe978206c956e6acd42d6",
+        "title": "这对影响者来说是个艰难的时刻",
+        "originalTitle": "It’s a tough time for influencers",
+        "summary": "多数影响力人物的金融前景急剧下滑。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T20:56:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-a0c3d31fea72fdaaeff8912f",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-a0c3d31fea72fdaaeff8912f",
+        "title": "尼日利亚有21人在等待食物和圣诞礼物时被挤压致死",
+        "originalTitle": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "summary": "这一事件发生在尼日利亚南部至少19人在类似事件中死亡的一天之后。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T20:45:16Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-173c2179f3844891ccfb1b33",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-173c2179f3844891ccfb1b33",
+        "title": "观察:印度尼西亚的闭路电视上捕捉到滑坡",
+        "originalTitle": "Watch: Landslide captured on CCTV in Indonesia",
+        "summary": "曼德赫地区滑坡造成停电,道路和车辆受损。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T20:33:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-ca00577a794f4e3398455d56",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-ca00577a794f4e3398455d56",
+        "title": "土耳其将哈马斯首领置于以色列暗杀恐惧保护之下,",
+        "originalTitle": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "summary": "官方声称土耳其告诉Khalil al-Hayya,他们追踪了表明以色列企图杀害那里的哈马斯领导人的秘密消息。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-26T19:03:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
+    },
+    {
+      "eventId": "rss-4323d7f063e522b22042066d",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "data": {
+        "id": "rss-4323d7f063e522b22042066d",
+        "title": "研究发现人工智能聊天机 放弃安全的医疗建议 当用户推退",
+        "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "虽然AI聊天机器人在第一次被问到时可以提供扎实的医疗建议,但根据一项新的研究,面对用户的抵制,他们往往会放弃这种建议。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-26T18:25:12Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-27T03:18:18.498310Z",
+        "updatedAt": "2026-12-27T03:18:18.498310Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-27T03:18:18.498310Z",
+      "at": "2026-12-27T03:18:18.498310Z",
+      "kind": "GitHub Actions 采集",
+      "count": 12,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 2}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-26T17:06:07.041320Z",
       "at": "2026-12-26T17:06:07.041320Z",
@@ -316452,13 +317419,6 @@
       "kind": "GitHub Actions 采集",
       "count": 25,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 14}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 5}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-10-31T12:26:01.138414Z",
-      "at": "2026-10-31T12:26:01.138414Z",
-      "kind": "GitHub Actions 采集",
-      "count": 16,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 7}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
