@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T03:49:36.810069Z",
+  "updatedAt": "2026-12-28T21:49:31.297443Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -151880,6 +151880,1070 @@
       "tokens": [],
       "firstSeen": "2026-12-28T03:49:36.810069Z",
       "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-018aafb49a16e42e3851c205",
+      "title": "猜字游戏能让AI控制吗?",
+      "originalTitle": "Can a word-guessing game keep AI under control?",
+      "summary": "困惑提供了准确衡量前沿人工智能模型能力的方法,但它并不像听起来那么简单。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T21:27:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-50bfb3efa26d49f89b30bf99",
+      "title": "超速现在在新加坡面临刑事指控",
+      "originalTitle": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "新加坡指控与Nvidia丑闻有关的公司Megaspeth涉嫌非法转移约1.62亿美元含有Nvidia芯片的服务器。 此案与美国出口调查无关,该公司将于2月底返回法院。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T21:24:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-719a724605ad0271d3c9cb72",
+      "title": "在新南威尔士州雪山的冰柜里发现尸体后被控犯有谋杀罪的人",
+      "originalTitle": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "summary": "警方强行进入Cooma家,星期天发现一具92岁男子的尸体。 周日约6点30分,新南威尔士男子被传唤到Cooma的一家住宅,因为据称一名92岁男子的尸体在州南部的冰柜中被发现,因此被指控犯有家庭暴力谋杀罪。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T21:19:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-c513b68a37b1bae2a8aa25c9",
+      "title": "美国“可以全力以赴”, Trump说,世界领导人谴责对古巴的打击。",
+      "originalTitle": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "summary": "总统拒绝排除进一步的行动,暗示可能推动推翻岛上政府袭击古巴 — — 即时最新消息 — — 美国为什么袭击古巴? 唐纳德·特朗普在星期一对古巴的空袭后警告美国“可能一触即发 ” , 表明尽管全球对美国总统最近单方面的军政府提出了愤怒的批评,但有可能推动推翻岛上的共产党政府。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T21:19:24Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-54e26f838491972df5411dfa",
+      "title": "当 OpenAI 发运您的路线图时: 2027年为 AI 创建者提供5个课程",
+      "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "随着OpenAI和人类向新市场扩张,一位风险资本家和两位技术执行官为AI创业创始人分享了五条教训,希望保持竞争力并在2027年取得成功。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T20:33:01Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-4b3bf4347b8fd6feb65ee8e4",
+      "title": "为什么美国袭击古巴?",
+      "originalTitle": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "特朗普说,美国袭击了哈瓦那的一个海军设施 此前数日的猜测是 军事行动将会启动。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T20:28:25Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-18dd5dc835cb6a18ca766167",
+      "title": "美国袭击哈瓦那后,",
+      "originalTitle": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary": "格林斯领导人大卫·休奎奇谴责“犯罪”攻击,认为这是对悉尼、墨尔本、布里斯班和珀斯美国发动袭击的抗议 — — 即时最新消息 — — 美国为什么袭击古巴? 美国总统唐纳德·特朗普在哈瓦那庆祝“精准打击”以“消灭”之后,在几个澳大利亚城市计划用突发新闻电子邮件、免费应用程序或每日新闻播客支持古巴。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T20:02:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-2201e25c8141e1ffaa935f0e",
+      "title": "特朗普声称古巴在为空袭辩护时对美国构成 \" 直接威胁 \" 。",
+      "originalTitle": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "summary": "美国总统在对哈瓦那海军船厂发动军事袭击后说,`所有选择'都摆在桌面上,为什么美国袭击古巴,接下来会发生什么? 美国袭击古巴 — — 现场最新消息是唐纳德·特朗普(Donald Trump)为对古巴的打击辩护,他宣称美国“所有选择”都摆在桌面上。 在他在佛罗里达州Mar-a-Lago度假胜地举行的记者招待会上,他声称“所有选择”对美国构成了“直接威胁 ” 。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T19:50:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-7356eb991e7d2832bf8cb175",
+      "title": "温柔地说话,带着一个聪明的戒指?",
+      "originalTitle": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "summary": "芯片装置以不同的形式出现, 比如环、键盘和耳膜。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T19:41:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-503b1f46462147eb7074e9cc",
+      "title": "特朗普声称古巴无人机对美国构成威胁。",
+      "originalTitle": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "summary": "没有什么迹象表明哈瓦那对美国构成迫在眉睫的危险,是先发制人地攻击美国古巴背后的论据 — — 现场最新消息 — — 美国为什么攻击古巴,接下来会发生什么? 唐纳德·特朗普为夜间轰炸古巴海军船厂辩护,他把哈瓦那的 \" 攻击性无人机和导弹计划 \" 说成是可能制造出海和可能发生的海战。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T19:30:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-abf52307807800cb40290f9c",
+      "title": "兴格如何求爱?",
+      "originalTitle": "How Hinge is courting an AI-wary Gen Z",
+      "summary": "Hinge仍在成长中, 而CEO Jaggie Jantos则说,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T19:08:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-4c954ec05b44a6aeb1d85a3c",
+      "title": "迈阿密的美籍古巴人欢呼特朗普 庆祝美国对该岛的打击",
+      "originalTitle": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "summary": "迈阿密的数百名古巴裔美国人用特朗普的旗帜和高呼庆祝美国的袭击,为什么美国袭击古巴,接下来会发生什么? 美国袭击古巴 — — 美国在迈阿密被称为“小哈瓦那”的邻里现场更新了古巴裔美国人的最新情况,周一在街上充斥着庆祝美国对加勒比国家的打击,许多人表示相信美国的军事行动。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T18:20:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-ca26b53b2c63ff162b51eac8",
+      "title": "巴西在谴责特朗普袭击古巴方面领先拉丁美洲",
+      "originalTitle": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "summary": "卢拉的总秘书处部长称美国发动的打击是`帝国主义侵略全大陆的美国攻击古巴 ' 。 美国为什么攻击古巴? 拉丁美洲的左翼政府和政客谴责了唐纳德·特朗普对古巴的进攻,而巴西是该地区最大的民主国家,谴责了它所谓的 \" 公然违反国际法 \" 。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T18:00:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-23bb837f7014d26903114e19",
+      "title": "两人在墨尔本海滩的喷气式斯基事件 导致男子和少女死亡后被捕",
+      "originalTitle": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "summary": "Jess Wilson总理说, 死亡是“破坏性”的, 并承诺将研究对使用喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T16:16:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-0ec5388c1ee11f971f6bf2d2",
+      "title": "16个最大的电子商务、零售、营销、广告、娱乐和媒体新手,来自动荡起跑战场",
+      "originalTitle": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是电子商务、零售、广告和娱乐战场200名选手的完整名单,同时还有一份使他们变得特别的注释。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-752047f3aa227d57ae25b8a4",
+      "title": "20个顶级网络安全, 政府,法律和监管 启动来自破坏启动战地",
+      "originalTitle": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请者。 这是网络安全、法律和监管战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-e0e31a33b9d63fc928231ac3",
+      "title": "古巴无人机照片,",
+      "originalTitle": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "summary": "经济学家的华盛顿局局长说,美国所描绘的威胁与分享的照片之间存在差距。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T14:47:15Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-a562a9fc46c6af53c8a24da6",
+      "title": "为什么美国对古巴发动攻击?",
+      "originalTitle": "Why has the US launched an attack on Cuba?",
+      "summary": "英国广播公司安全通讯员Frank Gardner分析美国为何攻击古巴,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T14:19:07Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-fbb16b555618382a742c8618",
+      "title": "能源储存量大到2026年,未来看起来更光明。",
+      "originalTitle": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary": "锂离子电池改写了电网规则,但新鲜能源储存技术的作物可以使变化更进一步。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T14:04:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-43d4f94dbd0e32ecb557d30b",
+      "title": "昆士兰工会的老板呼吁 新的劳工团队, 增加了压力 史蒂文・迈尔斯",
+      "originalTitle": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+      "summary": "专访:昆士兰州工会理事会总书记Jacqueline King表示, 州工党需要在2028年选举之前“续约” 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客 昆士兰州强大的工会理事会首脑呼吁州工党“续约”,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T14:00:21Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-b90e791d3d85388214b8def5",
+      "title": "`它从未结束 ' :前帝国列强被指控使殖民主义永久化",
+      "originalTitle": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "summary": "新书指出,殖民主义并没有随着独立而结束,而是通过国际债务和经济关系而长期存在,而根据新书,这些债务和经济关系继续使前帝国列强受益。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T13:00:20Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-ec64a579361922cd5166f301",
+      "title": "哈瓦那的目击者说他们看到无人机 感觉到爆炸",
+      "originalTitle": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "summary": "两名目击者描述Donald Trump说美国对这个国家进行了“精确打击”,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T12:07:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-c9301c9c463be68afd2e3a82",
+      "title": "面包师贝穆恩 无法想象的蛋糕设计 受AI的启发",
+      "originalTitle": "Bakers bemoan impossible cake designs inspired by AI",
+      "summary": "随着更多的客户利用人工智能进行激励,蛋糕制作者发现越来越难以满足客户的期望,从玻璃玻璃玻璃层到重力阻断层,最大性蛋糕在Instagram时代早已蓬勃发展。 但是,现在越来越多的面包师在客户利用人工智能模拟其梦幻蛋糕后,用不可能的简况进行轰击后,正在达到他们的高潮。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T12:00:19Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-86927aa3d9988afa95901f4a",
+      "title": "总理谢赫·哈西娜在试图返回孟加拉国失败后发誓再次尝试。",
+      "originalTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "尽管面临死刑判决,但79岁的领导人说,她希望从流放中返回。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T10:58:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-c40f2a63fa298c9d98f744f2",
+      "title": "在克什米尔地区,降雪极其严重,至少造成9人死亡",
+      "originalTitle": "Extreme snowfall kills at least nine in Kashmir region",
+      "summary": "日本北部大雪引发雪崩和岩崩,而日本北部大雪则造成大面积破坏。 日本和克什米尔部分地区近日来经历了极端的雪崩,造成大面积的破坏,在后一地区也造成了一些死亡。 克什米尔的异常降雪是西方动乱造成的 — — 这场始于地中海的暴风雨。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T09:36:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-3e32b5646a69330d017673ef",
+      "title": "弗兰克·加德纳:古巴的罢工“没有从哪儿冒出来”",
+      "originalTitle": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "summary": "古巴在攻击前数小时指控美国“危险地”将国家视为安全威胁。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T09:35:35Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-4dce5960e0102786f92ad126",
+      "title": "日本处决了在疗养院刺伤19人的人",
+      "originalTitle": "Japan executes man who stabbed 19 people in a care home",
+      "summary": "日本处决了两名男子,其中一人因该国最致命的大规模屠杀之一而入狱。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T07:15:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-4ef248f83d82151d8140a90e",
+      "title": "\" 控制混乱 \" :南非的旋翼者想将马车开到新的高度",
+      "originalTitle": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "summary": "翻转已经从帮派追逐变成家庭友好的官方马达运动和国际关注,轮胎在碎石场周围被冲刷的汽车尖叫,烟雾笼罩着观众,被黑尘遮盖。 有一次,司机和乘客跳出一辆移动的车辆,在汽车绕行前挤压人群,然后跳回水里。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T05:00:10Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T21:49:31.297443Z",
+      "updatedAt": "2026-12-28T21:49:31.297443Z"
     }
   ],
   "history": [
@@ -319757,9 +320821,1192 @@
         "firstSeen": "2026-12-28T03:49:36.810069Z",
         "updatedAt": "2026-12-28T03:49:36.810069Z"
       }
+    },
+    {
+      "eventId": "rss-018aafb49a16e42e3851c205",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-018aafb49a16e42e3851c205",
+        "title": "猜字游戏能让AI控制吗?",
+        "originalTitle": "Can a word-guessing game keep AI under control?",
+        "summary": "困惑提供了准确衡量前沿人工智能模型能力的方法,但它并不像听起来那么简单。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T21:27:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-50bfb3efa26d49f89b30bf99",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-50bfb3efa26d49f89b30bf99",
+        "title": "超速现在在新加坡面临刑事指控",
+        "originalTitle": "Megaspeed now faces criminal charges in Singapore",
+        "summary": "新加坡指控与Nvidia丑闻有关的公司Megaspeth涉嫌非法转移约1.62亿美元含有Nvidia芯片的服务器。 此案与美国出口调查无关,该公司将于2月底返回法院。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T21:24:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-719a724605ad0271d3c9cb72",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-719a724605ad0271d3c9cb72",
+        "title": "在新南威尔士州雪山的冰柜里发现尸体后被控犯有谋杀罪的人",
+        "originalTitle": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+        "summary": "警方强行进入Cooma家,星期天发现一具92岁男子的尸体。 周日约6点30分,新南威尔士男子被传唤到Cooma的一家住宅,因为据称一名92岁男子的尸体在州南部的冰柜中被发现,因此被指控犯有家庭暴力谋杀罪。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T21:19:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-c513b68a37b1bae2a8aa25c9",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-c513b68a37b1bae2a8aa25c9",
+        "title": "美国“可以全力以赴”, Trump说,世界领导人谴责对古巴的打击。",
+        "originalTitle": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+        "summary": "总统拒绝排除进一步的行动,暗示可能推动推翻岛上政府袭击古巴 — — 即时最新消息 — — 美国为什么袭击古巴? 唐纳德·特朗普在星期一对古巴的空袭后警告美国“可能一触即发 ” , 表明尽管全球对美国总统最近单方面的军政府提出了愤怒的批评,但有可能推动推翻岛上的共产党政府。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T21:19:24Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-54e26f838491972df5411dfa",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-54e26f838491972df5411dfa",
+        "title": "当 OpenAI 发运您的路线图时: 2027年为 AI 创建者提供5个课程",
+        "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "随着OpenAI和人类向新市场扩张,一位风险资本家和两位技术执行官为AI创业创始人分享了五条教训,希望保持竞争力并在2027年取得成功。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T20:33:01Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-4b3bf4347b8fd6feb65ee8e4",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-4b3bf4347b8fd6feb65ee8e4",
+        "title": "为什么美国袭击古巴?",
+        "originalTitle": "Why has the US struck Cuba and what do we know so far?",
+        "summary": "特朗普说,美国袭击了哈瓦那的一个海军设施 此前数日的猜测是 军事行动将会启动。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T20:28:25Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-18dd5dc835cb6a18ca766167",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-18dd5dc835cb6a18ca766167",
+        "title": "美国袭击哈瓦那后,",
+        "originalTitle": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+        "summary": "格林斯领导人大卫·休奎奇谴责“犯罪”攻击,认为这是对悉尼、墨尔本、布里斯班和珀斯美国发动袭击的抗议 — — 即时最新消息 — — 美国为什么袭击古巴? 美国总统唐纳德·特朗普在哈瓦那庆祝“精准打击”以“消灭”之后,在几个澳大利亚城市计划用突发新闻电子邮件、免费应用程序或每日新闻播客支持古巴。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T20:02:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-2201e25c8141e1ffaa935f0e",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-2201e25c8141e1ffaa935f0e",
+        "title": "特朗普声称古巴在为空袭辩护时对美国构成 \" 直接威胁 \" 。",
+        "originalTitle": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+        "summary": "美国总统在对哈瓦那海军船厂发动军事袭击后说,`所有选择'都摆在桌面上,为什么美国袭击古巴,接下来会发生什么? 美国袭击古巴 — — 现场最新消息是唐纳德·特朗普(Donald Trump)为对古巴的打击辩护,他宣称美国“所有选择”都摆在桌面上。 在他在佛罗里达州Mar-a-Lago度假胜地举行的记者招待会上,他声称“所有选择”对美国构成了“直接威胁 ” 。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T19:50:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-7356eb991e7d2832bf8cb175",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-7356eb991e7d2832bf8cb175",
+        "title": "温柔地说话,带着一个聪明的戒指?",
+        "originalTitle": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "summary": "芯片装置以不同的形式出现, 比如环、键盘和耳膜。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T19:41:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-503b1f46462147eb7074e9cc",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-503b1f46462147eb7074e9cc",
+        "title": "特朗普声称古巴无人机对美国构成威胁。",
+        "originalTitle": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+        "summary": "没有什么迹象表明哈瓦那对美国构成迫在眉睫的危险,是先发制人地攻击美国古巴背后的论据 — — 现场最新消息 — — 美国为什么攻击古巴,接下来会发生什么? 唐纳德·特朗普为夜间轰炸古巴海军船厂辩护,他把哈瓦那的 \" 攻击性无人机和导弹计划 \" 说成是可能制造出海和可能发生的海战。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T19:30:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-abf52307807800cb40290f9c",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-abf52307807800cb40290f9c",
+        "title": "兴格如何求爱?",
+        "originalTitle": "How Hinge is courting an AI-wary Gen Z",
+        "summary": "Hinge仍在成长中, 而CEO Jaggie Jantos则说,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T19:08:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-4c954ec05b44a6aeb1d85a3c",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-4c954ec05b44a6aeb1d85a3c",
+        "title": "迈阿密的美籍古巴人欢呼特朗普 庆祝美国对该岛的打击",
+        "originalTitle": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+        "summary": "迈阿密的数百名古巴裔美国人用特朗普的旗帜和高呼庆祝美国的袭击,为什么美国袭击古巴,接下来会发生什么? 美国袭击古巴 — — 美国在迈阿密被称为“小哈瓦那”的邻里现场更新了古巴裔美国人的最新情况,周一在街上充斥着庆祝美国对加勒比国家的打击,许多人表示相信美国的军事行动。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T18:20:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-ca26b53b2c63ff162b51eac8",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-ca26b53b2c63ff162b51eac8",
+        "title": "巴西在谴责特朗普袭击古巴方面领先拉丁美洲",
+        "originalTitle": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+        "summary": "卢拉的总秘书处部长称美国发动的打击是`帝国主义侵略全大陆的美国攻击古巴 ' 。 美国为什么攻击古巴? 拉丁美洲的左翼政府和政客谴责了唐纳德·特朗普对古巴的进攻,而巴西是该地区最大的民主国家,谴责了它所谓的 \" 公然违反国际法 \" 。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T18:00:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-23bb837f7014d26903114e19",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-23bb837f7014d26903114e19",
+        "title": "两人在墨尔本海滩的喷气式斯基事件 导致男子和少女死亡后被捕",
+        "originalTitle": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+        "summary": "Jess Wilson总理说, 死亡是“破坏性”的, 并承诺将研究对使用喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T16:16:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-0ec5388c1ee11f971f6bf2d2",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-0ec5388c1ee11f971f6bf2d2",
+        "title": "16个最大的电子商务、零售、营销、广告、娱乐和媒体新手,来自动荡起跑战场",
+        "originalTitle": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请人。 这是电子商务、零售、广告和娱乐战场200名选手的完整名单,同时还有一份使他们变得特别的注释。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-752047f3aa227d57ae25b8a4",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-752047f3aa227d57ae25b8a4",
+        "title": "20个顶级网络安全, 政府,法律和监管 启动来自破坏启动战地",
+        "originalTitle": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "summary": "每年,TechCrunch的启动战场球场比赛吸引了数千名申请者。 这是网络安全、法律和监管战场200名选手的完整名单,以及一份使他们变得特殊的注释。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T15:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-e0e31a33b9d63fc928231ac3",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-e0e31a33b9d63fc928231ac3",
+        "title": "古巴无人机照片,",
+        "originalTitle": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "summary": "经济学家的华盛顿局局长说,美国所描绘的威胁与分享的照片之间存在差距。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T14:47:15Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-a562a9fc46c6af53c8a24da6",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-a562a9fc46c6af53c8a24da6",
+        "title": "为什么美国对古巴发动攻击?",
+        "originalTitle": "Why has the US launched an attack on Cuba?",
+        "summary": "英国广播公司安全通讯员Frank Gardner分析美国为何攻击古巴,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T14:19:07Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-fbb16b555618382a742c8618",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-fbb16b555618382a742c8618",
+        "title": "能源储存量大到2026年,未来看起来更光明。",
+        "originalTitle": "Energy storage had a big 2026. Its future looks even brighter.",
+        "summary": "锂离子电池改写了电网规则,但新鲜能源储存技术的作物可以使变化更进一步。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T14:04:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-43d4f94dbd0e32ecb557d30b",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-43d4f94dbd0e32ecb557d30b",
+        "title": "昆士兰工会的老板呼吁 新的劳工团队, 增加了压力 史蒂文・迈尔斯",
+        "originalTitle": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+        "summary": "专访:昆士兰州工会理事会总书记Jacqueline King表示, 州工党需要在2028年选举之前“续约” 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客 昆士兰州强大的工会理事会首脑呼吁州工党“续约”,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T14:00:21Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-b90e791d3d85388214b8def5",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-b90e791d3d85388214b8def5",
+        "title": "`它从未结束 ' :前帝国列强被指控使殖民主义永久化",
+        "originalTitle": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+        "summary": "新书指出,殖民主义并没有随着独立而结束,而是通过国际债务和经济关系而长期存在,而根据新书,这些债务和经济关系继续使前帝国列强受益。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T13:00:20Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-ec64a579361922cd5166f301",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-ec64a579361922cd5166f301",
+        "title": "哈瓦那的目击者说他们看到无人机 感觉到爆炸",
+        "originalTitle": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "summary": "两名目击者描述Donald Trump说美国对这个国家进行了“精确打击”,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T12:07:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-c9301c9c463be68afd2e3a82",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-c9301c9c463be68afd2e3a82",
+        "title": "面包师贝穆恩 无法想象的蛋糕设计 受AI的启发",
+        "originalTitle": "Bakers bemoan impossible cake designs inspired by AI",
+        "summary": "随着更多的客户利用人工智能进行激励,蛋糕制作者发现越来越难以满足客户的期望,从玻璃玻璃玻璃层到重力阻断层,最大性蛋糕在Instagram时代早已蓬勃发展。 但是,现在越来越多的面包师在客户利用人工智能模拟其梦幻蛋糕后,用不可能的简况进行轰击后,正在达到他们的高潮。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T12:00:19Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-86927aa3d9988afa95901f4a",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-86927aa3d9988afa95901f4a",
+        "title": "总理谢赫·哈西娜在试图返回孟加拉国失败后发誓再次尝试。",
+        "originalTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+        "summary": "尽管面临死刑判决,但79岁的领导人说,她希望从流放中返回。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T10:58:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-c40f2a63fa298c9d98f744f2",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-c40f2a63fa298c9d98f744f2",
+        "title": "在克什米尔地区,降雪极其严重,至少造成9人死亡",
+        "originalTitle": "Extreme snowfall kills at least nine in Kashmir region",
+        "summary": "日本北部大雪引发雪崩和岩崩,而日本北部大雪则造成大面积破坏。 日本和克什米尔部分地区近日来经历了极端的雪崩,造成大面积的破坏,在后一地区也造成了一些死亡。 克什米尔的异常降雪是西方动乱造成的 — — 这场始于地中海的暴风雨。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T09:36:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-3e32b5646a69330d017673ef",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-3e32b5646a69330d017673ef",
+        "title": "弗兰克·加德纳:古巴的罢工“没有从哪儿冒出来”",
+        "originalTitle": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+        "summary": "古巴在攻击前数小时指控美国“危险地”将国家视为安全威胁。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T09:35:35Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-4dce5960e0102786f92ad126",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-4dce5960e0102786f92ad126",
+        "title": "日本处决了在疗养院刺伤19人的人",
+        "originalTitle": "Japan executes man who stabbed 19 people in a care home",
+        "summary": "日本处决了两名男子,其中一人因该国最致命的大规模屠杀之一而入狱。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T07:15:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
+    },
+    {
+      "eventId": "rss-4ef248f83d82151d8140a90e",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "data": {
+        "id": "rss-4ef248f83d82151d8140a90e",
+        "title": "\" 控制混乱 \" :南非的旋翼者想将马车开到新的高度",
+        "originalTitle": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "summary": "翻转已经从帮派追逐变成家庭友好的官方马达运动和国际关注,轮胎在碎石场周围被冲刷的汽车尖叫,烟雾笼罩着观众,被黑尘遮盖。 有一次,司机和乘客跳出一辆移动的车辆,在汽车绕行前挤压人群,然后跳回水里。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T05:00:10Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T21:49:31.297443Z",
+        "updatedAt": "2026-12-28T21:49:31.297443Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-28T21:49:31.297443Z",
+      "at": "2026-12-28T21:49:31.297443Z",
+      "kind": "GitHub Actions 采集",
+      "count": 28,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 13}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 8}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-28T03:49:36.810069Z",
       "at": "2026-12-28T03:49:36.810069Z",
@@ -320452,13 +322699,6 @@
       "kind": "GitHub Actions 采集",
       "count": 23,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-02T00:28:24.555597Z",
-      "at": "2026-11-02T00:28:24.555597Z",
-      "kind": "GitHub Actions 采集",
-      "count": 25,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
