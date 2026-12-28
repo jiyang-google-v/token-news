@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T17:37:30.035834Z",
+  "updatedAt": "2026-12-28T03:49:36.810069Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -151234,6 +151234,652 @@
       "tokens": [],
       "firstSeen": "2026-12-27T17:37:30.035834Z",
       "updatedAt": "2026-12-27T17:37:30.035834Z"
+    },
+    {
+      "id": "rss-c324f4808337d4d9c29178a6",
+      "title": "新加坡成为第一个在Nvidia芯片丑闻中 指控超速的国家",
+      "originalTitle": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "公司正在调查涉嫌走私芯片 以及前执行官和黄詹森的私事（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T03:37:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-d90773ac9049bd5c761a4b73",
+      "title": "ABC Victorian选举夜报导没有违反标准,",
+      "originalTitle": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+      "summary": "调查官收到了295项投诉,但发现“关注一个国家反映了其结果的重要性和新闻价值” 。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 ABC的维多利亚选举之夜报道没有偏向于绿党或劳工党,但国家广播员的监察者认为,它本应展示现在反对派领袖的言论。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T03:20:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-3f73da3aab01ebd2a4c3a2f8",
+      "title": "塞尔维亚学生领导的运动宣布在总统选举中获胜",
+      "originalTitle": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "根据民意调查中心的初步数据,学生名单候选人Radomir Saičić获得了83.7%的选票。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T03:10:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-65c71874636bfda492f2e6c3",
+      "title": "澳大利亚部分地区极热和灾难性火灾危险预测,墨尔本将达到40C",
+      "originalTitle": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "summary": "除了山谷节外, 维多利亚和南澳大利亚的节日将取消两天, 悉尼的气温将高涨, 然后在新年前夕降下。 维多利亚和南澳大利亚大部分地区, 周二的热度将极其严重, 墨尔本的预测将达到40摄氏度, 在悉尼和布里斯班的狂风暴雨新年前夕之前。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T02:00:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-24d399ff846e18a056af60c8",
+      "title": "VietJet在澳洲试图“摇晃”国内航班时,",
+      "originalTitle": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+      "summary": "新航空公司的首架飞机抵达时,它让航空旅行变得有趣 — — 但需要监管批准。 澳大利亚国内航空公司的下一个挑战者已经进入了现场,越战队澳大利亚的首架飞机在圣诞节前夕降落,第二架飞机将于1月抵达。 由越南航空公司越战队支持的新航空公司希望通过Reg。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T01:18:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-95e5a8ce6988ea7e92b0be2e",
+      "title": "在喀麦隆的Tiakola音乐会中,",
+      "originalTitle": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "一名政府部长说,抵达Ngoa-Ekelle军事体育场的协奏者远多于该体育场。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-28T01:13:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-cd0b26629de9e144238ed4f7",
+      "title": "印度法院有5 000多万宗待审案件――大赦国际能提供帮助吗?",
+      "originalTitle": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: AI能帮助印度法院破解和提供更快的司法吗?（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T00:20:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-362be84d7ec7a7f270b3fdbb",
+      "title": "昆士兰热带降级较低,",
+      "originalTitle": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "summary": "气象局说,远北海岸的暴风仍会带来暴雨和周二甚至周三的暴洪风险。 周一穿越昆士兰海岸之前,热带低潮已经“不太可能”形成澳大利亚本季的第一场气旋,但仍有可能带来暴雨和破坏性的风。 来自博马斯的Sarah Scully(Sarah Scully)来自博马斯(BOM ) 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T23:39:54Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-aa1b5f8143bb5033050da924",
+      "title": "Zelensky 只用乌克兰弹道和巡航导弹攻击俄罗斯",
+      "originalTitle": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "乌克兰领导人说,该国已经实现了在年底前将其自制弹道导弹投入作战的目标。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T23:05:52Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-6263e927d1d273a53b76326f",
+      "title": "特朗普说他不会签署 严格限制人工智能芯片出口的账单",
+      "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "唐纳德·特朗普说,该法案将损害美国与中国的关系,但他仍然允许在没有他签名的情况下向前迈进。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-27T22:57:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-b33b5d6d167b9ad1d91631cb",
+      "title": "政治新人赛契奇宣布在塞尔维亚总统选举中获胜",
+      "originalTitle": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "summary": "早期结果让学生支持的化学教授几乎83%的选票在被主要化学教授兼政治新人拉多米尔·赛契奇抵制的种族中获胜,这巩固了学生领导的运动在10月历史性地战胜长期民族主义者。 学生运动说,星期天的初步结果显示赛契奇获胜。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-27T22:33:48Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-30bce7bad3c21c42ea7ddfe1",
+      "title": "Trump警告共和党人,",
+      "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "据报道,代表Donald Trump总统发出的信息警告国会共和党人,新的芯片出口管制“实际上可能最终在第三次世界大战中结束”。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-27T22:15:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-baca907b5c0b7f923175c63f",
+      "title": "厌倦了末日滚滚?",
+      "originalTitle": "Tired of doomscrolling? Try these apps instead",
+      "summary": "很难打破末日的循环, 但有很多应用程序可以帮助您花更多时间在内容上,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T22:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-594c9c136cbbc684f7a3535a",
+      "title": "“我们有机会解放古巴 ” Trump 在来自美国立法者的警告中表示:",
+      "originalTitle": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "summary": "据报道,特朗普在指控古巴正在建造更多的无人机和导弹后愤怒不已,据福克斯·特朗普的电话报道,在周日与福克斯新闻记者的电话中,他对古巴投下了无人机和导弹,这是对美国的直接威胁。 在电话中,总统还说 : “ 我们有机会解放古巴。 ”来自特拉维夫的报道,福克斯记者特里·英斯特(Trey Yingst)说,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-27T21:47:29Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-b3b66062fe7c8afcd96f5bda",
+      "title": "伊丽莎白・福尔摩斯有了新的法律团队",
+      "originalTitle": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes的长期律师事务所表示,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T20:46:37Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-5677e413727ce4aacd08270a",
+      "title": "Google说,它增加了护栏,防止双子座的加密功能变弱。",
+      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "对于技术公司来说,以安全的名义限制人工智能模型能力的决定可能很繁琐。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T19:32:22Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
+    },
+    {
+      "id": "rss-9fe92311189ab962d853b669",
+      "title": "宇航员完成6小时的空间行走,以修复国际空间站上的故障泵",
+      "originalTitle": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon和Joshua Kutryk花了几个小时 来修复国际空间站上一个故障泵（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-27T19:07:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-28T03:49:36.810069Z",
+      "updatedAt": "2026-12-28T03:49:36.810069Z"
     }
   ],
   "history": [
@@ -318397,9 +319043,730 @@
         "firstSeen": "2026-12-27T17:37:30.035834Z",
         "updatedAt": "2026-12-27T17:37:30.035834Z"
       }
+    },
+    {
+      "eventId": "rss-c324f4808337d4d9c29178a6",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-c324f4808337d4d9c29178a6",
+        "title": "新加坡成为第一个在Nvidia芯片丑闻中 指控超速的国家",
+        "originalTitle": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "summary": "公司正在调查涉嫌走私芯片 以及前执行官和黄詹森的私事（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T03:37:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-d90773ac9049bd5c761a4b73",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-d90773ac9049bd5c761a4b73",
+        "title": "ABC Victorian选举夜报导没有违反标准,",
+        "originalTitle": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+        "summary": "调查官收到了295项投诉,但发现“关注一个国家反映了其结果的重要性和新闻价值” 。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 ABC的维多利亚选举之夜报道没有偏向于绿党或劳工党,但国家广播员的监察者认为,它本应展示现在反对派领袖的言论。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T03:20:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-3f73da3aab01ebd2a4c3a2f8",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-3f73da3aab01ebd2a4c3a2f8",
+        "title": "塞尔维亚学生领导的运动宣布在总统选举中获胜",
+        "originalTitle": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "根据民意调查中心的初步数据,学生名单候选人Radomir Saičić获得了83.7%的选票。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T03:10:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-65c71874636bfda492f2e6c3",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-65c71874636bfda492f2e6c3",
+        "title": "澳大利亚部分地区极热和灾难性火灾危险预测,墨尔本将达到40C",
+        "originalTitle": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+        "summary": "除了山谷节外, 维多利亚和南澳大利亚的节日将取消两天, 悉尼的气温将高涨, 然后在新年前夕降下。 维多利亚和南澳大利亚大部分地区, 周二的热度将极其严重, 墨尔本的预测将达到40摄氏度, 在悉尼和布里斯班的狂风暴雨新年前夕之前。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T02:00:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-24d399ff846e18a056af60c8",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-24d399ff846e18a056af60c8",
+        "title": "VietJet在澳洲试图“摇晃”国内航班时,",
+        "originalTitle": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+        "summary": "新航空公司的首架飞机抵达时,它让航空旅行变得有趣 — — 但需要监管批准。 澳大利亚国内航空公司的下一个挑战者已经进入了现场,越战队澳大利亚的首架飞机在圣诞节前夕降落,第二架飞机将于1月抵达。 由越南航空公司越战队支持的新航空公司希望通过Reg。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T01:18:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-95e5a8ce6988ea7e92b0be2e",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-95e5a8ce6988ea7e92b0be2e",
+        "title": "在喀麦隆的Tiakola音乐会中,",
+        "originalTitle": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "一名政府部长说,抵达Ngoa-Ekelle军事体育场的协奏者远多于该体育场。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-28T01:13:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-cd0b26629de9e144238ed4f7",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-cd0b26629de9e144238ed4f7",
+        "title": "印度法院有5 000多万宗待审案件――大赦国际能提供帮助吗?",
+        "originalTitle": "Indian courts have more than 50 million pending cases - can AI help?",
+        "summary": "Adalat AI, Nyaay AI: AI能帮助印度法院破解和提供更快的司法吗?（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T00:20:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-362be84d7ec7a7f270b3fdbb",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-362be84d7ec7a7f270b3fdbb",
+        "title": "昆士兰热带降级较低,",
+        "originalTitle": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+        "summary": "气象局说,远北海岸的暴风仍会带来暴雨和周二甚至周三的暴洪风险。 周一穿越昆士兰海岸之前,热带低潮已经“不太可能”形成澳大利亚本季的第一场气旋,但仍有可能带来暴雨和破坏性的风。 来自博马斯的Sarah Scully(Sarah Scully)来自博马斯(BOM ) 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T23:39:54Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-aa1b5f8143bb5033050da924",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-aa1b5f8143bb5033050da924",
+        "title": "Zelensky 只用乌克兰弹道和巡航导弹攻击俄罗斯",
+        "originalTitle": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "乌克兰领导人说,该国已经实现了在年底前将其自制弹道导弹投入作战的目标。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T23:05:52Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-6263e927d1d273a53b76326f",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-6263e927d1d273a53b76326f",
+        "title": "特朗普说他不会签署 严格限制人工智能芯片出口的账单",
+        "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "唐纳德·特朗普说,该法案将损害美国与中国的关系,但他仍然允许在没有他签名的情况下向前迈进。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-27T22:57:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-b33b5d6d167b9ad1d91631cb",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-b33b5d6d167b9ad1d91631cb",
+        "title": "政治新人赛契奇宣布在塞尔维亚总统选举中获胜",
+        "originalTitle": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "summary": "早期结果让学生支持的化学教授几乎83%的选票在被主要化学教授兼政治新人拉多米尔·赛契奇抵制的种族中获胜,这巩固了学生领导的运动在10月历史性地战胜长期民族主义者。 学生运动说,星期天的初步结果显示赛契奇获胜。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-27T22:33:48Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-30bce7bad3c21c42ea7ddfe1",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-30bce7bad3c21c42ea7ddfe1",
+        "title": "Trump警告共和党人,",
+        "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "据报道,代表Donald Trump总统发出的信息警告国会共和党人,新的芯片出口管制“实际上可能最终在第三次世界大战中结束”。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-27T22:15:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-baca907b5c0b7f923175c63f",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-baca907b5c0b7f923175c63f",
+        "title": "厌倦了末日滚滚?",
+        "originalTitle": "Tired of doomscrolling? Try these apps instead",
+        "summary": "很难打破末日的循环, 但有很多应用程序可以帮助您花更多时间在内容上,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T22:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-594c9c136cbbc684f7a3535a",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-594c9c136cbbc684f7a3535a",
+        "title": "“我们有机会解放古巴 ” Trump 在来自美国立法者的警告中表示:",
+        "originalTitle": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+        "summary": "据报道,特朗普在指控古巴正在建造更多的无人机和导弹后愤怒不已,据福克斯·特朗普的电话报道,在周日与福克斯新闻记者的电话中,他对古巴投下了无人机和导弹,这是对美国的直接威胁。 在电话中,总统还说 : “ 我们有机会解放古巴。 ”来自特拉维夫的报道,福克斯记者特里·英斯特(Trey Yingst)说,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-27T21:47:29Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-b3b66062fe7c8afcd96f5bda",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-b3b66062fe7c8afcd96f5bda",
+        "title": "伊丽莎白・福尔摩斯有了新的法律团队",
+        "originalTitle": "Elizabeth Holmes has a new legal team",
+        "summary": "Elizabeth Holmes的长期律师事务所表示,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T20:46:37Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-5677e413727ce4aacd08270a",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-5677e413727ce4aacd08270a",
+        "title": "Google说,它增加了护栏,防止双子座的加密功能变弱。",
+        "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "对于技术公司来说,以安全的名义限制人工智能模型能力的决定可能很繁琐。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T19:32:22Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
+    },
+    {
+      "eventId": "rss-9fe92311189ab962d853b669",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "data": {
+        "id": "rss-9fe92311189ab962d853b669",
+        "title": "宇航员完成6小时的空间行走,以修复国际空间站上的故障泵",
+        "originalTitle": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "summary": "Anil Menon和Joshua Kutryk花了几个小时 来修复国际空间站上一个故障泵（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-27T19:07:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-28T03:49:36.810069Z",
+        "updatedAt": "2026-12-28T03:49:36.810069Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-28T03:49:36.810069Z",
+      "at": "2026-12-28T03:49:36.810069Z",
+      "kind": "GitHub Actions 采集",
+      "count": 17,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 6}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-27T17:37:30.035834Z",
       "at": "2026-12-27T17:37:30.035834Z",
@@ -319092,13 +320459,6 @@
       "kind": "GitHub Actions 采集",
       "count": 25,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 6}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-01T12:28:09.140209Z",
-      "at": "2026-11-01T12:28:09.140209Z",
-      "kind": "GitHub Actions 采集",
-      "count": 14,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 7}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
