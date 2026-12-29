@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T21:49:31.297443Z",
+  "updatedAt": "2026-12-29T05:14:21.028032Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -152944,6 +152944,310 @@
       "tokens": [],
       "firstSeen": "2026-12-28T21:49:31.297443Z",
       "updatedAt": "2026-12-28T21:49:31.297443Z"
+    },
+    {
+      "id": "rss-a5412ea7512f3d1295cc5344",
+      "title": "温度超过40C,维多利亚和南澳大利亚 面临灾难性的火灾条件 在冷却变化之前",
+      "originalTitle": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
+      "summary": "当墨尔本在周二的澳洲政治现场博客上等待热量缓解时, 温度已超过40摄氏度, 破坏性风速超过100公里/小时, 维多利亚和南澳大利亚面临灾难性的火灾条件。 气象局在周二为澳洲两国发出严酷的天气警告,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T04:09:26Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-3b396004e6f38fcb607a364a",
+      "title": "目击者描述在墨尔本海滩的喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷",
+      "originalTitle": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary": "66岁的Walid Akoumi和16岁的Melton West女孩星期一在奥尔托纳海滩被一架喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T03:55:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-c6b098d3d3ffa2034f17e08b",
+      "title": "VR眼镜,新的Xbox 和116英寸的电视机 - 5个装置在2027年",
+      "originalTitle": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "summary": "你的五种工具指南将于明年推出, 加上一些预期的重大公告, 以及为什么它们可能是下一个大事件。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T01:44:59Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 科技",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-5c9719be6fcaf4e1f4f0f3e6",
+      "title": "寻找失踪的Hawthorn ALL玩家Jarman Impey时发现的尸体",
+      "originalTitle": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+      "summary": "新南威尔士州警方找到据信是31岁运动员的人的尸体,他们与俱乐部和有关当局合作,支持家庭警告:这篇文章提到一名土著澳大利亚人,据信他已经死亡。 在寻找AFL运动员Jarman Impey时,发现了一名男子的尸体,他在默里河发生船难后失踪。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T01:35:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-6bb899dae7ab6626e08383cf",
+      "title": "加拿大是如何将其文化打击变成软实力游戏的",
+      "originalTitle": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "加拿大的作家们统治了2026年, 这个国家利用文化来维护主权。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T00:08:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-80787b264e9098e953053574",
+      "title": "哈西娜的返校考试失败 印度对孟加拉国的赌博",
+      "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina的返校节失败暴露了印度对人民联盟的冒险赌注,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-29T00:02:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-107c36ddee9dc6cb57204274",
+      "title": "AI在2027年给工人的礼物可能有更多安全漏洞可以补上",
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "人工智能还没有带来一个工作 启示录, 但它在挤压初级程序员的同时, 创造建筑工程, 并有可能, 更多的需求 来保护人们抵御网络威胁。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-28T22:30:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
+    },
+    {
+      "id": "rss-ab1af6ff4e26b57e36951ba7",
+      "title": "澳洲不支持唐纳德·特朗普(Donald Trump)对古巴的打击:",
+      "originalTitle": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "summary": "总理拒绝“谴责”美国对哈瓦那造船厂的军事攻击,但说“我们不想看到对全世界产生影响的战争后果 ” 。 获得我们的突发新闻电子邮件、免费应用或每日新闻播客澳大利亚反对唐纳德·特朗普对古巴的导弹袭击,并敦促两国通过外交途径解决这一争端。 美国总统说,一夜之间对一个纳邦发动了袭击。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-28T22:24:45Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-29T05:14:21.028032Z",
+      "updatedAt": "2026-12-29T05:14:21.028032Z"
     }
   ],
   "history": [
@@ -321997,9 +322301,352 @@
         "firstSeen": "2026-12-28T21:49:31.297443Z",
         "updatedAt": "2026-12-28T21:49:31.297443Z"
       }
+    },
+    {
+      "eventId": "rss-a5412ea7512f3d1295cc5344",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-a5412ea7512f3d1295cc5344",
+        "title": "温度超过40C,维多利亚和南澳大利亚 面临灾难性的火灾条件 在冷却变化之前",
+        "originalTitle": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
+        "summary": "当墨尔本在周二的澳洲政治现场博客上等待热量缓解时, 温度已超过40摄氏度, 破坏性风速超过100公里/小时, 维多利亚和南澳大利亚面临灾难性的火灾条件。 气象局在周二为澳洲两国发出严酷的天气警告,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T04:09:26Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-3b396004e6f38fcb607a364a",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-3b396004e6f38fcb607a364a",
+        "title": "目击者描述在墨尔本海滩的喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷",
+        "originalTitle": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+        "summary": "66岁的Walid Akoumi和16岁的Melton West女孩星期一在奥尔托纳海滩被一架喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T03:55:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-c6b098d3d3ffa2034f17e08b",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-c6b098d3d3ffa2034f17e08b",
+        "title": "VR眼镜,新的Xbox 和116英寸的电视机 - 5个装置在2027年",
+        "originalTitle": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+        "summary": "你的五种工具指南将于明年推出, 加上一些预期的重大公告, 以及为什么它们可能是下一个大事件。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T01:44:59Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 科技",
+            "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-5c9719be6fcaf4e1f4f0f3e6",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-5c9719be6fcaf4e1f4f0f3e6",
+        "title": "寻找失踪的Hawthorn ALL玩家Jarman Impey时发现的尸体",
+        "originalTitle": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+        "summary": "新南威尔士州警方找到据信是31岁运动员的人的尸体,他们与俱乐部和有关当局合作,支持家庭警告:这篇文章提到一名土著澳大利亚人,据信他已经死亡。 在寻找AFL运动员Jarman Impey时,发现了一名男子的尸体,他在默里河发生船难后失踪。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T01:35:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-6bb899dae7ab6626e08383cf",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-6bb899dae7ab6626e08383cf",
+        "title": "加拿大是如何将其文化打击变成软实力游戏的",
+        "originalTitle": "How Canada is turning its cultural hits into a soft power play",
+        "summary": "加拿大的作家们统治了2026年, 这个国家利用文化来维护主权。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T00:08:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-80787b264e9098e953053574",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-80787b264e9098e953053574",
+        "title": "哈西娜的返校考试失败 印度对孟加拉国的赌博",
+        "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina的返校节失败暴露了印度对人民联盟的冒险赌注,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-29T00:02:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-107c36ddee9dc6cb57204274",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-107c36ddee9dc6cb57204274",
+        "title": "AI在2027年给工人的礼物可能有更多安全漏洞可以补上",
+        "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "summary": "人工智能还没有带来一个工作 启示录, 但它在挤压初级程序员的同时, 创造建筑工程, 并有可能, 更多的需求 来保护人们抵御网络威胁。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-28T22:30:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
+    },
+    {
+      "eventId": "rss-ab1af6ff4e26b57e36951ba7",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "data": {
+        "id": "rss-ab1af6ff4e26b57e36951ba7",
+        "title": "澳洲不支持唐纳德·特朗普(Donald Trump)对古巴的打击:",
+        "originalTitle": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+        "summary": "总理拒绝“谴责”美国对哈瓦那造船厂的军事攻击,但说“我们不想看到对全世界产生影响的战争后果 ” 。 获得我们的突发新闻电子邮件、免费应用或每日新闻播客澳大利亚反对唐纳德·特朗普对古巴的导弹袭击,并敦促两国通过外交途径解决这一争端。 美国总统说,一夜之间对一个纳邦发动了袭击。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-28T22:24:45Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-29T05:14:21.028032Z",
+        "updatedAt": "2026-12-29T05:14:21.028032Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-29T05:14:21.028032Z",
+      "at": "2026-12-29T05:14:21.028032Z",
+      "kind": "GitHub Actions 采集",
+      "count": 8,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 2}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 4}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 1}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-28T21:49:31.297443Z",
       "at": "2026-12-28T21:49:31.297443Z",
@@ -322692,13 +323339,6 @@
       "kind": "GitHub Actions 采集",
       "count": 36,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 9}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-02T12:44:19.642958Z",
-      "at": "2026-11-02T12:44:19.642958Z",
-      "kind": "GitHub Actions 采集",
-      "count": 23,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
