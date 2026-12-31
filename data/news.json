@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T22:13:26.590642Z",
+  "updatedAt": "2026-12-31T04:13:45.604300Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -156554,6 +156554,196 @@
       "tokens": [],
       "firstSeen": "2026-12-30T22:13:26.590642Z",
       "updatedAt": "2026-12-30T22:13:26.590642Z"
+    },
+    {
+      "id": "rss-8bea8b8d3f09a65d942eed3f",
+      "title": "半岛电视台摄影师在苏丹酒店无人机袭击中丧生",
+      "originalTitle": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan在袭击一家旅馆时丧生,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T04:03:45Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T04:13:45.604300Z",
+      "updatedAt": "2026-12-31T04:13:45.604300Z"
+    },
+    {
+      "id": "rss-0724952958ab39926e4c93c0",
+      "title": "乌特驾驶员被控谋杀,被控在新南威尔士州杀害摩托车手后肇事逃逸",
+      "originalTitle": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "24岁的Brodie Trembath在Greta坠毁后在短暂出庭期间没有申请保释,警方声称`有预谋 ' 。 警方称,`有预谋 ' 。 向我们的突发新闻电子邮件、免费应用程序或每日新闻播报。 据称,一位在新南威尔士亨特谷袭击摩托车手后逃离现场的一位乌特的司机被控谋杀。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T03:56:28Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T04:13:45.604300Z",
+      "updatedAt": "2026-12-31T04:13:45.604300Z"
+    },
+    {
+      "id": "rss-89776f88334c24e9612f0f5a",
+      "title": "Woolworths宣布 网络攻击损失一美元 而David Jones暂停礼品卡",
+      "originalTitle": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "summary": "信用检查公司的客户Equifax也收到关于潜在欺诈活动的电子邮件。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Woolworths说,该公司最近的两次网络攻击在12月8日至30日的销售中损失了约1美元。 伍尔沃斯在新年前夕向ASX发布的公告是David Jones(David Jones)在星期四确认的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T02:08:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T04:13:45.604300Z",
+      "updatedAt": "2026-12-31T04:13:45.604300Z"
+    },
+    {
+      "id": "rss-2439b1307edcd9846891d5db",
+      "title": "澳洲超市巨头伍尔沃斯说 网络攻击花了647万美元",
+      "originalTitle": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "summary": "零售商本月早些时候关闭了网站 黑客进入了它的系统（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T01:52:39Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T04:13:45.604300Z",
+      "updatedAt": "2026-12-31T04:13:45.604300Z"
+    },
+    {
+      "id": "rss-7f8d4ffb3e6e1cf988c6ca72",
+      "title": "2026年印地安人的\"安静\"的电影",
+      "originalTitle": "The 'quiet' Indian films that made a mark in 2026",
+      "summary": "今年,印度电影院看到许多小电影以意想不到的方式赢得观众。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-30T23:17:53Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T04:13:45.604300Z",
+      "updatedAt": "2026-12-31T04:13:45.604300Z"
     }
   ],
   "history": [
@@ -329597,9 +329787,226 @@
         "firstSeen": "2026-12-30T22:13:26.590642Z",
         "updatedAt": "2026-12-30T22:13:26.590642Z"
       }
+    },
+    {
+      "eventId": "rss-8bea8b8d3f09a65d942eed3f",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "data": {
+        "id": "rss-8bea8b8d3f09a65d942eed3f",
+        "title": "半岛电视台摄影师在苏丹酒店无人机袭击中丧生",
+        "originalTitle": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "summary": "Al-Tayeb Hassan在袭击一家旅馆时丧生,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T04:03:45Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T04:13:45.604300Z",
+        "updatedAt": "2026-12-31T04:13:45.604300Z"
+      }
+    },
+    {
+      "eventId": "rss-0724952958ab39926e4c93c0",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "data": {
+        "id": "rss-0724952958ab39926e4c93c0",
+        "title": "乌特驾驶员被控谋杀,被控在新南威尔士州杀害摩托车手后肇事逃逸",
+        "originalTitle": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+        "summary": "24岁的Brodie Trembath在Greta坠毁后在短暂出庭期间没有申请保释,警方声称`有预谋 ' 。 警方称,`有预谋 ' 。 向我们的突发新闻电子邮件、免费应用程序或每日新闻播报。 据称,一位在新南威尔士亨特谷袭击摩托车手后逃离现场的一位乌特的司机被控谋杀。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T03:56:28Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T04:13:45.604300Z",
+        "updatedAt": "2026-12-31T04:13:45.604300Z"
+      }
+    },
+    {
+      "eventId": "rss-89776f88334c24e9612f0f5a",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "data": {
+        "id": "rss-89776f88334c24e9612f0f5a",
+        "title": "Woolworths宣布 网络攻击损失一美元 而David Jones暂停礼品卡",
+        "originalTitle": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "summary": "信用检查公司的客户Equifax也收到关于潜在欺诈活动的电子邮件。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Woolworths说,该公司最近的两次网络攻击在12月8日至30日的销售中损失了约1美元。 伍尔沃斯在新年前夕向ASX发布的公告是David Jones(David Jones)在星期四确认的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T02:08:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T04:13:45.604300Z",
+        "updatedAt": "2026-12-31T04:13:45.604300Z"
+      }
+    },
+    {
+      "eventId": "rss-2439b1307edcd9846891d5db",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "data": {
+        "id": "rss-2439b1307edcd9846891d5db",
+        "title": "澳洲超市巨头伍尔沃斯说 网络攻击花了647万美元",
+        "originalTitle": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "summary": "零售商本月早些时候关闭了网站 黑客进入了它的系统（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T01:52:39Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T04:13:45.604300Z",
+        "updatedAt": "2026-12-31T04:13:45.604300Z"
+      }
+    },
+    {
+      "eventId": "rss-7f8d4ffb3e6e1cf988c6ca72",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "data": {
+        "id": "rss-7f8d4ffb3e6e1cf988c6ca72",
+        "title": "2026年印地安人的\"安静\"的电影",
+        "originalTitle": "The 'quiet' Indian films that made a mark in 2026",
+        "summary": "今年,印度电影院看到许多小电影以意想不到的方式赢得观众。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-30T23:17:53Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T04:13:45.604300Z",
+        "updatedAt": "2026-12-31T04:13:45.604300Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-31T04:13:45.604300Z",
+      "at": "2026-12-31T04:13:45.604300Z",
+      "kind": "GitHub Actions 采集",
+      "count": 5,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 3}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 2}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-30T22:13:26.590642Z",
       "at": "2026-12-30T22:13:26.590642Z",
@@ -330292,13 +330699,6 @@
       "kind": "GitHub Actions 采集",
       "count": 40,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 11}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 17}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-04T12:41:30.015887Z",
-      "at": "2026-11-04T12:41:30.015887Z",
-      "kind": "GitHub Actions 采集",
-      "count": 30,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 16}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
