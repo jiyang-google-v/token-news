@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T04:13:45.604300Z",
+  "updatedAt": "2026-12-31T19:14:09.637040Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -156744,6 +156744,1146 @@
       "tokens": [],
       "firstSeen": "2026-12-31T04:13:45.604300Z",
       "updatedAt": "2026-12-31T04:13:45.604300Z"
+    },
+    {
+      "id": "rss-cb2a6a9cba5817976e765cdd",
+      "title": "许多人勇敢地为悉尼的新年庆典下雨",
+      "originalTitle": "Huge crowds brave the rain for Sydney’s New Year celebrations",
+      "summary": "民众欢迎2027年的开始, 尽管天气恶劣, 墨尔本和烟火工厂的500,000人也为其他首都的人群着想。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Huge的人群抵制一些严酷的天气, 聚集在悉尼港周围庆祝新年,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T19:04:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-6d27551caca933060fb2715d",
+      "title": "AI墓地:一个运行中的项目和新创企业清单,没有成功",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "从苹果公司一再推迟Siri AI到OpenAI的混乱的“超级应用程序”的启动,（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-31T18:30:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-b03e81faba1c0a97e09266f6",
+      "title": "古巴释放了在美国攻击哈瓦那基地后不久被捕的持不同政见者",
+      "originalTitle": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "summary": "现在被软禁的Manuel Cuesta Morúa被拘留,引起了对镇压古巴积极分子的恐惧,他释放了一位著名的政治活动分子,他本周早些时候被捕,引起对加紧镇压持不同政见者的恐惧。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T18:24:38Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-ca50944221eb5571568ade0f",
+      "title": "伊丽莎白・福尔摩斯进入2027年 仍在反抗她的信念",
+      "originalTitle": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "summary": "Elizabeth Holmes想重蹈覆辙 但她得等到新年才知道有没有（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T18:13:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-ada96f44d1c571ea7cf8e3ca",
+      "title": "喀什米尔村雪崩后 至少有31人死亡 数十人失踪",
+      "originalTitle": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "大规模雪崩袭击了偏远的克什米尔谷地之后,搜索和救援行动仍在继续。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T17:53:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-11e47b53d3cb96ba70a06737",
+      "title": "演员起诉大窃车6号人物 和他很像",
+      "originalTitle": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "乔治・安东尼・理查森说布比・艾克的图像 \"实质上\"和他自己相似（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T17:09:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-789ba53d43d9107d8a3178d5",
+      "title": "下一波核聚变动力启动 有望更便宜、更快",
+      "originalTitle": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "summary": "大赦国际承诺使新一轮的核聚变启动企业能够在建立商业发电厂的计划上取得迅速进展。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T16:10:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-0574c65b252db219f11b0ccd",
+      "title": "2026年,有近190个新的独角兽被铸造——它们在这里",
+      "originalTitle": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "summary": "2026年,AI点燃了投资者的疯狂情绪,每个月都有更多的新开办企业获得独角兽地位。这是今年作为独角兽组合的全部新开办企业清单。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T16:00:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-dfc8886c0a07b38686e836ab",
+      "title": "随着停火的结束,乌克兰人将因停电和攻击威胁而进入新年",
+      "originalTitle": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "summary": "随着冲突接近5周年,几乎没有证据表明,尽管特朗普声称乌克兰人准备在冲突期间纪念第5个新年,当时大面积停电,而且有可能在48小时的节日停火结束时发生更多的俄罗斯攻击事件。 尽管暂停,但乌克兰报告俄罗斯无人机两次袭击哈尔科夫(Kharkiv ) 。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T15:55:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-1efde4b1d6e9783e202aac14",
+      "title": "Sunny 一边说:西班牙全靠太阳能,因为它保持低电价",
+      "originalTitle": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "summary": "随着可再生能源技术的家庭安装迅速发展,政府提供了创新的减税措施,随着乌克兰和伊朗的战争继续推动能源价格的上涨,西班牙已经竭尽全力充分利用其最大的资源 -- -- 阳光 -- -- 鼓励人们在绿化其住宅时减税,从而鼓励使用太阳能技术。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T15:38:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-514271ffce2e02bbecbb7343",
+      "title": "中国被控于2026年镇压非官方基督教团体",
+      "originalTitle": "China accused of crackdown on unofficial Christian groups in 2026",
+      "summary": "对教会和权利团体的数据进行监护审查后发现,中国各地的突袭和逮捕被权利组织和教会指控在整个2026年不断镇压未注册的基督教团体,服务遭到袭击,据报有数十人被拘留。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T14:18:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-945bcf71fc003dd814d47f7a",
+      "title": "九岁的罗姆女孩被枪杀后,匈牙利警方逮捕了一名男子。",
+      "originalTitle": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "summary": "总理佩特尔·马加亚尔在被怀疑曾发出种族主义威胁的嫌疑人袭击后从假期回来。 一名被怀疑在网上张贴种族主义威胁的56岁男子在匈牙利与父母一起躺在床上看电视、官员和当地媒体说,她遭到枪击和杀害后被捕。 该国总理佩特尔·马加亚尔敦促保持冷静和平静。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T13:41:41Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-22aae91d0be7ed70c29c16ac",
+      "title": "澳大利亚推动领导2006年东帝汶军事行动,内阁文件显示",
+      "originalTitle": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "summary": "内阁文章揭露霍华德政府游说联合国让澳大利亚在政治危机期间领导军事和治安行动, 尽管东帝汶领导人表示反对,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T13:05:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-c9b7be0b4e5888c0e3894772",
+      "title": "Nick Minchin对911袭击事件表示怀疑,",
+      "originalTitle": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+      "summary": "前自由派部长说,他不是阴谋论者,但提倡虚假的说法,没有发现残骸,并说说,内部工作是一个“有趣的问题 ” 。 前霍华德政府部长尼克·明钦怀疑一架被劫持的飞机是否在911恐怖袭击中击中了五角大楼。 9月11日,飞机坠落到纽约世界贸易中心塔台后,他怀疑这架飞机是否在911恐怖袭击中击中了五角大楼。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T13:05:51Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-9f91f878ea3ffc85644ab9bd",
+      "title": "2006年,约翰·霍华德-彼得·科斯特洛的“交易”领导人的启示引发了庞大的内阁大排,前部长说,",
+      "originalTitle": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+      "summary": "Nick Minchin在发表内阁文件时表示, 他对首相和司库不讨论泄漏事件感到愤怒。 我们的每日政治电子邮件、免费应用程序或每日新闻播客Nick Minchin透露,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T13:05:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-2cc1f1ec2eca3d28de9e7b0c",
+      "title": "霍华德政府考虑强迫昆士兰 引入日光节,内阁文件显示",
+      "originalTitle": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+      "summary": "2006年,各位部长还审议了“更激进”的选择,包括精简东部和中部各州的时区。 霍华德政府考虑利用联邦法律强迫包括昆士兰在内的戒严州实行日光节,以便提高澳大利亚各地时区的一致性。 2006年新发布的内阁文件披露了部长们对以下现象表示关切:（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T13:05:50Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-8dd6e856996f492c7734fb3b",
+      "title": "伊朗警告说,这是“锁上加载”的,据说特朗普对美国的重大打击有重负。",
+      "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "美国总统在星期三的一次会议上讨论恢复重大作战行动,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T12:33:17Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-26086b128fc0d05d4ffad4b3",
+      "title": "土耳其的公共汽车撞车,23人死亡,25人受伤",
+      "originalTitle": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "这辆车一直前往格鲁吉亚参加新年的庆祝活动,然后跌了5 000米。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T11:08:35Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-c8994dbf511e9e8e1dae49a8",
+      "title": "Trump无法在古巴复制委内瑞拉的策略,",
+      "originalTitle": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "summary": "古巴的美国国会议员Mario Díaz-Balart说,国家没有Delcy Rodríguez这样的人,但预测在特朗普离职前政府将会垮台。 来自南佛罗里达州的共和党资深议员质疑唐纳德·特朗普能否在古巴复制他的委内瑞拉战略。 他说,他认为古巴政府内部没有相当于临时总统德尔茨的数字。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T11:00:49Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-aab87a9478a559b3bdd22611",
+      "title": "特朗普签署法案 禁止中国汽车在美国销售 直到至少2042年",
+      "originalTitle": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "立法者和汽车公司对国家安全发出了警示,工作上担心唐纳德·特朗普至少在2042年之前禁止在美国销售中国汽车,这一步骤是为了保护美国汽车部门免受廉价电动车辆的影响,并减轻国家安全关切。 周三与新铜进口关税同时签署的法律禁止马努法克汽车进口。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T10:27:05Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-a3023d75828d083c9e798ff1",
+      "title": "联合王国妇女被贩卖到新墨西哥州Epstein牧场",
+      "originalTitle": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "该委员会是州一级首次进行此类立法调查,是对过去执法部门与Epstein有关的失败的指责。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T10:11:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-3461cff3f5e5c4508760ddfd",
+      "title": "古巴人告诉哈瓦那的英国广播公司,他们希望生活得到改善,但质疑美国的袭击是否会有所帮助。",
+      "originalTitle": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "美国对古巴进行空袭后,岛上人民担心可能存在的东西。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T08:35:33Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-d67f178c42aef0d961f6fedc",
+      "title": "特朗普签署立法 禁止中国汽车进入美国市场",
+      "originalTitle": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "这项措施是华盛顿几十年来最大的汽车工业行动之一,它关注国家安全和就业问题。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T07:20:23Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-5764553f72589880f8153418",
+      "title": "土耳其东部有23名游客丧生",
+      "originalTitle": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "summary": "州长说, 一名载着游客从土耳其东部前往格鲁吉亚庆祝新年的教练于星期四初滑下冰河路边, 造成23人死亡, 25人受伤。 官员说 , “ 不幸的是, 23人丧生, 25人受伤,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T06:57:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-4f400812df89e81c8678ca58",
+      "title": "前利比里亚副总统因毒品指控而下令返回监狱",
+      "originalTitle": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "在2026年缉获大量毒品之后,利比里亚加强了对可卡因贩运的打击（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T06:48:52Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-d90c24f43735bab32a3e1a3e",
+      "title": "美国的转角切断了与澳大利亚分支的联系,",
+      "originalTitle": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "summary": "澳大利亚领导人乔尔·贾马勒否认说,它从来不是已故查理·柯克创立的美国组织的官方篇章,因为指控飞过以色列。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 右翼积极分子团体 \" 转角点 \" 的澳大利亚篇章被其新美国领导人否认,他声称从未有过“任何真正的沟通或关系”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T06:18:30Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-a3f852c57337ff690beb3093",
+      "title": "30年后,ANC对南非政治的统治是否逐渐消退?",
+      "originalTitle": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "summary": "未能改善人民生活和持续腐败的指控使该党在最近的选举中付出了沉重的代价。 随着11月地方选举的尘埃落定,南非人面临着一种熟悉的景象:曾经强大的非洲国民议会正在衰落。 当该党准备明年选出新领导人时,前解放运动至今未能做出必要的变革。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T06:00:44Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-a0922d12180f622ce9749ae9",
+      "title": "希腊内阁部长被禁止在Predator间谍软件审判中作证",
+      "originalTitle": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "summary": "希腊政府禁止内阁部长在以色列制造的间谍软件丑闻上作证, 这场丑闻在议会选举前数月严重使政府尴尬。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T06:00:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-d22976a4af099e5eaa153a96",
+      "title": "专家说,中国的引擎正在为俄罗斯的无人机提供新动力",
+      "originalTitle": "Chinese engines are powering new wave of Russian drones, experts say",
+      "summary": "许多最新的喷气式无人机在乌克兰造成破坏似乎包括了中国的双重用途技术。 据专家说,新一代的喷气式无人机对乌克兰造成破坏的动力主要来自中国。 俄罗斯最新的无人机攻击型号可以达到370米(600公里/小时),这使得乌克兰的防空系统极难拦截。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T05:00:43Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-83321e4803ce4ce93d233538",
+      "title": "成千上万的阿拉伯少数民族在大规模驱逐令之前逃离尼日尔",
+      "originalTitle": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "summary": "统治军政府的“非法”命令可能会让马哈米德游牧民无国籍,他们说,成千上万的阿拉伯游牧民在12月31日离开尼日尔的最后期限之前逃离尼日尔,因为据称他们支持圣战者。 内政部长穆罕默德·图姆巴将军于4月宣布驱逐马哈米德阿拉伯人,声称其中一些人支持武装团体。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T05:00:42Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2026-12-31T19:14:09.637040Z",
+      "updatedAt": "2026-12-31T19:14:09.637040Z"
     }
   ],
   "history": [
@@ -329997,9 +331137,1276 @@
         "firstSeen": "2026-12-31T04:13:45.604300Z",
         "updatedAt": "2026-12-31T04:13:45.604300Z"
       }
+    },
+    {
+      "eventId": "rss-cb2a6a9cba5817976e765cdd",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-cb2a6a9cba5817976e765cdd",
+        "title": "许多人勇敢地为悉尼的新年庆典下雨",
+        "originalTitle": "Huge crowds brave the rain for Sydney’s New Year celebrations",
+        "summary": "民众欢迎2027年的开始, 尽管天气恶劣, 墨尔本和烟火工厂的500,000人也为其他首都的人群着想。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客Huge的人群抵制一些严酷的天气, 聚集在悉尼港周围庆祝新年,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T19:04:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-6d27551caca933060fb2715d",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-6d27551caca933060fb2715d",
+        "title": "AI墓地:一个运行中的项目和新创企业清单,没有成功",
+        "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "从苹果公司一再推迟Siri AI到OpenAI的混乱的“超级应用程序”的启动,（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-31T18:30:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-b03e81faba1c0a97e09266f6",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-b03e81faba1c0a97e09266f6",
+        "title": "古巴释放了在美国攻击哈瓦那基地后不久被捕的持不同政见者",
+        "originalTitle": "Cuba releases dissident arrested shortly after US attack on Havana base",
+        "summary": "现在被软禁的Manuel Cuesta Morúa被拘留,引起了对镇压古巴积极分子的恐惧,他释放了一位著名的政治活动分子,他本周早些时候被捕,引起对加紧镇压持不同政见者的恐惧。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T18:24:38Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-ca50944221eb5571568ade0f",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-ca50944221eb5571568ade0f",
+        "title": "伊丽莎白・福尔摩斯进入2027年 仍在反抗她的信念",
+        "originalTitle": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "summary": "Elizabeth Holmes想重蹈覆辙 但她得等到新年才知道有没有（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T18:13:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-ada96f44d1c571ea7cf8e3ca",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-ada96f44d1c571ea7cf8e3ca",
+        "title": "喀什米尔村雪崩后 至少有31人死亡 数十人失踪",
+        "originalTitle": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "大规模雪崩袭击了偏远的克什米尔谷地之后,搜索和救援行动仍在继续。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T17:53:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-11e47b53d3cb96ba70a06737",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-11e47b53d3cb96ba70a06737",
+        "title": "演员起诉大窃车6号人物 和他很像",
+        "originalTitle": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "summary": "乔治・安东尼・理查森说布比・艾克的图像 \"实质上\"和他自己相似（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T17:09:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-789ba53d43d9107d8a3178d5",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-789ba53d43d9107d8a3178d5",
+        "title": "下一波核聚变动力启动 有望更便宜、更快",
+        "originalTitle": "The next wave of fusion power startups promise to do it cheaper and faster",
+        "summary": "大赦国际承诺使新一轮的核聚变启动企业能够在建立商业发电厂的计划上取得迅速进展。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T16:10:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-0574c65b252db219f11b0ccd",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-0574c65b252db219f11b0ccd",
+        "title": "2026年,有近190个新的独角兽被铸造——它们在这里",
+        "originalTitle": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "summary": "2026年,AI点燃了投资者的疯狂情绪,每个月都有更多的新开办企业获得独角兽地位。这是今年作为独角兽组合的全部新开办企业清单。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T16:00:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-dfc8886c0a07b38686e836ab",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-dfc8886c0a07b38686e836ab",
+        "title": "随着停火的结束,乌克兰人将因停电和攻击威胁而进入新年",
+        "originalTitle": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+        "summary": "随着冲突接近5周年,几乎没有证据表明,尽管特朗普声称乌克兰人准备在冲突期间纪念第5个新年,当时大面积停电,而且有可能在48小时的节日停火结束时发生更多的俄罗斯攻击事件。 尽管暂停,但乌克兰报告俄罗斯无人机两次袭击哈尔科夫(Kharkiv ) 。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T15:55:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-1efde4b1d6e9783e202aac14",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-1efde4b1d6e9783e202aac14",
+        "title": "Sunny 一边说:西班牙全靠太阳能,因为它保持低电价",
+        "originalTitle": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+        "summary": "随着可再生能源技术的家庭安装迅速发展,政府提供了创新的减税措施,随着乌克兰和伊朗的战争继续推动能源价格的上涨,西班牙已经竭尽全力充分利用其最大的资源 -- -- 阳光 -- -- 鼓励人们在绿化其住宅时减税,从而鼓励使用太阳能技术。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T15:38:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-514271ffce2e02bbecbb7343",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-514271ffce2e02bbecbb7343",
+        "title": "中国被控于2026年镇压非官方基督教团体",
+        "originalTitle": "China accused of crackdown on unofficial Christian groups in 2026",
+        "summary": "对教会和权利团体的数据进行监护审查后发现,中国各地的突袭和逮捕被权利组织和教会指控在整个2026年不断镇压未注册的基督教团体,服务遭到袭击,据报有数十人被拘留。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T14:18:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-945bcf71fc003dd814d47f7a",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-945bcf71fc003dd814d47f7a",
+        "title": "九岁的罗姆女孩被枪杀后,匈牙利警方逮捕了一名男子。",
+        "originalTitle": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+        "summary": "总理佩特尔·马加亚尔在被怀疑曾发出种族主义威胁的嫌疑人袭击后从假期回来。 一名被怀疑在网上张贴种族主义威胁的56岁男子在匈牙利与父母一起躺在床上看电视、官员和当地媒体说,她遭到枪击和杀害后被捕。 该国总理佩特尔·马加亚尔敦促保持冷静和平静。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T13:41:41Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-22aae91d0be7ed70c29c16ac",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-22aae91d0be7ed70c29c16ac",
+        "title": "澳大利亚推动领导2006年东帝汶军事行动,内阁文件显示",
+        "originalTitle": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+        "summary": "内阁文章揭露霍华德政府游说联合国让澳大利亚在政治危机期间领导军事和治安行动, 尽管东帝汶领导人表示反对,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T13:05:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-c9b7be0b4e5888c0e3894772",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-c9b7be0b4e5888c0e3894772",
+        "title": "Nick Minchin对911袭击事件表示怀疑,",
+        "originalTitle": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+        "summary": "前自由派部长说,他不是阴谋论者,但提倡虚假的说法,没有发现残骸,并说说,内部工作是一个“有趣的问题 ” 。 前霍华德政府部长尼克·明钦怀疑一架被劫持的飞机是否在911恐怖袭击中击中了五角大楼。 9月11日,飞机坠落到纽约世界贸易中心塔台后,他怀疑这架飞机是否在911恐怖袭击中击中了五角大楼。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T13:05:51Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-9f91f878ea3ffc85644ab9bd",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-9f91f878ea3ffc85644ab9bd",
+        "title": "2006年,约翰·霍华德-彼得·科斯特洛的“交易”领导人的启示引发了庞大的内阁大排,前部长说,",
+        "originalTitle": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+        "summary": "Nick Minchin在发表内阁文件时表示, 他对首相和司库不讨论泄漏事件感到愤怒。 我们的每日政治电子邮件、免费应用程序或每日新闻播客Nick Minchin透露,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T13:05:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-2cc1f1ec2eca3d28de9e7b0c",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-2cc1f1ec2eca3d28de9e7b0c",
+        "title": "霍华德政府考虑强迫昆士兰 引入日光节,内阁文件显示",
+        "originalTitle": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+        "summary": "2006年,各位部长还审议了“更激进”的选择,包括精简东部和中部各州的时区。 霍华德政府考虑利用联邦法律强迫包括昆士兰在内的戒严州实行日光节,以便提高澳大利亚各地时区的一致性。 2006年新发布的内阁文件披露了部长们对以下现象表示关切:（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T13:05:50Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-8dd6e856996f492c7734fb3b",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-8dd6e856996f492c7734fb3b",
+        "title": "伊朗警告说,这是“锁上加载”的,据说特朗普对美国的重大打击有重负。",
+        "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "美国总统在星期三的一次会议上讨论恢复重大作战行动,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T12:33:17Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-26086b128fc0d05d4ffad4b3",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-26086b128fc0d05d4ffad4b3",
+        "title": "土耳其的公共汽车撞车,23人死亡,25人受伤",
+        "originalTitle": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "summary": "这辆车一直前往格鲁吉亚参加新年的庆祝活动,然后跌了5 000米。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T11:08:35Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-c8994dbf511e9e8e1dae49a8",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-c8994dbf511e9e8e1dae49a8",
+        "title": "Trump无法在古巴复制委内瑞拉的策略,",
+        "originalTitle": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+        "summary": "古巴的美国国会议员Mario Díaz-Balart说,国家没有Delcy Rodríguez这样的人,但预测在特朗普离职前政府将会垮台。 来自南佛罗里达州的共和党资深议员质疑唐纳德·特朗普能否在古巴复制他的委内瑞拉战略。 他说,他认为古巴政府内部没有相当于临时总统德尔茨的数字。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T11:00:49Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-aab87a9478a559b3bdd22611",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-aab87a9478a559b3bdd22611",
+        "title": "特朗普签署法案 禁止中国汽车在美国销售 直到至少2042年",
+        "originalTitle": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "summary": "立法者和汽车公司对国家安全发出了警示,工作上担心唐纳德·特朗普至少在2042年之前禁止在美国销售中国汽车,这一步骤是为了保护美国汽车部门免受廉价电动车辆的影响,并减轻国家安全关切。 周三与新铜进口关税同时签署的法律禁止马努法克汽车进口。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T10:27:05Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-a3023d75828d083c9e798ff1",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-a3023d75828d083c9e798ff1",
+        "title": "联合王国妇女被贩卖到新墨西哥州Epstein牧场",
+        "originalTitle": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+        "summary": "该委员会是州一级首次进行此类立法调查,是对过去执法部门与Epstein有关的失败的指责。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T10:11:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-3461cff3f5e5c4508760ddfd",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-3461cff3f5e5c4508760ddfd",
+        "title": "古巴人告诉哈瓦那的英国广播公司,他们希望生活得到改善,但质疑美国的袭击是否会有所帮助。",
+        "originalTitle": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "summary": "美国对古巴进行空袭后,岛上人民担心可能存在的东西。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T08:35:33Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-d67f178c42aef0d961f6fedc",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-d67f178c42aef0d961f6fedc",
+        "title": "特朗普签署立法 禁止中国汽车进入美国市场",
+        "originalTitle": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "这项措施是华盛顿几十年来最大的汽车工业行动之一,它关注国家安全和就业问题。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T07:20:23Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-5764553f72589880f8153418",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-5764553f72589880f8153418",
+        "title": "土耳其东部有23名游客丧生",
+        "originalTitle": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+        "summary": "州长说, 一名载着游客从土耳其东部前往格鲁吉亚庆祝新年的教练于星期四初滑下冰河路边, 造成23人死亡, 25人受伤。 官员说 , “ 不幸的是, 23人丧生, 25人受伤,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T06:57:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-4f400812df89e81c8678ca58",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-4f400812df89e81c8678ca58",
+        "title": "前利比里亚副总统因毒品指控而下令返回监狱",
+        "originalTitle": "Former Liberia vice-president ordered back to prison over drug charges",
+        "summary": "在2026年缉获大量毒品之后,利比里亚加强了对可卡因贩运的打击（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T06:48:52Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-d90c24f43735bab32a3e1a3e",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-d90c24f43735bab32a3e1a3e",
+        "title": "美国的转角切断了与澳大利亚分支的联系,",
+        "originalTitle": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+        "summary": "澳大利亚领导人乔尔·贾马勒否认说,它从来不是已故查理·柯克创立的美国组织的官方篇章,因为指控飞过以色列。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 右翼积极分子团体 \" 转角点 \" 的澳大利亚篇章被其新美国领导人否认,他声称从未有过“任何真正的沟通或关系”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T06:18:30Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-a3f852c57337ff690beb3093",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-a3f852c57337ff690beb3093",
+        "title": "30年后,ANC对南非政治的统治是否逐渐消退?",
+        "originalTitle": "After 30 years, is the ANC’s domination of South African politics fading?",
+        "summary": "未能改善人民生活和持续腐败的指控使该党在最近的选举中付出了沉重的代价。 随着11月地方选举的尘埃落定,南非人面临着一种熟悉的景象:曾经强大的非洲国民议会正在衰落。 当该党准备明年选出新领导人时,前解放运动至今未能做出必要的变革。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T06:00:44Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-a0922d12180f622ce9749ae9",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-a0922d12180f622ce9749ae9",
+        "title": "希腊内阁部长被禁止在Predator间谍软件审判中作证",
+        "originalTitle": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+        "summary": "希腊政府禁止内阁部长在以色列制造的间谍软件丑闻上作证, 这场丑闻在议会选举前数月严重使政府尴尬。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T06:00:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-d22976a4af099e5eaa153a96",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-d22976a4af099e5eaa153a96",
+        "title": "专家说,中国的引擎正在为俄罗斯的无人机提供新动力",
+        "originalTitle": "Chinese engines are powering new wave of Russian drones, experts say",
+        "summary": "许多最新的喷气式无人机在乌克兰造成破坏似乎包括了中国的双重用途技术。 据专家说,新一代的喷气式无人机对乌克兰造成破坏的动力主要来自中国。 俄罗斯最新的无人机攻击型号可以达到370米(600公里/小时),这使得乌克兰的防空系统极难拦截。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T05:00:43Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
+    },
+    {
+      "eventId": "rss-83321e4803ce4ce93d233538",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "data": {
+        "id": "rss-83321e4803ce4ce93d233538",
+        "title": "成千上万的阿拉伯少数民族在大规模驱逐令之前逃离尼日尔",
+        "originalTitle": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "summary": "统治军政府的“非法”命令可能会让马哈米德游牧民无国籍,他们说,成千上万的阿拉伯游牧民在12月31日离开尼日尔的最后期限之前逃离尼日尔,因为据称他们支持圣战者。 内政部长穆罕默德·图姆巴将军于4月宣布驱逐马哈米德阿拉伯人,声称其中一些人支持武装团体。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T05:00:42Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2026-12-31T19:14:09.637040Z",
+        "updatedAt": "2026-12-31T19:14:09.637040Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2026-12-31T19:14:09.637040Z",
+      "at": "2026-12-31T19:14:09.637040Z",
+      "kind": "GitHub Actions 采集",
+      "count": 30,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 8}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 18}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-31T04:13:45.604300Z",
       "at": "2026-12-31T04:13:45.604300Z",
@@ -330692,13 +333099,6 @@
       "kind": "GitHub Actions 采集",
       "count": 27,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-05T00:35:10.893399Z",
-      "at": "2026-11-05T00:35:10.893399Z",
-      "kind": "GitHub Actions 采集",
-      "count": 40,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 11}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 17}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
