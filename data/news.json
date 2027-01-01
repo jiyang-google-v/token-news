@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T19:14:09.637040Z",
+  "updatedAt": "2027-01-01T04:32:35.661324Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -157884,6 +157884,538 @@
       "tokens": [],
       "firstSeen": "2026-12-31T19:14:09.637040Z",
       "updatedAt": "2026-12-31T19:14:09.637040Z"
+    },
+    {
+      "id": "rss-15372f75db46864ebf1dbe3d",
+      "title": "特朗普在贸易战争升级中 提高美国对加拿大的汽车关税",
+      "originalTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "专家说,这些税收会扰乱北美的汽车部门,是中国后排世界第二。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2027-01-01T04:10:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-8b578f75cf3c4ecdcace55bf",
+      "title": "\"龙卷风\"袭击洛杉矶 成为加利福尼亚州新年节庆的强烈风暴",
+      "originalTitle": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "南加州的降雨量持续过大,风势大,可能发生洪水。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T02:52:11Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-a2cac0e3ca8f4607e2145bf4",
+      "title": "Jarman Impey的快艇死亡,将由维多利亚警察局海洋调查股检查",
+      "originalTitle": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "summary": "Hawthorn星(31岁)于本周在默里河警示船翻船后死亡:这篇文章提到一位土著澳大利亚人死于维多利亚州警方的海洋调查组,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T02:26:31Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-4636305e78834b1f7d76cd42",
+      "title": "校对:Portnoy",
+      "originalTitle": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "summary": "Adam Forde在裁判Ruben Woolcock Taipans一再向新西兰断路器首席教练Adam Forde宣誓就职, Adam被俱乐部压倒,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T02:11:14Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-174385392d9621a8f14d0060",
+      "title": "喀什米尔村雪崩后至少有60人死亡",
+      "originalTitle": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "一位部长说,由于极端的天气条件,尸体的恢复“证明是困难的”。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T01:43:18Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-f5c3bd0675389c9ed80571ff",
+      "title": "Actor Kiefer Sutherland被控袭击Uber司机",
+      "originalTitle": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "萨瑟兰先前否认了这些指控,声称他是在好莱坞事件中自卫的。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T01:08:55Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-6b22340fbec0d08046882c32",
+      "title": "特朗普试图利用1950年代的反共法 来对付古巴政府的支持者",
+      "originalTitle": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "批评者说,利用《共产党控制法》来追击“表面上违宪”的亲古巴团体或个人。 唐纳德·特朗普(Donald Trump)指示他的政府查明那些支持古巴政府的人或组织,这些人或组织可根据1950年代针对共产党的很少使用的法律受到起诉。 言论自由专家说,这公然违反了第一修正案。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2027-01-01T01:02:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-3f56bb3a047586031732dfb1",
+      "title": "2027年前,政府又挤出一笔启动资金",
+      "originalTitle": "The government squeezes in one more startup stake before 2027",
+      "summary": "FAA已经支付这个AI启动 帮助解开空中交通, 现在它有一个机会拥有它高达10%。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T00:27:13Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-848f7901c6796c7a898fd4da",
+      "title": "特朗普将加拿大汽车和汽车零件的关税提高到35%,重新燃起贸易战争",
+      "originalTitle": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "summary": "然而,白宫没有达到总统先前对加拿大汽车进口征收双重关税的威胁,唐纳德·特朗普将加拿大客车和汽车零件的关税从25%提高到35%。 白宫在星期四说,与加拿大重新爆发了一场激烈的贸易战争,但停止了他以前威胁过的多倍关税。 加拿大的核心汽车价格已经从25%提高到了35%。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T23:20:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-e683747af9ea2d330d027a24",
+      "title": "特朗普说美国想把被困的美国人赶出古巴",
+      "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "虽然以色列前总理否认此事,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T21:46:27Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-7f0306afe8793d1ce55b4eee",
+      "title": "“古巴人最艰难的一年”——BBC在哈瓦那的报道",
+      "originalTitle": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "英国广播公司的Will Grant在古巴哈瓦那街头报导,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T21:09:02Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-1fbcc85ed780b60cf7fb75a2",
+      "title": "特朗普说美国想把被困的美国人赶出古巴",
+      "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "美国袭击后,商业航班中断,国务院说`没有比美国安全更优先的',因为美国海军舰船厂遭到袭击后,他的政府正设法将美国困在古巴。 Trump告诉NBC News,（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2026-12-31T20:27:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-3e567ddae446f2b870d4f2e7",
+      "title": "人工智能的数学,甚至专家都觉得奇怪",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "summary": "AI可能正在想出自己的点子, 包括一种奇怪的新数学。（机器翻译；尚未完成正文核查。）",
+      "category": "AI / 科技",
+      "publishedAt": "2026-12-31T19:27:58Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
+    },
+    {
+      "id": "rss-c180b058b972e67157228ae5",
+      "title": "2006年联邦运动会授权澳大利亚军方击落被劫持的飞机,",
+      "originalTitle": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+      "summary": "政府警告说其后果可能是灾难性的内阁文件: Nick Minchin对911袭击事件表示怀疑, 表示澳洲五角大楼坠毁事件「有些争议」,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2026-12-31T13:05:52Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-01T04:32:35.661324Z",
+      "updatedAt": "2027-01-01T04:32:35.661324Z"
     }
   ],
   "history": [
@@ -332397,9 +332929,604 @@
         "firstSeen": "2026-12-31T19:14:09.637040Z",
         "updatedAt": "2026-12-31T19:14:09.637040Z"
       }
+    },
+    {
+      "eventId": "rss-15372f75db46864ebf1dbe3d",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-15372f75db46864ebf1dbe3d",
+        "title": "特朗普在贸易战争升级中 提高美国对加拿大的汽车关税",
+        "originalTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "专家说,这些税收会扰乱北美的汽车部门,是中国后排世界第二。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2027-01-01T04:10:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-8b578f75cf3c4ecdcace55bf",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-8b578f75cf3c4ecdcace55bf",
+        "title": "\"龙卷风\"袭击洛杉矶 成为加利福尼亚州新年节庆的强烈风暴",
+        "originalTitle": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "summary": "南加州的降雨量持续过大,风势大,可能发生洪水。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T02:52:11Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-a2cac0e3ca8f4607e2145bf4",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-a2cac0e3ca8f4607e2145bf4",
+        "title": "Jarman Impey的快艇死亡,将由维多利亚警察局海洋调查股检查",
+        "originalTitle": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+        "summary": "Hawthorn星(31岁)于本周在默里河警示船翻船后死亡:这篇文章提到一位土著澳大利亚人死于维多利亚州警方的海洋调查组,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T02:26:31Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-4636305e78834b1f7d76cd42",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-4636305e78834b1f7d76cd42",
+        "title": "校对:Portnoy",
+        "originalTitle": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+        "summary": "Adam Forde在裁判Ruben Woolcock Taipans一再向新西兰断路器首席教练Adam Forde宣誓就职, Adam被俱乐部压倒,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T02:11:14Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-174385392d9621a8f14d0060",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-174385392d9621a8f14d0060",
+        "title": "喀什米尔村雪崩后至少有60人死亡",
+        "originalTitle": "At least 60 dead after avalanche buries Kashmir village",
+        "summary": "一位部长说,由于极端的天气条件,尸体的恢复“证明是困难的”。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T01:43:18Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-f5c3bd0675389c9ed80571ff",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-f5c3bd0675389c9ed80571ff",
+        "title": "Actor Kiefer Sutherland被控袭击Uber司机",
+        "originalTitle": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "summary": "萨瑟兰先前否认了这些指控,声称他是在好莱坞事件中自卫的。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T01:08:55Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-6b22340fbec0d08046882c32",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-6b22340fbec0d08046882c32",
+        "title": "特朗普试图利用1950年代的反共法 来对付古巴政府的支持者",
+        "originalTitle": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+        "summary": "批评者说,利用《共产党控制法》来追击“表面上违宪”的亲古巴团体或个人。 唐纳德·特朗普(Donald Trump)指示他的政府查明那些支持古巴政府的人或组织,这些人或组织可根据1950年代针对共产党的很少使用的法律受到起诉。 言论自由专家说,这公然违反了第一修正案。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2027-01-01T01:02:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-3f56bb3a047586031732dfb1",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-3f56bb3a047586031732dfb1",
+        "title": "2027年前,政府又挤出一笔启动资金",
+        "originalTitle": "The government squeezes in one more startup stake before 2027",
+        "summary": "FAA已经支付这个AI启动 帮助解开空中交通, 现在它有一个机会拥有它高达10%。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T00:27:13Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-848f7901c6796c7a898fd4da",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-848f7901c6796c7a898fd4da",
+        "title": "特朗普将加拿大汽车和汽车零件的关税提高到35%,重新燃起贸易战争",
+        "originalTitle": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+        "summary": "然而,白宫没有达到总统先前对加拿大汽车进口征收双重关税的威胁,唐纳德·特朗普将加拿大客车和汽车零件的关税从25%提高到35%。 白宫在星期四说,与加拿大重新爆发了一场激烈的贸易战争,但停止了他以前威胁过的多倍关税。 加拿大的核心汽车价格已经从25%提高到了35%。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T23:20:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-e683747af9ea2d330d027a24",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-e683747af9ea2d330d027a24",
+        "title": "特朗普说美国想把被困的美国人赶出古巴",
+        "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "虽然以色列前总理否认此事,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T21:46:27Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-7f0306afe8793d1ce55b4eee",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-7f0306afe8793d1ce55b4eee",
+        "title": "“古巴人最艰难的一年”——BBC在哈瓦那的报道",
+        "originalTitle": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "英国广播公司的Will Grant在古巴哈瓦那街头报导,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T21:09:02Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-1fbcc85ed780b60cf7fb75a2",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-1fbcc85ed780b60cf7fb75a2",
+        "title": "特朗普说美国想把被困的美国人赶出古巴",
+        "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "美国袭击后,商业航班中断,国务院说`没有比美国安全更优先的',因为美国海军舰船厂遭到袭击后,他的政府正设法将美国困在古巴。 Trump告诉NBC News,（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2026-12-31T20:27:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-3e567ddae446f2b870d4f2e7",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-3e567ddae446f2b870d4f2e7",
+        "title": "人工智能的数学,甚至专家都觉得奇怪",
+        "originalTitle": "AI is coming up with math that even experts find strange",
+        "summary": "AI可能正在想出自己的点子, 包括一种奇怪的新数学。（机器翻译；尚未完成正文核查。）",
+        "category": "AI / 科技",
+        "publishedAt": "2026-12-31T19:27:58Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
+    },
+    {
+      "eventId": "rss-c180b058b972e67157228ae5",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "data": {
+        "id": "rss-c180b058b972e67157228ae5",
+        "title": "2006年联邦运动会授权澳大利亚军方击落被劫持的飞机,",
+        "originalTitle": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+        "summary": "政府警告说其后果可能是灾难性的内阁文件: Nick Minchin对911袭击事件表示怀疑, 表示澳洲五角大楼坠毁事件「有些争议」,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2026-12-31T13:05:52Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-01T04:32:35.661324Z",
+        "updatedAt": "2027-01-01T04:32:35.661324Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2027-01-01T04:32:35.661324Z",
+      "at": "2027-01-01T04:32:35.661324Z",
+      "kind": "GitHub Actions 采集",
+      "count": 14,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 6}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 6}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 2}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2026-12-31T19:14:09.637040Z",
       "at": "2026-12-31T19:14:09.637040Z",
@@ -333092,13 +334219,6 @@
       "kind": "GitHub Actions 采集",
       "count": 47,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 16}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 20}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-05T12:47:40.184573Z",
-      "at": "2026-11-05T12:47:40.184573Z",
-      "kind": "GitHub Actions 采集",
-      "count": 27,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 12}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 4}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
