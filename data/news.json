@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T19:13:26.164468Z",
+  "updatedAt": "2027-01-02T03:58:58.882936Z",
   "events": [
     {
       "id": "rss-28713c2b0bca04eee62a9481",
@@ -159214,6 +159214,234 @@
       "tokens": [],
       "firstSeen": "2027-01-01T19:13:26.164468Z",
       "updatedAt": "2027-01-01T19:13:26.164468Z"
+    },
+    {
+      "id": "rss-1dfb4703b3d4d4f971eccd2f",
+      "title": "Albanese在呼吁伊朗停止攻击的同时,",
+      "originalTitle": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "summary": "澳大利亚总理阿尔巴内(Anthony Albanese)呼吁结束中东冲突, 将重新爆发的敌对行为描述为“深为关注”并告诉伊朗“立即停止对伊朗的继续攻击,（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-02T03:52:06Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
+    },
+    {
+      "id": "rss-475c8d830b044a29829fa08f",
+      "title": "在伊朗,Trump与疯狂和火爆发, 因为他的力量在家中越来越弱",
+      "originalTitle": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "summary": "导弹袭击古巴几天后 — — 民主党控制的国会开始几天前 — — 总统以不连贯的中东危机重新发动了对伊朗的战争 — — 最新消息曾称其为疯狂外交理论:蓄意将非理性推向错误的对手。 但一周内轰炸两个国家可能只是疯狂的。 唐纳德·特朗普(Donald Trump)向福尔宣布了这一说法。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2027-01-02T02:24:40Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
+    },
+    {
+      "id": "rss-9763a877420db5034d9da546",
+      "title": "WA和澳洲北部的极端热浪紧握着 夏季最热的一天 珀斯排队",
+      "originalTitle": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "summary": "气象局警告说,随着昆士兰沿岸热带低温地区的发展,可能会发生暴洪。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客珀斯预计到夏季最热的一天,预计气温将达到42摄氏度,澳大利亚西部和北部将出现热浪警报,而热带低温地区则在昆士兰以外地区发展。气象局有i（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-02T01:52:09Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
+    },
+    {
+      "id": "rss-157a93b234be8f32d60ef508",
+      "title": "伯纳姆敦促伊朗不要打特朗普的电话,第10号说",
+      "originalTitle": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News被告知, 星期五晚上的美国攻击行动 并没有使用英国基地。（机器翻译；尚未完成正文核查。）",
+      "category": "政治人物",
+      "publishedAt": "2027-01-01T23:42:46Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
+    },
+    {
+      "id": "rss-f774d2a99ccc693eabc21341",
+      "title": "妇女死亡后被拘押的男子和据称在西澳大利亚受到袭击后被送往医院的另一人",
+      "originalTitle": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+      "summary": "公众帮助追踪Tristan Lemuel Archer, 37岁, 周五早上事件后。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 在公众帮助追踪一名男子在一名妇女“严重事件”中死亡后被警方通缉后, 重大搜捕行动结束了。 西澳大利亚警方正在搜寻Tristan Lemuel Archer。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T21:59:00Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "卫报国际",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
+    },
+    {
+      "id": "rss-f0985852d136cd9e215190a0",
+      "title": "得克萨斯州新年庆典期间的庆典枪战 造成一人死亡八人受伤",
+      "originalTitle": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "summary": "德州各地发生一系列枪击事件,包括数名儿童被从天上掉下来的枪弹打伤。（机器翻译；尚未完成正文核查。）",
+      "category": "其他",
+      "publishedAt": "2027-01-01T19:52:32Z",
+      "eventAt": "未核实；报道时间不等于事件发生时间",
+      "sources": [
+        {
+          "name": "BBC 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "keywords": [],
+      "scores": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+        "没有独立社交传播数据，记0分。",
+        "自动采集不主观推测 Meme 潜力，待研究评分。",
+        "未核实后续催化，记0分。"
+      ],
+      "risks": [
+        "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+        "仅来源摘要初筛，不能视为事实核查或买入信号",
+        "未执行链上安全、持仓或流动性检查"
+      ],
+      "status": "仅标题初筛",
+      "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+      "tokens": [],
+      "firstSeen": "2027-01-02T03:58:58.882936Z",
+      "updatedAt": "2027-01-02T03:58:58.882936Z"
     }
   ],
   "history": [
@@ -335197,9 +335425,268 @@
         "firstSeen": "2027-01-01T19:13:26.164468Z",
         "updatedAt": "2027-01-01T19:13:26.164468Z"
       }
+    },
+    {
+      "eventId": "rss-1dfb4703b3d4d4f971eccd2f",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-1dfb4703b3d4d4f971eccd2f",
+        "title": "Albanese在呼吁伊朗停止攻击的同时,",
+        "originalTitle": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+        "summary": "澳大利亚总理阿尔巴内(Anthony Albanese)呼吁结束中东冲突, 将重新爆发的敌对行为描述为“深为关注”并告诉伊朗“立即停止对伊朗的继续攻击,（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-02T03:52:06Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
+    },
+    {
+      "eventId": "rss-475c8d830b044a29829fa08f",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-475c8d830b044a29829fa08f",
+        "title": "在伊朗,Trump与疯狂和火爆发, 因为他的力量在家中越来越弱",
+        "originalTitle": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "summary": "导弹袭击古巴几天后 — — 民主党控制的国会开始几天前 — — 总统以不连贯的中东危机重新发动了对伊朗的战争 — — 最新消息曾称其为疯狂外交理论:蓄意将非理性推向错误的对手。 但一周内轰炸两个国家可能只是疯狂的。 唐纳德·特朗普(Donald Trump)向福尔宣布了这一说法。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2027-01-02T02:24:40Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
+    },
+    {
+      "eventId": "rss-9763a877420db5034d9da546",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-9763a877420db5034d9da546",
+        "title": "WA和澳洲北部的极端热浪紧握着 夏季最热的一天 珀斯排队",
+        "originalTitle": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+        "summary": "气象局警告说,随着昆士兰沿岸热带低温地区的发展,可能会发生暴洪。 我们的突发新闻电子邮件、免费应用程序或每日新闻播客珀斯预计到夏季最热的一天,预计气温将达到42摄氏度,澳大利亚西部和北部将出现热浪警报,而热带低温地区则在昆士兰以外地区发展。气象局有i（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-02T01:52:09Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
+    },
+    {
+      "eventId": "rss-157a93b234be8f32d60ef508",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-157a93b234be8f32d60ef508",
+        "title": "伯纳姆敦促伊朗不要打特朗普的电话,第10号说",
+        "originalTitle": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "summary": "BBC News被告知, 星期五晚上的美国攻击行动 并没有使用英国基地。（机器翻译；尚未完成正文核查。）",
+        "category": "政治人物",
+        "publishedAt": "2027-01-01T23:42:46Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
+    },
+    {
+      "eventId": "rss-f774d2a99ccc693eabc21341",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-f774d2a99ccc693eabc21341",
+        "title": "妇女死亡后被拘押的男子和据称在西澳大利亚受到袭击后被送往医院的另一人",
+        "originalTitle": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+        "summary": "公众帮助追踪Tristan Lemuel Archer, 37岁, 周五早上事件后。 获得我们的突发新闻电子邮件、免费应用程序或每日新闻播客。 在公众帮助追踪一名男子在一名妇女“严重事件”中死亡后被警方通缉后, 重大搜捕行动结束了。 西澳大利亚警方正在搜寻Tristan Lemuel Archer。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T21:59:00Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "卫报国际",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
+    },
+    {
+      "eventId": "rss-f0985852d136cd9e215190a0",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "data": {
+        "id": "rss-f0985852d136cd9e215190a0",
+        "title": "得克萨斯州新年庆典期间的庆典枪战 造成一人死亡八人受伤",
+        "originalTitle": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "summary": "德州各地发生一系列枪击事件,包括数名儿童被从天上掉下来的枪弹打伤。（机器翻译；尚未完成正文核查。）",
+        "category": "其他",
+        "publishedAt": "2027-01-01T19:52:32Z",
+        "eventAt": "未核实；报道时间不等于事件发生时间",
+        "sources": [
+          {
+            "name": "BBC 国际",
+            "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "keywords": [],
+        "scores": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "reasons": [
+          "公开 RSS 来源标题与摘要；未核查正文，规则固定为8分。",
+          "没有独立社交传播数据，记0分。",
+          "自动采集不主观推测 Meme 潜力，待研究评分。",
+          "未核实后续催化，记0分。"
+        ],
+        "risks": [
+          "英文内容经本地模型机器翻译，人名及专有名词可能有误差",
+          "仅来源摘要初筛，不能视为事实核查或买入信号",
+          "未执行链上安全、持仓或流动性检查"
+        ],
+        "status": "仅标题初筛",
+        "tokenEvidence": "未核实任何代币关联；同名不等于官方授权。",
+        "tokens": [],
+        "firstSeen": "2027-01-02T03:58:58.882936Z",
+        "updatedAt": "2027-01-02T03:58:58.882936Z"
+      }
     }
   ],
   "runs": [
+    {
+      "id": "github-2027-01-02T03:58:58.882936Z",
+      "at": "2027-01-02T03:58:58.882936Z",
+      "kind": "GitHub Actions 采集",
+      "count": 6,
+      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 2}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 4}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 0}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
+    },
     {
       "id": "github-2027-01-01T19:13:26.164468Z",
       "at": "2027-01-01T19:13:26.164468Z",
@@ -335892,13 +336379,6 @@
       "kind": "GitHub Actions 采集",
       "count": 33,
       "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 11}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 1}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 10}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 11}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
-    },
-    {
-      "id": "github-2026-11-06T12:44:56.571527Z",
-      "at": "2026-11-06T12:44:56.571527Z",
-      "kind": "GitHub Actions 采集",
-      "count": 26,
-      "detail": "{\"runner\": \"GitHub Actions\", \"schedule\": \"Asia/Shanghai 08:00 / 20:00\", \"sources\": [{\"source\": \"BBC 国际\", \"ok\": true, \"new\": 12}, {\"source\": \"BBC 科技\", \"ok\": true, \"new\": 0}, {\"source\": \"卫报国际\", \"ok\": true, \"new\": 11}, {\"source\": \"TechCrunch\", \"ok\": true, \"new\": 3}], \"translationFailures\": 0, \"scoring\": \"RSS来源8；传播/Meme/催化未知0；时效由网站计算。\"}"
     }
   ]
 }
